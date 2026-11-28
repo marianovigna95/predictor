@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-11-28T18:22:58",
- "pronostici_totali": 86,
- "partite_distinte": 86,
+ "aggiornato": "2026-11-28T22:09:57",
+ "pronostici_totali": 78,
+ "partite_distinte": 78,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
- "verificati": 72,
- "colti": 31,
- "acc_pct": 43.1,
- "prob_media_pct": 60.2,
- "scarto_pp": -17.2,
+ "verificati": 77,
+ "colti": 36,
+ "acc_pct": 46.8,
+ "prob_media_pct": 60.4,
+ "scarto_pp": -13.6,
  "per_mercato": {
   "1X2": {
-   "n": 12,
-   "acc_pct": 58.3
+   "n": 14,
+   "acc_pct": 64.3
   },
   "GG/NG": {
-   "n": 30,
-   "acc_pct": 40.0
+   "n": 32,
+   "acc_pct": 43.8
   },
   "O/U 2.5": {
-   "n": 30,
-   "acc_pct": 40.0
+   "n": 31,
+   "acc_pct": 41.9
   }
  },
  "per_giorno": [
@@ -74,11 +74,11 @@
   },
   {
    "data": "2026-11-28",
-   "pronostici": 6,
-   "colti": 3,
-   "acc_pct": 50.0,
-   "prob_media": 56.8
+   "pronostici": 11,
+   "colti": 8,
+   "acc_pct": 72.7,
+   "prob_media": 59.6
   }
  ],
- "non_verificabili": 14
+ "non_verificabili": 1
 }

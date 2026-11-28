@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-11-28T18:30:51",
- "stato": "ok",
+ "aggiornato": "2026-11-28T22:17:03",
+ "stato": "vuoto",
  "richieste_usate": 3,
- "quote": 203,
- "righe": 77,
+ "quote": 0,
+ "righe": 0,
  "copertura": {
   "ok": true,
   "italy": 46,
