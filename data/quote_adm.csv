@@ -1,117 +1,122 @@
 data,lega,partita,mercato,esito,quota_adm_best,book,n_book,aggiornato
-2026-11-29,Ligue 1,Lione - Monaco,2.5,O2.5,1.25,sunbet,38,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lione - Monaco,2.5,U2.5,4.0,888sport,38,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,2.5,O2.5,1.14,winamax,22,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,2.5,U2.5,5.8,stanleybet,22,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lille - Auxerre,2.5,O2.5,1.25,888sport,35,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lille - Auxerre,2.5,U2.5,3.8,goldbet,35,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lens - Le Havre,2.5,O2.5,1.18,winamax,42,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lens - Le Havre,2.5,U2.5,5.0,888sport,42,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco  - Angers,2.5,O2.5,1.17,winamax,42,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco  - Angers,2.5,U2.5,5.4,888sport,42,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lione - Monaco,gg,GG,1.66,sunbet,38,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lione - Monaco,gg,NG,2.25,snai,38,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,gg,GG,1.58,winamax,23,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,gg,NG,2.45,eurobet,23,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lille - Auxerre,gg,GG,1.92,stake,36,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lille - Auxerre,gg,NG,1.95,snai,36,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lens - Le Havre,gg,GG,1.76,winamax,46,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Lens - Le Havre,gg,NG,2.1,eurobet,46,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco  - Angers,gg,GG,1.9,winamax,46,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco  - Angers,gg,NG,1.9,winamax,46,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Strasburgo - Lorient,gg,GG,1.82,winamax,40,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Strasburgo - Lorient,gg,NG,2.0,snai,40,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Paris FC - Le Mans,gg,GG,1.82,winamax,46,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Paris FC - Le Mans,gg,NG,2.0,eurobet,46,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Troyes - Lione,gg,GG,1.72,snai,36,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Troyes - Lione,gg,NG,2.1,eurobet,36,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Rennes - Brest,gg,GG,1.64,winamax,27,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Rennes - Brest,gg,NG,2.4,snai,27,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Marsiglia - Nizza,gg,GG,1.54,winamax,19,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Marsiglia - Nizza,gg,NG,2.45,leovegas,19,2026-11-29T18:32:18
-2026-11-30,Ligue 1,Js El Biar - Aso Chlef,gg,GG,2.27,stanleybet,37,2026-11-29T18:32:18
-2026-11-30,Ligue 1,Js El Biar - Aso Chlef,gg,NG,1.58,eurobet,37,2026-11-29T18:32:18
-2026-11-30,Ligue 1,Usm Khenchela - Es Setif,gg,GG,2.11,stanleybet,35,2026-11-29T18:32:18
-2026-11-30,Ligue 1,Usm Khenchela - Es Setif,gg,NG,1.65,bwin,35,2026-11-29T18:32:18
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,gg,GG,2.2,stanleybet,12,2026-11-29T18:32:18
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,gg,NG,1.62,bwin,12,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,gg,GG,1.53,betpassion,21,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,gg,NG,2.46,betpassion,21,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lyon - Monaco,gg,GG,1.6,quigioco,1,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lyon - Monaco,gg,NG,2.19,quigioco,1,2026-11-29T18:32:18
-2026-11-30,Ligue 1,US Biskra - MB Rouisset,gg,GG,2.6,winamax,5,2026-11-29T18:32:18
-2026-11-30,Ligue 1,US Biskra - MB Rouisset,gg,NG,1.46,fastbet,5,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco - Angers,gg,GG,4.45,betflag,6,2026-11-29T18:32:18
-2026-12-05,Ligue 1,Monaco - Angers,gg,NG,1.19,fastbet,6,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Troyes - Lyon,gg,GG,1.66,quigioco,1,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Troyes - Lyon,gg,NG,2.08,quigioco,1,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Marseille - Nice,gg,GG,1.55,stake,4,2026-11-29T18:32:18
-2026-12-06,Ligue 1,Marseille - Nice,gg,NG,2.4,quigioco,4,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Toulouse - PSG,gg,GG,3.4,leovegas,5,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Toulouse - PSG,gg,NG,1.27,fastbet,5,2026-11-29T18:32:18
-2026-12-05,Ligue 1,AS Monaco - Angers,gg,GG,3.33,fastbet,5,2026-11-29T18:32:18
-2026-12-05,Ligue 1,AS Monaco - Angers,gg,NG,1.29,stake,5,2026-11-29T18:32:18
-2026-11-30,Ligue 1,US BISKRA - Rouissat,gg,GG,2.5,goldbet,4,2026-11-29T18:32:18
-2026-11-30,Ligue 1,US BISKRA - Rouissat,gg,NG,1.4,goldbet,4,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa FC - PSG,gg,GG,1.56,eplay24,16,2026-11-29T18:32:18
-2026-12-04,Ligue 1,Tolosa FC - PSG,gg,NG,2.35,goldbet,16,2026-11-29T18:32:18
-2026-11-29,Ligue 1,Lione - Monaco,1x2,1,2.37,sunbet,38,2026-11-29T18:32:19
-2026-11-29,Ligue 1,Lione - Monaco,1x2,X,3.5,888sport,38,2026-11-29T18:32:19
-2026-11-29,Ligue 1,Lione - Monaco,1x2,2,3.1,snai,38,2026-11-29T18:32:19
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,1,5.6,totosi,23,2026-11-29T18:32:19
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,X,4.8,giocodigitale,23,2026-11-29T18:32:19
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,2,1.51,totosi,23,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,1,1.6,betitaly,36,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,X,4.2,888sport,36,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,2,6.0,888sport,36,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,1,1.46,giocodigitale,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,X,4.9,totosi,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,2,6.7,betitaly,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,1,1.32,vincitu,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,X,5.8,totosi,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,2,9.5,888sport,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,1,2.12,vincitu,40,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,X,3.45,888sport,40,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,2,3.55,888sport,40,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,1,1.45,betitaly,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,X,4.9,totosi,46,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,2,7.0,888sport,46,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lione,1x2,1,4.0,snai,36,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lione,1x2,X,3.65,eurobet,36,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lione,1x2,2,1.92,888sport,36,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Rennes - Brest,1x2,1,1.97,fastbet,27,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Rennes - Brest,1x2,X,3.9,888sport,27,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Rennes - Brest,1x2,2,4.1,888sport,27,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,1,1.94,eplay24,19,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,X,3.85,888sport,19,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,2,3.7,888sport,19,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Js El Biar - Aso Chlef,1x2,1,1.92,fastbet,37,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Js El Biar - Aso Chlef,1x2,X,2.95,bwin,37,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Js El Biar - Aso Chlef,1x2,2,4.5,betpassion,37,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Usm Khenchela - Es Setif,1x2,1,2.35,goldbet,35,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Usm Khenchela - Es Setif,1x2,X,2.85,bwin,35,2026-11-29T18:32:19
-2026-11-30,Ligue 1,Usm Khenchela - Es Setif,1x2,2,3.25,eurobet,35,2026-11-29T18:32:19
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,1,2.65,bwin,17,2026-11-29T18:32:19
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,X,2.65,stanleybet,17,2026-11-29T18:32:19
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,2,2.85,eurobet,17,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,1,1.97,vincitu,19,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,X,3.8,totosi,19,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,2,3.6,eurobet,19,2026-11-29T18:32:19
-2026-11-29,Ligue 1,Lyon - Monaco,1x2,1,2.31,quigioco,1,2026-11-29T18:32:19
-2026-11-29,Ligue 1,Lyon - Monaco,1x2,X,3.4,quigioco,1,2026-11-29T18:32:19
-2026-11-29,Ligue 1,Lyon - Monaco,1x2,2,3.0,quigioco,1,2026-11-29T18:32:19
-2026-11-30,Ligue 1,US Biskra - MB Rouisset,1x2,1,2.2,fastbet,5,2026-11-29T18:32:19
-2026-11-30,Ligue 1,US Biskra - MB Rouisset,1x2,X,2.71,zonagioco,5,2026-11-29T18:32:19
-2026-11-30,Ligue 1,US Biskra - MB Rouisset,1x2,2,3.8,zonagioco,5,2026-11-29T18:32:19
-2026-12-01,Ligue 1,JS Saoura - JS Kabylie,1x2,1,3.5,marathonbet,9,2026-11-29T18:32:19
-2026-12-01,Ligue 1,JS Saoura - JS Kabylie,1x2,X,1.83,bwin,9,2026-11-29T18:32:19
-2026-12-01,Ligue 1,JS Saoura - JS Kabylie,1x2,2,3.65,marathonbet,9,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,1,2.06,fastbet,3,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,X,3.38,fastbet,3,2026-11-29T18:32:19
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,2,3.65,fastbet,3,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lyon,1x2,1,3.8,quigioco,1,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lyon,1x2,X,3.55,quigioco,1,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Troyes - Lyon,1x2,2,1.87,quigioco,1,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marseille - Nice,1x2,1,1.94,quigioco,4,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marseille - Nice,1x2,X,3.84,fastbet,4,2026-11-29T18:32:19
-2026-12-06,Ligue 1,Marseille - Nice,1x2,2,3.65,fastbet,4,2026-11-29T18:32:19
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,2.5,O2.5,1.19,giocodigitale,10,2026-11-29T22:19:59
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,2.5,U2.5,4.4,winamax,10,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,2.5,O2.5,1.18,fastbet,30,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,2.5,U2.5,4.75,giocodigitale,30,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,2.5,O2.5,1.18,fastbet,36,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,2.5,U2.5,4.9,leovegas,36,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Norimberga - Bochum,2.5,O2.5,1.15,daznbet,15,2026-11-29T22:19:59
+2026-12-05,2. Bundesliga,Norimberga - Bochum,2.5,U2.5,5.25,bwin,15,2026-11-29T22:19:59
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,gg,GG,1.6,betpassion,10,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,gg,NG,2.25,snai,10,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,gg,GG,1.62,stake,32,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,gg,NG,2.4,snai,32,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,gg,GG,1.55,stake,38,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,gg,NG,2.6,snai,38,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Norimberga - Bochum,gg,GG,1.48,goldbet,15,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Norimberga - Bochum,gg,NG,2.75,snai,15,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlino,gg,GG,1.4,giocodigitale,10,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlino,gg,NG,2.9,snai,10,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburgo,gg,GG,1.4,goldbet,26,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburgo,gg,NG,3.0,eurobet,26,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt - Eintracht Braunschweig,gg,GG,1.49,winamax,6,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt - Eintracht Braunschweig,gg,NG,2.6,snai,6,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,St. Pauli - Heidenheim,gg,GG,1.53,stake,18,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,St. Pauli - Heidenheim,gg,NG,2.5,snai,18,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Dsc Arminia Bielefeld - Sg Dynamo Dresden,gg,GG,1.57,vincitu,17,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Dsc Arminia Bielefeld - Sg Dynamo Dresden,gg,NG,2.3,eurobet,17,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Norimberga - Vfl Bochum 1848,gg,GG,1.48,vincitu,17,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Norimberga - Vfl Bochum 1848,gg,NG,2.65,eurobet,17,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,St. Pauli - 1. Fc Heidenheim 1846,gg,GG,1.48,vincitu,16,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,St. Pauli - 1. Fc Heidenheim 1846,gg,NG,2.47,vincitu,16,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Sv Darmstadt 98 - Eintracht Braunschweig,gg,GG,1.5,goldbet,24,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Sv Darmstadt 98 - Eintracht Braunschweig,gg,NG,2.55,eurobet,24,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Energie Cottbus - Osnabruck,gg,GG,3.1,leovegas,3,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Energie Cottbus - Osnabruck,gg,NG,1.3,leovegas,3,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dynamo Dresden,gg,GG,1.65,stake,7,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dynamo Dresden,gg,NG,2.25,daznbet,7,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,1. FC Kaiserslautern - Greuther Fürth,gg,GG,1.5,leovegas,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,1. FC Kaiserslautern - Greuther Fürth,gg,NG,2.32,leovegas,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,1. FC Norimberga - VfL Bochum,gg,GG,1.4,leovegas,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,1. FC Norimberga - VfL Bochum,gg,NG,2.6,leovegas,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Karlsruhe SC - Holstein Kiel,gg,GG,3.65,betflag,4,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Karlsruhe SC - Holstein Kiel,gg,NG,1.27,leovegas,4,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover 96 - Hertha Berlino,gg,GG,1.42,winamax,4,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover 96 - Hertha Berlino,gg,NG,2.75,leovegas,4,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,VfL Wolfsburg - 1. FC Magdeburg,gg,GG,1.35,leovegas,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,VfL Wolfsburg - 1. FC Magdeburg,gg,NG,2.75,leovegas,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,FC St. Pauli - 1. FC Heidenheim,gg,GG,1.42,leovegas,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,FC St. Pauli - 1. FC Heidenheim,gg,NG,2.55,leovegas,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt 98 - Eintracht Braunschweig,gg,GG,3.6,betflag,4,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt 98 - Eintracht Braunschweig,gg,NG,1.26,leovegas,4,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Fürth,gg,GG,3.9,betflag,1,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Fürth,gg,NG,1.19,betflag,1,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Cottbus - VfL Osnabruck,gg,GG,1.5,stake,3,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Cottbus - VfL Osnabruck,gg,NG,2.5,stake,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Nurnberg - Bochum,gg,GG,1.5,stake,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Nurnberg - Bochum,gg,NG,2.5,stake,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlin,gg,GG,1.42,stake,3,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlin,gg,NG,2.7,stake,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt - Braunschweig,gg,GG,1.53,stake,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Darmstadt - Braunschweig,gg,NG,2.4,stake,3,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburg,gg,GG,1.42,stake,7,2026-11-29T22:20:00
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburg,gg,NG,2.8,betpassion,7,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha,gg,GG,1.43,daznbet,1,2026-11-29T22:20:00
+2026-12-05,2. Bundesliga,Hannover - Hertha,gg,NG,2.65,daznbet,1,2026-11-29T22:20:00
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,1x2,1,1.98,giocodigitale,10,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,1x2,X,3.7,bwin,10,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dinamo Dresda,1x2,2,3.7,betpassion,10,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,1x2,1,1.8,giocodigitale,32,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,1x2,X,4.0,giocodigitale,32,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Kaiserslautern - Greuther Furth,1x2,2,4.15,goldbet,32,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,1x2,1,2.55,giocodigitale,38,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,1x2,X,3.6,giocodigitale,38,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Karlsruhe - Holstein Kiel,1x2,2,2.71,vincitu,38,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Bochum,1x2,1,2.1,giocodigitale,15,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Bochum,1x2,X,3.8,giocodigitale,15,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Bochum,1x2,2,3.2,betpassion,15,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlino,1x2,1,2.95,giocodigitale,10,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlino,1x2,X,3.75,snai,10,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover - Hertha Berlino,1x2,2,2.2,bwin,10,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburgo,1x2,1,1.82,giocodigitale,26,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburgo,1x2,X,4.2,giocodigitale,26,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - Magdeburgo,1x2,2,3.9,goldbet,26,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Darmstadt - Eintracht Braunschweig,1x2,1,2.2,bwin,6,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Darmstadt - Eintracht Braunschweig,1x2,X,3.75,giocodigitale,6,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Darmstadt - Eintracht Braunschweig,1x2,2,2.95,giocodigitale,6,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - Heidenheim,1x2,1,2.15,snai,18,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - Heidenheim,1x2,X,3.7,giocodigitale,18,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - Heidenheim,1x2,2,3.15,betpassion,18,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Dsc Arminia Bielefeld - Sg Dynamo Dresden,1x2,1,1.93,bgame,17,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Dsc Arminia Bielefeld - Sg Dynamo Dresden,1x2,X,3.65,vincitu,17,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Dsc Arminia Bielefeld - Sg Dynamo Dresden,1x2,2,3.65,vincitu,17,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Vfl Bochum 1848,1x2,1,2.06,vincitu,17,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Vfl Bochum 1848,1x2,X,3.65,vincitu,17,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Norimberga - Vfl Bochum 1848,1x2,2,3.2,vincitu,17,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - 1. Fc Heidenheim 1846,1x2,1,2.05,eurobet,16,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - 1. Fc Heidenheim 1846,1x2,X,3.75,vincitu,16,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,St. Pauli - 1. Fc Heidenheim 1846,1x2,2,3.15,vincitu,16,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Sv Darmstadt 98 - Eintracht Braunschweig,1x2,1,2.25,leovegas,24,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Sv Darmstadt 98 - Eintracht Braunschweig,1x2,X,3.65,vincitu,24,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Sv Darmstadt 98 - Eintracht Braunschweig,1x2,2,2.95,vincitu,24,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dynamo Dresden,1x2,1,1.91,leovegas,7,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dynamo Dresden,1x2,X,3.75,stake,7,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Arminia Bielefeld - Dynamo Dresden,1x2,2,3.75,fastbet,7,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Energie Cottbus - Osnabruck,1x2,1,2.65,betpassion,8,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Energie Cottbus - Osnabruck,1x2,X,3.6,betpassion,8,2026-11-29T22:20:01
+2026-12-04,2. Bundesliga,Energie Cottbus - Osnabruck,1x2,2,2.43,leovegas,8,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Nurnberg - Bochum,1x2,1,2.52,zonagioco,2,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Nurnberg - Bochum,1x2,X,2.43,zonagioco,2,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Nurnberg - Bochum,1x2,2,3.45,zonagioco,2,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - FC Magdeburg,1x2,1,1.75,betpassion,7,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - FC Magdeburg,1x2,X,4.25,betpassion,7,2026-11-29T22:20:01
+2026-12-06,2. Bundesliga,Wolfsburg - FC Magdeburg,1x2,2,4.0,fastbet,7,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Kaiserslautern - Greuther Fürth,1x2,1,1.82,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Kaiserslautern - Greuther Fürth,1x2,X,3.65,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Kaiserslautern - Greuther Fürth,1x2,2,3.55,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Norimberga - VfL Bochum,1x2,1,1.95,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Norimberga - VfL Bochum,1x2,X,3.65,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,1. FC Norimberga - VfL Bochum,1x2,2,3.15,leovegas,3,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover 96 - Hertha Berlino,1x2,1,2.65,winamax,4,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover 96 - Hertha Berlino,1x2,X,3.65,leovegas,4,2026-11-29T22:20:01
+2026-12-05,2. Bundesliga,Hannover 96 - Hertha Berlino,1x2,2,2.28,leovegas,4,2026-11-29T22:20:01
