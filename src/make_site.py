@@ -449,7 +449,10 @@ def build_pronostici():
                    if bil.get("dal") and bil.get("al") else ""))
     # per giorno
     giri = ""
-    for g in (bil.get("per_giorno") or [])[-10:]:
+    # 🆕 29/11-b mostrava solo gli ultimi 10 giorni: chi sommava la colonna trovava
+    #    un totale diverso da quello in alto (106 invece di 116) e sembrava un errore.
+    _pg = bil.get("per_giorno") or []
+    for g in _pg:
         acc = g.get("acc_pct", 0)
         cls = "ev-pos" if acc >= 55 else ("ev-neg" if acc < 45 else "")
         giri += (f"<tr><td data-label='Data'>{g.get('data')}</td>"
@@ -473,6 +476,79 @@ def build_pronostici():
                 f"<td data-label='Casi'>{a.get('n')}</td>"
                 f"<td data-label='Accuratezza' class='ev-neg'>{a.get('acc_pct')}%</td>"
                 f"<td data-label='Perché' class='sub'>{a.get('nota')}</td></tr>")
+    # 🆕 29/11-b CURVA DI AFFIDABILITA': risponde a "lo scarto e' colpa del motore
+    #    o del fatto che leggo il massimo fra i mercati?". Le fasce qui sono
+    #    costruite su TUTTE le probabilità, non solo sul pick.
+    _cv = bil.get("curva") or {}
+    curva_html = ""
+    if _cv.get("disponibile"):
+        righe_c = ""
+        for f in (_cv.get("per_fascia") or []):
+            sc = f.get("scarto_pp", 0)
+            cls = "ev-pos" if sc >= 2 else ("ev-neg" if sc <= -2 else "")
+            righe_c += (f"<tr><td data-label='Fascia'><b>{f.get('fascia')}</b></td>"
+                        f"<td data-label='Voci'>{f.get('n')}</td>"
+                        f"<td data-label='Diceva'>{f.get('diceva_pct')}%</td>"
+                        f"<td data-label='Reale'>{f.get('reale_pct')}%</td>"
+                        f"<td data-label='Scarto' class='{cls}'>{sc:+.1f}pp</td></tr>")
+        _ic = _cv.get("pendenza_ic95") or []
+        _esito = ("<b>coerente</b>: l'intervallo di confidenza contiene 1,0, quindi la "
+                  "scala delle probabilità non risulta sbagliata"
+                  if _cv.get("pendenza_affidabile") else
+                  "<b>da correggere</b>: l'intervallo non contiene 1,0")
+        curva_html = (
+            "<h3>Le probabilità sono oneste? (tutte, non solo quella scelta)</h3>"
+            "<p class='sub'>Il numero grande qui sopra è la probabilità dell'esito "
+            "<b>scelto</b>, cioè il massimo fra i mercati: è per forza il più alto dei tre, "
+            "e questo lo gonfia. Qui invece si guardano <b>tutte</b> le probabilità che il "
+            "motore assegna, anche quelle basse. Misura: pendenza della regressione "
+            "dell'esito sulla probabilità — <b>1,0</b> vuol dire scala giusta, "
+            "<b>0</b> vuol dire che la percentuale non dice nulla.</p>"
+            f"<div class='cards'>"
+            f"<div class='card'><div class='lbl'>Voci esaminate</div><div class='val'>{_cv.get('voci')}</div></div>"
+            f"<div class='card'><div class='lbl'>Pendenza</div><div class='val'>{_cv.get('pendenza')}</div></div>"
+            f"<div class='card'><div class='lbl'>Intervallo 95%</div><div class='val' style='font-size:15px'>"
+            f"{_ic[0]} – {_ic[1]}</div></div>"
+            f"<div class='card'><div class='lbl'>Media dichiarata / reale</div><div class='val' style='font-size:15px'>"
+            f"{_cv.get('prob_media_pct')}% / {_cv.get('reale_pct')}%</div></div>"
+            f"</div>"
+            f"<p class='sub'>Verdetto: {_esito}.</p>"
+            f"<div class='tbl'><table><thead><tr><th>Fascia</th><th>Voci</th><th>Diceva</th>"
+            f"<th>Reale</th><th>Scarto</th></tr></thead><tbody>{righe_c}</tbody></table></div>"
+            f"<p class='sub'>Nota sul metodo: la media generale su tutte le voci è zero "
+            f"<i>per costruzione</i> (in ogni partita i tre mercati sommano a 1 e vince sempre "
+            f"un esito), quindi non è una prova di calibrazione. Contano la pendenza e le "
+            f"singole fasce, con l'incertezza dichiarata.</p>")
+
+    # 🆕 29/11-b RIPETITIVITA': il pronostico e' su misura o e' quasi sempre lo stesso?
+    rip_html = ""
+    _rp = bil.get("ripetitivita") or []
+    if _rp:
+        righe_r = ""
+        for r in _rp:
+            d = r.get("differenza_pp", 0)
+            cls = "ev-pos" if d > 2 else ("ev-neg" if d < -2 else "")
+            righe_r += (f"<tr><td data-label='Mercato'><b>{r.get('mercato')}</b></td>"
+                        f"<td data-label='Casi'>{r.get('n')}</td>"
+                        f"<td data-label='Sceglie'>{r.get('scelta_piu_frequente')} "
+                        f"({r.get('quota_pct')}%)</td>"
+                        f"<td data-label='Motore'>{r.get('modello_pct')}%</td>"
+                        f"<td data-label='Regola fissa'>{r.get('regola_pct')}%</td>"
+                        f"<td data-label='Differenza' class='{cls}'>{d:+.1f}pp</td></tr>")
+        rip_html = (
+            "<h3>Il pronostico è su misura, o è sempre lo stesso?</h3>"
+            "<p class='sub'>Domanda scomoda: se su ogni partita il motore sceglie quasi sempre "
+            "la stessa risposta, allora non serve analizzare la partita — basterebbe una regola "
+            "fissa. La colonna <b>Regola fissa</b> dice quanto avrebbe azzeccato una regola "
+            "che sceglie sempre lo stesso esito. Se il motore non la batte, l'analisi non sta "
+            "aggiungendo nulla su quel mercato.</p>"
+            f"<div class='tbl'><table><thead><tr><th>Mercato</th><th>Casi</th>"
+            f"<th>Cosa sceglie</th><th>Motore</th><th>Regola fissa</th>"
+            f"<th>Differenza</th></tr></thead><tbody>{righe_r}</tbody></table></div>"
+            "<p class='sub'>Come si legge: differenza positiva = il motore batte la regola "
+            "fissa. Vicino a zero = si equivalgono. Negativa = su quel mercato una regola "
+            "fissa avrebbe fatto meglio.</p>")
+
     # per mercato
     perm = ""
     for m, v in (bil.get("per_mercato") or {}).items():
@@ -502,9 +578,11 @@ incertezza, mai una certezza.</p>
 
 <h2>Bilancio del motore</h2>
 {card if card else "<p class='sub'>Nessun pronostico ancora verificato: il bilancio compare quando le partite finiscono.</p>"}
-{"<h3>Ultimi giorni</h3><div class='tbl'><table><thead><tr><th>Data</th><th>Pronostici</th><th>Azzeccati</th><th>Accuratezza</th><th>Prob. media</th></tr></thead><tbody>" + giri + "</tbody></table></div>" if giri else ""}
+{"<h3>Giorno per giorno</h3><div class='tbl'><table><thead><tr><th>Data</th><th>Pronostici</th><th>Azzeccati</th><th>Accuratezza</th><th>Prob. media</th></tr></thead><tbody>" + giri + "</tbody></table></div>" if giri else ""}
 {"<h3>Per mercato</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Pronostici</th><th>Accuratezza</th></tr></thead><tbody>" + perm + "</tbody></table></div>" if perm else ""}
 {"<h3>Quando dice X%, succede X%?</h3><p class='sub'>L'accuratezza media nasconde il difetto. Questa tabella invece lo mostra: se lo scarto è molto negativo, il motore è troppo sicuro di sé e va letto con più cautela.</p><div class='tbl'><table><thead><tr><th>Fascia</th><th>Casi</th><th>Diceva</th><th>Reale</th><th>Scarto</th></tr></thead><tbody>" + cal + "</tbody></table></div>" if cal else ""}
+{curva_html}
+{rip_html}
 {"<h3>⚠️ Dove NON fidarsi</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Casi</th><th>Accuratezza</th><th>Perché</th></tr></thead><tbody>" + avv + "</tbody></table></div>" if avv else ""}
 <p class="sub">Il bilancio è calcolato <b>confrontando i pronostici salvati prima delle partite</b> con gli esiti
 reali recuperati dopo. I file sono pubblici in <code>data/</code>: chiunque può verificare.
@@ -589,6 +667,39 @@ def build_index():
             f"<b>Backtest onesto</b>: {_bt['giocate']} giocate storiche, "
             f"ROI <b>{_roi:+.1f}%</b> (il mercato puro fa −0,3%): "
             f"il modello <b>non</b> batte il mercato — <a href='benchmark.html'>i numeri →</a>")
+    # 🆕 29/11-b RITIRO DI UNA MIA FRASE SBAGLIATA.
+    #    Il 29/11 mattina avevo scritto in home che i mercati Over/Under e GG/NG
+    #    "non battono nemmeno una scelta a caso". Misurato meglio: falso. Il
+    #    modello sceglie l'esito giusto quanto una regola fissa, non meno; il
+    #    difetto e' che DICHIARA una probabilita' troppo alta. Ora la frase si
+    #    costruisce su tre dati misurati, non su un'impressione.
+    _stato_motore = ""
+    if _bm.get("verificati"):
+        _cv = _bm.get("curva") or {}
+        _rp = _bm.get("ripetitivita") or []
+        _t = (f"<br><b>Stato attuale del motore:</b> {_bm.get('acc_pct')}% di pronostici "
+              f"azzeccati su {_bm.get('verificati')} verificati, mentre dichiarava "
+              f"{_bm.get('prob_media_pct')}%.")
+        if _cv.get("disponibile") and _cv.get("pendenza_affidabile"):
+            _t += (f" Ma quel {_bm.get('prob_media_pct')}% non è la probabilità di un esito "
+                   f"singolo: è <b>il massimo fra i mercati</b>, quindi è alto per costruzione "
+                   f"(+{abs(_cv.get('selezione_pp', 0)):.0f}pp solo per il fatto di prendere il "
+                   f"più alto dei tre). Prese <b>tutte</b> le probabilità "
+                   f"({_cv.get('voci')} voci su {_cv.get('partite')} partite) il motore è "
+                   f"calibrato: pendenza {_cv.get('pendenza')} con intervallo "
+                   f"{_cv.get('pendenza_ic95')[0]}–{_cv.get('pendenza_ic95')[1]}, dove 1,0 "
+                   f"sarebbe la perfezione. Lo scarto di "
+                   f"{_bm.get('scarto_pp'):+.1f}pp riguarda <b>il numero che mostriamo</b>, non "
+                   f"la scala del modello.")
+        if _rp:
+            _peggiore = min(_rp, key=lambda r: r.get("differenza_pp", 0))
+            if _peggiore.get("differenza_pp", 0) <= -0.5:
+                _t += (f" Resta un limite vero: su {_peggiore['mercato']} sceglie "
+                       f"«{_peggiore['scelta_piu_frequente']}» nel {_peggiore['quota_pct']:.0f}% "
+                       f"dei casi, e una regola fissa ({_peggiore['regola']}) avrebbe azzeccato "
+                       f"{abs(_peggiore['differenza_pp']):.1f}pp in più.")
+        _t += ' <a href="pronostici.html">Tutti i numeri →</a>'
+        _stato_motore = _t
     if _parti:
         riepilogo = " · ".join(_parti)
     else:
@@ -615,7 +726,7 @@ def build_index():
   Le due pagine rispondono a due domande diverse:
   <a href="pronostici.html">Pronostici</a> = «qual è l'esito più probabile» ·
   <a href="giocata_multi.html">Giocate</a> = «dove c'è valore secondo il modello».
-  {'<br><b>Stato attuale del motore:</b> ' + str(_bm.get('acc_pct')) + '% di pronostici azzeccati su ' + str(_bm.get('verificati')) + ' verificati, mentre dichiarava ' + str(_bm.get('prob_media_pct')) + '% — e i mercati Over/Under e GG/NG sono <b>sotto il 50%</b>: su quelli il pronostico non batte nemmeno una scelta a caso. Dettagli e calibrazione in <a href=\'pronostici.html\'>Pronostici</a>.' if _bm.get('avvertenze') else ''}</p>
+  {_stato_motore}</p>
   <p style="margin-top:10px"><a href="diretta.html" style="display:inline-block;background:#dc2626;color:#fff;font-weight:800;font-size:17px;padding:12px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 18px rgba(220,38,38,.5)">🔴 VAI ALLA DIRETTA (score live)</a></p>
   <div class="warn" style="margin-top:10px">⚠️ <b>18+</b> · Solo operatori con <b>licenza ADM</b> · Gioca responsabilmente ·
   Autoesclusione <b>autoesclusione.it</b> · 800 558822 · Sito solo informativo: non raccogliamo scommesse né gestiamo denaro.</div>

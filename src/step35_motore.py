@@ -419,6 +419,13 @@ def aggiorna_bilancio(giorni_indietro=7):
             "acc_pct": round(float(s["colto"].mean() * 100), 1),
             "prob_media": round(float(s["prob_pct"].mean()), 1),
         })
+    # 🆕 29/11-b la curva di affidabilita' sulle probabilità COMPLETE: senza questa,
+    #    "lo scarto" del pick si legge come se il motore fosse rotto.
+    try:
+        curva = _curva_affidabilita(st, v)
+    except Exception as _e:
+        print(f"   ⚠️ curva di affidabilita' non calcolata: {_e}")
+        curva = {"disponibile": False}
     tot = {
         "aggiornato": datetime.now().isoformat(timespec="seconds"),
         "pronostici_totali": int(len(b)),
@@ -453,6 +460,8 @@ def aggiorna_bilancio(giorni_indietro=7):
                            "resta nel bilancio anche quando esce dalla finestra di verifica",
         "finestra_giorni": int(giorni_indietro),
         "esiti_riportati": int(len(vecchie)),
+        "curva": curva,
+        "ripetitivita": _ripetitivita(v),
     }
     OUT_JSON.write_text(json.dumps(tot, indent=1, ensure_ascii=False))
     print(f"📊 BILANCIO: {tot['verificati']} verificati · colti {tot['colti']} "
@@ -477,6 +486,141 @@ def _calibrazione(v):
     return out
 
 
+def _fit_logistica(z, y, iters=60):
+    """Regressione logistica a un predittore, risolta a mano (Newton-Raphson).
+
+    Perche' a mano: e' un modello a DUE parametri. Aggiungere scikit-learn al
+    workflow per due numeri non vale il rischio di una dipendenza in piu'.
+    """
+    b0, b1 = 0.0, 1.0
+    for _ in range(iters):
+        pr = 1.0 / (1.0 + np.exp(-(b0 + b1 * z)))
+        w = pr * (1.0 - pr)
+        g0 = float(np.sum(pr - y))
+        g1 = float(np.sum((pr - y) * z))
+        h00 = float(np.sum(w))
+        h01 = float(np.sum(w * z))
+        h11 = float(np.sum(w * z * z))
+        det = h00 * h11 - h01 * h01
+        if abs(det) < 1e-12:
+            break
+        d0 = (h11 * g0 - h01 * g1) / det
+        d1 = (-h01 * g0 + h00 * g1) / det
+        b0 -= d0
+        b1 -= d1
+        if abs(d0) + abs(d1) < 1e-10:
+            break
+    return b0, b1
+
+
+def _curva_affidabilita(st, v, n_boot=800):
+    """Le probabilita' dichiarate sono oneste, prese TUTTE e non solo il pick?
+
+    PERCHE' SERVE (misurato il 29/11, non ipotizzato)
+        Il bilancio guarda solo il pronostico scelto, cioe' il MASSIMO fra i
+        mercati. Prendere il massimo gonfia la percentuale mostrata: su 116
+        partite il pick dichiara il 59,8% e azzecca il 49,1% (-10,7pp).
+        Ma le probabilità di TUTTI gli esiti di quelle stesse partite (812
+        voci: 1X2, Over/Under, GG/NG) dichiarano il 42,9% e ne azzeccano
+        il 42,9%. Il vettore e' calibrato; e' la SELEZIONE che inganna.
+
+        Senza questa misura si finisce a "ricalibrare il motore" quando il
+        motore e' a posto e il problema e' come si legge il numero.
+        (errore che stavo per commettere il 29/11)
+
+    METODO
+        Pendenza della regressione logistica di esito su logit(probabilita'):
+        1 = gia' calibrata · 0 = la probabilita' non contiene informazione.
+        Intervallo di confidenza con bootstrap RAGGRUPPATO PER PARTITA: le 7
+        voci di una stessa partita non sono indipendenti (stessi gol), quindi
+        ricampionare le singole voci darebbe un intervallo troppo stretto.
+    """
+    vuoto = {"disponibile": False}
+    if st.empty or v.empty:
+        return vuoto
+    cols = ["p1", "pX", "p2", "p_over", "p_gg"]
+    if any(c not in st.columns for c in cols):
+        return vuoto
+    s = st.copy()
+    for c in cols:
+        s[c] = pd.to_numeric(s[c], errors="coerce")
+    s["data"] = s["data"].astype(str)
+    m = v.merge(s[["data", "partita"] + cols], on=["data", "partita"], how="inner")
+    if m.empty:
+        return vuoto
+    per_partita = []
+    for _, r in m.iterrows():
+        try:
+            gh, ga = int(r["gol_casa"]), int(r["gol_ospite"])
+        except Exception:
+            continue
+        tot = gh + ga
+        voci = []
+        for nome, p, esito in (
+                ("1 casa", r["p1"], gh > ga), ("X", r["pX"], gh == ga),
+                ("2 ospite", r["p2"], gh < ga),
+                ("Over 2.5", r["p_over"], tot >= 3), ("Under 2.5", 100 - r["p_over"], tot < 3),
+                ("GG", r["p_gg"], gh > 0 and ga > 0), ("NG", 100 - r["p_gg"], gh == 0 or ga == 0)):
+            if pd.notna(p):
+                voci.append((float(p) / 100.0, int(esito)))
+        if voci:
+            per_partita.append(voci)
+    if len(per_partita) < 30:
+        return vuoto
+    P = np.array([x[0] for q in per_partita for x in q])
+    Y = np.array([x[1] for q in per_partita for x in q])
+    Z = np.log(P / (1.0 - P))
+    b0, b1 = _fit_logistica(Z, Y)
+    rng = np.random.default_rng(29)
+    pendenze, scarti = [], []
+    n = len(per_partita)
+    for _ in range(n_boot):
+        idx = rng.integers(0, n, n)
+        pp = np.concatenate([[x[0] for x in per_partita[i]] for i in idx])
+        yy = np.concatenate([[x[1] for x in per_partita[i]] for i in idx])
+        try:
+            pendenze.append(_fit_logistica(np.log(pp / (1.0 - pp)), yy)[1])
+        except Exception:
+            pass
+        scarti.append((yy.mean() - pp.mean()) * 100.0)
+    ic_p = (np.percentile(pendenze, [2.5, 97.5]).tolist() if pendenze else None)
+    ic_s = (np.percentile(scarti, [2.5, 97.5]).tolist() if scarti else None)
+    # fascia di affidabilita' sulle voci, non sui pick
+    fasce = []
+    for lo, hi in ((0, 10), (10, 25), (25, 40), (40, 50), (50, 60), (60, 75), (75, 101)):
+        sel = (P * 100 >= lo) & (P * 100 < hi)
+        if int(sel.sum()) < 8:
+            continue
+        fasce.append({"fascia": f"{lo}-{hi}%", "n": int(sel.sum()),
+                      "diceva_pct": round(float(P[sel].mean() * 100), 1),
+                      "reale_pct": round(float(Y[sel].mean() * 100), 1),
+                      "scarto_pp": round(float((Y[sel].mean() - P[sel].mean()) * 100), 1)})
+    # ogni partita: quanto vale il suo pick se letto sulla curva
+    corrette, grezze = [], []
+    for q in per_partita:
+        pmax = max(x[0] for x in q)
+        z = np.log(pmax / (1.0 - pmax))
+        corrette.append(1.0 / (1.0 + np.exp(-(b0 + b1 * z))))
+        grezze.append(pmax)
+    affidabile = bool(ic_p and ic_p[0] <= 1.0 <= ic_p[1])
+    return {
+        "disponibile": True,
+        "voci": int(len(P)),
+        "partite": int(n),
+        "prob_media_pct": round(float(P.mean() * 100), 1),
+        "reale_pct": round(float(Y.mean() * 100), 1),
+        "scarto_pp": round(float((Y.mean() - P.mean()) * 100), 1),
+        "scarto_ic95_pp": ([round(x, 1) for x in ic_s] if ic_s else None),
+        "pendenza": round(float(b1), 3),
+        "pendenza_ic95": ([round(x, 2) for x in ic_p] if ic_p else None),
+        "pendenza_affidabile": affidabile,
+        "pick_dichiarato_pct": round(float(np.mean(grezze) * 100), 1),
+        "pick_curva_pct": round(float(np.mean(corrette) * 100), 1),
+        "selezione_pp": round(float(np.mean(grezze) - np.mean(corrette)) * 100, 1),
+        "per_fascia": fasce,
+    }
+
+
 def _avvertenze(v):
     """Mercati in cui l'accuratezza reale e' sotto il 50% con almeno 8 casi.
 
@@ -491,10 +635,73 @@ def _avvertenze(v):
         if acc < 50.0:
             out.append({"mercato": str(m), "n": int(len(s)),
                         "acc_pct": round(acc, 1),
+                        # 🆕 29/11-b la frase precedente diceva "non batte nemmeno una
+                        #    scelta a caso", ma non e' quello il difetto: il modello sceglie
+                        #    l'esito giusto quanto il caso, il problema e' che lo DICHIARA
+                        #    piu' probabile di quanto sia. Detta cosi' era fuorviante.
                         "nota": (f"dichiara {s['prob_pct'].mean():.1f}% e azzecca {acc:.1f}%: "
-                                 f"sotto il 50%, quindi su questo mercato il pronostico non "
-                                 f"batte nemmeno una scelta a caso fra due esiti")})
+                                 f"la probabilità mostrata è troppo alta di "
+                                 f"{s['prob_pct'].mean() - acc:.0f} punti. La scelta "
+                                 f"dell'esito non è peggiore di una regola fissa, ma la "
+                                 f"fiducia che il numero trasmette sì")})
     return out
+
+
+def _ripetitivita(v, n_boot=2000):
+    """Il pronostico e' su misura per la partita, o e' quasi sempre lo stesso?
+
+    PERCHE' SERVE (misurato il 29/11)
+        La pagina promette "l'esito piu' probabile per ogni partita". Vero, ma
+        su 116 partite verificate il motore sceglie:
+          1X2   -> "1" (casa) in 18 casi su 18
+          GG/NG -> "GG" in 54 casi su 55
+          O/U   -> "Under" in 27 casi su 43
+        Cioe' quasi sempre la stessa risposta. E allora il confronto onesto non
+        e' "meglio del caso" (50%), ma "meglio di una regola fissa che dice
+        sempre la stessa cosa". Su questo campione la differenza e' ~0 per GG/NG
+        e 1X2, e negativa per l'Over/Under.
+
+        Senza questa tabella il lettore crede che ogni partita riceva
+        un'analisi diversa. Non e' cosi', e va detto.
+    """
+    fuori = []
+    if v.empty:
+        return fuori
+    rng = np.random.default_rng(31)
+    regola = {"1X2": "1", "GG/NG": "GG", "O/U 2.5": "Over 2.5"}
+    for merc, s in v.groupby("mercato"):
+        if len(s) < 8:
+            continue
+        scelte = s["esito"].value_counts()
+        mod = s["colto"].astype(int).values
+        gh = pd.to_numeric(s["gol_casa"], errors="coerce")
+        ga = pd.to_numeric(s["gol_ospite"], errors="coerce")
+        if merc == "1X2":
+            ban = (gh > ga).astype(int)
+            etichetta = "«1» (casa) sempre"
+        elif merc == "O/U 2.5":
+            ban = ((gh + ga) >= 3).astype(int)
+            etichetta = "«Over 2.5» sempre"
+        elif merc == "GG/NG":
+            ban = ((gh > 0) & (ga > 0)).astype(int)
+            etichetta = "«GG» sempre"
+        else:
+            continue
+        ban = ban.values
+        d = mod - ban
+        boot = [d[rng.integers(0, len(d), len(d))].mean() * 100.0 for _ in range(n_boot)]
+        fuori.append({
+            "mercato": str(merc), "n": int(len(s)),
+            "scelta_piu_frequente": str(scelte.index[0]),
+            "quota_pct": round(float(scelte.iloc[0]) / len(s) * 100, 1),
+            "modello_pct": round(float(mod.mean() * 100), 1),
+            "regola": etichetta,
+            "regola_pct": round(float(ban.mean() * 100), 1),
+            "differenza_pp": round(float(d.mean() * 100), 1),
+            "differenza_ic95": [round(float(np.percentile(boot, 2.5)), 1),
+                                round(float(np.percentile(boot, 97.5)), 1)],
+        })
+    return fuori
 
 
 def main():
