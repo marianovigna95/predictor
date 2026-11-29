@@ -1,37 +1,37 @@
 {
- "aggiornato": "2026-11-28T22:17:04",
+ "aggiornato": "2026-11-29T07:07:57",
  "stato": "nessuna_corrispondenza",
  "giocate_non_coperte": 8,
  "diagnosi": {
   "date_giocate": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "date_quote_adm": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "date_in_comune": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "mercati_giocate": [
    "1x2",
    "gg",
-   "o2.5",
-   "u2.5"
+   "ng",
+   "o2.5"
   ],
   "mercati_adm": [
    "1x2",
@@ -39,7 +39,8 @@
    "gg"
   ],
   "leghe_adm": [
-   "Primeira Liga"
+   "Carioca, Serie B2",
+   "Serie B"
   ],
   "giocate_su_date_coperte": 5,
   "causa_probabile": "NOMI O ABBINAMENTO: date e mercati in comune e giocate presenti, ma nessuna partita agganciata → probabile differenza di denominazione squadre."
