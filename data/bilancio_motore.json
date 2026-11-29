@@ -1,28 +1,56 @@
 {
- "aggiornato": "2026-11-29T06:59:54",
- "pronostici_totali": 96,
- "partite_distinte": 96,
+ "aggiornato": "2026-11-29T14:07:45",
+ "pronostici_totali": 138,
+ "partite_distinte": 138,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
- "verificati": 47,
- "colti": 26,
- "acc_pct": 55.3,
- "prob_media_pct": 60.0,
- "scarto_pp": -4.7,
+ "verificati": 116,
+ "colti": 57,
+ "acc_pct": 49.1,
+ "prob_media_pct": 59.8,
+ "scarto_pp": -10.7,
  "per_mercato": {
   "1X2": {
-   "n": 11,
-   "acc_pct": 63.6
+   "n": 18,
+   "acc_pct": 61.1
   },
   "GG/NG": {
-   "n": 15,
-   "acc_pct": 53.3
+   "n": 55,
+   "acc_pct": 49.1
   },
   "O/U 2.5": {
-   "n": 21,
-   "acc_pct": 52.4
+   "n": 43,
+   "acc_pct": 44.2
   }
  },
  "per_giorno": [
+  {
+   "data": "2026-11-16",
+   "pronostici": 10,
+   "colti": 4,
+   "acc_pct": 40.0,
+   "prob_media": 58.2
+  },
+  {
+   "data": "2026-11-17",
+   "pronostici": 22,
+   "colti": 14,
+   "acc_pct": 63.6,
+   "prob_media": 60.4
+  },
+  {
+   "data": "2026-11-20",
+   "pronostici": 7,
+   "colti": 3,
+   "acc_pct": 42.9,
+   "prob_media": 54.1
+  },
+  {
+   "data": "2026-11-21",
+   "pronostici": 30,
+   "colti": 10,
+   "acc_pct": 33.3,
+   "prob_media": 60.9
+  },
   {
    "data": "2026-11-22",
    "pronostici": 16,
@@ -73,5 +101,61 @@
    "prob_media": 59.6
   }
  ],
- "non_verificabili": 49
+ "calibrazione": [
+  {
+   "fascia": "50-55%",
+   "n": 28,
+   "diceva_pct": 53.7,
+   "reale_pct": 50.0,
+   "scarto_pp": -3.7
+  },
+  {
+   "fascia": "55-60%",
+   "n": 45,
+   "diceva_pct": 57.4,
+   "reale_pct": 44.4,
+   "scarto_pp": -13.0
+  },
+  {
+   "fascia": "60-65%",
+   "n": 20,
+   "diceva_pct": 62.1,
+   "reale_pct": 45.0,
+   "scarto_pp": -17.1
+  },
+  {
+   "fascia": "65-70%",
+   "n": 15,
+   "diceva_pct": 67.7,
+   "reale_pct": 66.7,
+   "scarto_pp": -1.1
+  },
+  {
+   "fascia": "70-101%",
+   "n": 8,
+   "diceva_pct": 74.3,
+   "reale_pct": 50.0,
+   "scarto_pp": -24.3
+  }
+ ],
+ "avvertenze": [
+  {
+   "mercato": "GG/NG",
+   "n": 55,
+   "acc_pct": 49.1,
+   "nota": "dichiara 58.0% e azzecca 49.1%: sotto il 50%, quindi su questo mercato il pronostico non batte nemmeno una scelta a caso fra due esiti"
+  },
+  {
+   "mercato": "O/U 2.5",
+   "n": 43,
+   "acc_pct": 44.2,
+   "nota": "dichiara 61.0% e azzecca 44.2%: sotto il 50%, quindi su questo mercato il pronostico non batte nemmeno una scelta a caso fra due esiti"
+  }
+ ],
+ "non_verificabili": 22,
+ "dal": "2026-11-16",
+ "al": "2026-11-28",
+ "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
+ "finestra_giorni": 7,
+ "esiti_riportati": 116
 }

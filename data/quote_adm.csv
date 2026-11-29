@@ -1,105 +1,122 @@
 data,lega,partita,mercato,esito,quota_adm_best,book,n_book,aggiornato
-2026-11-29,Serie B,Modena - Padova,2.5,O2.5,1.7,sunbet,43,2026-11-29T07:07:53
-2026-11-29,Serie B,Modena - Padova,2.5,U2.5,2.16,sunbet,43,2026-11-29T07:07:53
-2026-11-29,Serie B,Sudtirol - Mantova,2.5,O2.5,1.88,leovegas,25,2026-11-29T07:07:53
-2026-11-29,Serie B,Sudtirol - Mantova,2.5,U2.5,1.94,stake,25,2026-11-29T07:07:53
-2026-11-29,Serie B,Sampdoria - Cremonese,2.5,O2.5,2.17,sunbet,42,2026-11-29T07:07:53
-2026-11-29,Serie B,Sampdoria - Cremonese,2.5,U2.5,1.7,sunbet,42,2026-11-29T07:07:53
-2026-11-29,Serie B,Arezzo - Pisa,2.5,O2.5,1.93,leovegas,42,2026-11-29T07:07:53
-2026-11-29,Serie B,Arezzo - Pisa,2.5,U2.5,1.89,stake,42,2026-11-29T07:07:53
-2026-11-30,Serie B,Catanzaro - Avellino,2.5,O2.5,1.84,leovegas,26,2026-11-29T07:07:53
-2026-11-30,Serie B,Catanzaro - Avellino,2.5,U2.5,1.99,quigioco,26,2026-11-29T07:07:53
-2026-11-29,Serie B,Modena - Padova,gg,GG,1.96,sunbet,43,2026-11-29T07:07:54
-2026-11-29,Serie B,Modena - Padova,gg,NG,1.91,fastbet,43,2026-11-29T07:07:54
-2026-11-29,Serie B,Sudtirol - Mantova,gg,GG,1.66,leovegas,25,2026-11-29T07:07:54
-2026-11-29,Serie B,Sudtirol - Mantova,gg,NG,2.25,eurobet,25,2026-11-29T07:07:54
-2026-11-29,Serie B,Sampdoria - Cremonese,gg,GG,1.88,sunbet,42,2026-11-29T07:07:54
-2026-11-29,Serie B,Sampdoria - Cremonese,gg,NG,1.97,stanleybet,42,2026-11-29T07:07:54
-2026-11-29,Serie B,Arezzo - Pisa,gg,GG,1.8,sunbet,42,2026-11-29T07:07:54
-2026-11-29,Serie B,Arezzo - Pisa,gg,NG,2.05,fastbet,42,2026-11-29T07:07:54
-2026-11-30,Serie B,Catanzaro - Avellino,gg,GG,1.64,leovegas,26,2026-11-29T07:07:54
-2026-11-30,Serie B,Catanzaro - Avellino,gg,NG,2.25,eurobet,26,2026-11-29T07:07:54
-2026-12-04,Serie B,Pisa - Sampdoria,gg,GG,1.75,leovegas,10,2026-11-29T07:07:54
-2026-12-04,Serie B,Pisa - Sampdoria,gg,NG,2.1,bwin,10,2026-11-29T07:07:54
-2026-12-05,Serie B,Cesena - Carrarese,gg,GG,1.75,fastbet,9,2026-11-29T07:07:54
-2026-12-05,Serie B,Cesena - Carrarese,gg,NG,2.05,bwin,9,2026-11-29T07:07:54
-2026-12-05,Serie B,Mantova - Ascoli,gg,GG,1.65,stake,8,2026-11-29T07:07:54
-2026-12-05,Serie B,Mantova - Ascoli,gg,NG,2.15,bwin,8,2026-11-29T07:07:54
-2026-12-05,Serie B,Modena - Arezzo,gg,GG,1.88,leovegas,3,2026-11-29T07:07:54
-2026-12-05,Serie B,Modena - Arezzo,gg,NG,1.76,leovegas,3,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - Vicenza,gg,GG,4.1,leovegas,3,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - Vicenza,gg,NG,1.14,leovegas,3,2026-11-29T07:07:54
-2026-12-05,Serie B,Juve Stabia - Benevento,gg,GG,1.72,winamax,12,2026-11-29T07:07:54
-2026-12-05,Serie B,Juve Stabia - Benevento,gg,NG,2.1,bwin,12,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - LR Vicenza,gg,GG,1.6,bwin,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - LR Vicenza,gg,NG,2.1,bwin,2,2026-11-29T07:07:54
-2026-11-29,"Carioca, Serie B2",SERRA MACAENSE FC RJ - SE BELFORD ROXO RJ,gg,GG,1.8,daznbet,11,2026-11-29T07:07:54
-2026-11-29,"Carioca, Serie B2",SERRA MACAENSE FC RJ - SE BELFORD ROXO RJ,gg,NG,1.8,daznbet,11,2026-11-29T07:07:54
-2026-11-29,Serie B,FC Sudtirol-Mantova 1911,gg,GG,1.68,sunbet,17,2026-11-29T07:07:54
-2026-11-29,Serie B,FC Sudtirol-Mantova 1911,gg,NG,2.2,sunbet,17,2026-11-29T07:07:54
-2026-12-05,Serie B,Cesena Fc - Carrarese Calcio 1908,gg,GG,1.73,vincitu,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Cesena Fc - Carrarese Calcio 1908,gg,NG,1.99,vincitu,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Mantova 1911 - Ascoli,gg,GG,1.64,winamax,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Mantova 1911 - Ascoli,gg,NG,2.15,winamax,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - L.r. Vicenza,gg,GG,1.66,vincitu,2,2026-11-29T07:07:54
-2026-12-05,Serie B,Padova - L.r. Vicenza,gg,NG,2.1,vincitu,2,2026-11-29T07:07:54
-2026-11-29,Serie B,Modena - Padova,1x2,1,1.46,stake,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Modena - Padova,1x2,X,4.8,sunbet,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Modena - Padova,1x2,2,7.5,stake,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Sudtirol - Mantova,1x2,1,3.0,eurobet,25,2026-11-29T07:07:56
-2026-11-29,Serie B,Sudtirol - Mantova,1x2,X,3.3,betsson,25,2026-11-29T07:07:56
-2026-11-29,Serie B,Sudtirol - Mantova,1x2,2,2.46,fastbet,25,2026-11-29T07:07:56
-2026-11-29,Serie B,Sampdoria - Cremonese,1x2,1,2.95,eplay24,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Sampdoria - Cremonese,1x2,X,3.15,sunbet,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Sampdoria - Cremonese,1x2,2,2.6,eurobet,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Arezzo - Pisa,1x2,1,4.2,fastbet,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Arezzo - Pisa,1x2,X,3.5,stake,43,2026-11-29T07:07:56
-2026-11-29,Serie B,Arezzo - Pisa,1x2,2,1.99,sunbet,43,2026-11-29T07:07:56
-2026-11-30,Serie B,Catanzaro - Avellino,1x2,1,2.6,goldbet,27,2026-11-29T07:07:56
-2026-11-30,Serie B,Catanzaro - Avellino,1x2,X,3.3,betsson,27,2026-11-29T07:07:56
-2026-11-30,Serie B,Catanzaro - Avellino,1x2,2,2.75,leovegas,27,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena - Carrarese,1x2,1,2.5,fastbet,9,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena - Carrarese,1x2,X,3.4,giocodigitale,9,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena - Carrarese,1x2,2,3.0,leovegas,9,2026-11-29T07:07:56
-2026-12-05,Serie B,Juve Stabia - Benevento,1x2,1,3.25,fastbet,12,2026-11-29T07:07:56
-2026-12-05,Serie B,Juve Stabia - Benevento,1x2,X,3.4,fastbet,12,2026-11-29T07:07:56
-2026-12-05,Serie B,Juve Stabia - Benevento,1x2,2,2.25,leovegas,12,2026-11-29T07:07:56
-2026-12-04,Serie B,Pisa - Sampdoria,1x2,1,1.93,giocodigitale,10,2026-11-29T07:07:56
-2026-12-04,Serie B,Pisa - Sampdoria,1x2,X,3.6,fastbet,10,2026-11-29T07:07:56
-2026-12-04,Serie B,Pisa - Sampdoria,1x2,2,4.1,leovegas,10,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova - Ascoli,1x2,1,2.8,fastbet,7,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova - Ascoli,1x2,X,2.25,giocodigitale,7,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova - Ascoli,1x2,2,3.55,leovegas,7,2026-11-29T07:07:56
-2026-12-05,Serie B,Modena - Arezzo,1x2,1,1.41,vincitu,5,2026-11-29T07:07:56
-2026-12-05,Serie B,Modena - Arezzo,1x2,X,4.45,vincitu,5,2026-11-29T07:07:56
-2026-12-05,Serie B,Modena - Arezzo,1x2,2,7.3,vincitu,5,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - Vicenza,1x2,1,2.12,fastbet,6,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - Vicenza,1x2,X,3.4,fastbet,6,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - Vicenza,1x2,2,3.33,stake,6,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - LR Vicenza,1x2,1,2.4,bwin,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - LR Vicenza,1x2,X,2.45,bwin,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - LR Vicenza,1x2,2,3.3,bwin,2,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",SERRA MACAENSE FC RJ - SE BELFORD ROXO RJ,1x2,1,2.17,daznbet,11,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",SERRA MACAENSE FC RJ - SE BELFORD ROXO RJ,1x2,X,3.2,daznbet,11,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",SERRA MACAENSE FC RJ - SE BELFORD ROXO RJ,1x2,2,2.95,daznbet,11,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",Serra Macaense - SE Belford Roxo RJ,1x2,1,2.1,fastbet,2,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",Serra Macaense - SE Belford Roxo RJ,1x2,X,3.14,fastbet,2,2026-11-29T07:07:56
-2026-11-29,"Carioca, Serie B2",Serra Macaense - SE Belford Roxo RJ,1x2,2,2.9,fastbet,2,2026-11-29T07:07:56
-2026-11-29,Serie B,FC Sudtirol-Mantova 1911,1x2,1,2.95,betpassion,17,2026-11-29T07:07:56
-2026-11-29,Serie B,FC Sudtirol-Mantova 1911,1x2,X,3.35,sunbet,17,2026-11-29T07:07:56
-2026-11-29,Serie B,FC Sudtirol-Mantova 1911,1x2,2,2.49,sunbet,17,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena Fc - Carrarese Calcio 1908,1x2,1,2.38,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena Fc - Carrarese Calcio 1908,1x2,X,3.25,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Cesena Fc - Carrarese Calcio 1908,1x2,2,2.9,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova 1911 - Ascoli,1x2,1,2.3,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova 1911 - Ascoli,1x2,X,3.35,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Mantova 1911 - Ascoli,1x2,2,2.97,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - L.r. Vicenza,1x2,1,2.15,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - L.r. Vicenza,1x2,X,3.2,vincitu,2,2026-11-29T07:07:56
-2026-12-05,Serie B,Padova - L.r. Vicenza,1x2,2,3.4,vincitu,2,2026-11-29T07:07:56
-2026-12-06,Serie B,Hellas Verona - Palermo Fc,1x2,1,2.45,sunbet,3,2026-11-29T07:07:56
-2026-12-06,Serie B,Hellas Verona - Palermo Fc,1x2,X,3.35,sunbet,3,2026-11-29T07:07:56
-2026-12-06,Serie B,Hellas Verona - Palermo Fc,1x2,2,2.85,sunbet,3,2026-11-29T07:07:56
-2026-12-06,Serie B,Virtus Entella - Empoli Fc,1x2,1,1.93,sunbet,3,2026-11-29T07:07:56
-2026-12-06,Serie B,Virtus Entella - Empoli Fc,1x2,X,3.35,sunbet,3,2026-11-29T07:07:56
-2026-12-06,Serie B,Virtus Entella - Empoli Fc,1x2,2,4.1,vincitu,3,2026-11-29T07:07:56
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,gg,GG,1.63,goldbet,6,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,gg,NG,2.1,snai,6,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Clermont - Metz,gg,GG,1.67,stake,34,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Clermont - Metz,gg,NG,2.2,snai,34,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Dijon - Sochaux,gg,GG,1.7,winamax,15,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Dijon - Sochaux,gg,NG,2.1,snai,15,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,gg,GG,1.7,vincitu,19,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,gg,NG,2.1,snai,19,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Montpellier - Nantes,gg,GG,1.7,stake,32,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Montpellier - Nantes,gg,NG,2.16,quigioco,32,2026-11-29T14:17:29
+2026-12-05,Ligue 2,USL Dunkerque - Red Star,gg,GG,1.6,goldbet,21,2026-11-29T14:17:29
+2026-12-05,Ligue 2,USL Dunkerque - Red Star,gg,NG,2.22,vincitu,21,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Saint-Étienne - Nancy,gg,GG,1.75,stake,36,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Saint-Étienne - Nancy,gg,NG,2.13,betpassion,36,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Boulogne - Pau,gg,GG,1.83,stake,33,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Boulogne - Pau,gg,NG,1.95,quigioco,33,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Clermont Foot - Metz,gg,GG,1.65,betpassion,6,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Clermont Foot - Metz,gg,NG,2.17,quigioco,6,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Fc Annecy - Laval,gg,GG,1.7,winamax,12,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Fc Annecy - Laval,gg,NG,2.1,eurobet,12,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Grenoble - Guingamp,gg,GG,1.7,stake,13,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Grenoble - Guingamp,gg,NG,2.09,quigioco,13,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Dunkerque - Red Star,gg,GG,1.6,stake,13,2026-11-29T14:17:29
+2026-12-05,Ligue 2,Dunkerque - Red Star,gg,NG,2.28,quigioco,13,2026-11-29T14:17:29
+2026-12-07,Ligue 2,Rodez - Reims,gg,GG,1.5,eplay24,12,2026-11-29T14:17:29
+2026-12-07,Ligue 2,Rodez - Reims,gg,NG,2.47,quigioco,12,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Digione - Sochaux-Montbeliard,gg,GG,1.7,vincitu,15,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Digione - Sochaux-Montbeliard,gg,NG,2.1,goldbet,15,2026-11-29T14:17:29
+2026-12-07,Ligue 2,Rodez Aveyron - Reims,gg,GG,1.5,winamax,4,2026-11-29T14:17:29
+2026-12-07,Ligue 2,Rodez Aveyron - Reims,gg,NG,2.45,goldbet,4,2026-11-29T14:17:29
+2026-11-30,Ligue 2,SFAX RAILWAYS - US TATAOUINE,gg,GG,2.07,perlaplay,9,2026-11-29T14:17:29
+2026-11-30,Ligue 2,SFAX RAILWAYS - US TATAOUINE,gg,NG,1.62,perlaplay,9,2026-11-29T14:17:29
+2026-11-29,Ligue 2,Jamono Fatick - Teranga SC,gg,GG,2.4,fastbet,2,2026-11-29T14:17:29
+2026-11-29,Ligue 2,Jamono Fatick - Teranga SC,gg,NG,1.44,fastbet,2,2026-11-29T14:17:29
+2026-11-29,Ligue 2,Oslo FA - AS Douanes Dakar,gg,GG,2.1,fastbet,2,2026-11-29T14:17:29
+2026-11-29,Ligue 2,Oslo FA - AS Douanes Dakar,gg,NG,1.57,fastbet,2,2026-11-29T14:17:29
+2026-12-04,France - Ligue 2,FC ANNECY-Stade Lavallois,gg,GG,1.68,betpassion,5,2026-11-29T14:17:29
+2026-12-04,France - Ligue 2,FC ANNECY-Stade Lavallois,gg,NG,2.1,quigioco,5,2026-11-29T14:17:29
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,2.5,O2.5,1.25,snai,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,2.5,U2.5,3.75,goldbet,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont - Metz,2.5,O2.5,1.24,gioca7,30,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont - Metz,2.5,U2.5,3.7,goldbet,30,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Dijon - Sochaux,2.5,O2.5,1.24,gioca7,10,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Dijon - Sochaux,2.5,U2.5,3.7,winamax,10,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,2.5,O2.5,1.26,vincitu,19,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,2.5,U2.5,3.55,goldbet,19,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,1x2,1,2.2,snai,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,1x2,X,3.35,goldbet,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Stade Lavallois Mayenne,1x2,2,3.0,snai,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont - Metz,1x2,1,3.15,eplay24,35,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont - Metz,1x2,X,3.33,stake,35,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont - Metz,1x2,2,2.23,vincitu,35,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Dijon - Sochaux,1x2,1,1.91,eplay24,15,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Dijon - Sochaux,1x2,X,3.6,stake,15,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Dijon - Sochaux,1x2,2,3.85,eplay24,15,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,1x2,1,3.2,goldbet,20,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,1x2,X,3.35,goldbet,20,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble Foot 38 - Guingamp,1x2,2,2.19,vincitu,20,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Montpellier - Nantes,1x2,1,2.68,quigioco,33,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Montpellier - Nantes,1x2,X,3.4,winamax,33,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Montpellier - Nantes,1x2,2,2.68,quigioco,33,2026-11-29T14:17:30
+2026-12-05,Ligue 2,USL Dunkerque - Red Star,1x2,1,3.0,vincitu,22,2026-11-29T14:17:30
+2026-12-05,Ligue 2,USL Dunkerque - Red Star,1x2,X,3.4,vincitu,22,2026-11-29T14:17:30
+2026-12-05,Ligue 2,USL Dunkerque - Red Star,1x2,2,2.4,goldbet,22,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Saint-Étienne - Nancy,1x2,1,1.76,fastbet,37,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Saint-Étienne - Nancy,1x2,X,3.65,winamax,37,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Saint-Étienne - Nancy,1x2,2,4.5,betpassion,37,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau,1x2,1,2.41,quigioco,34,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau,1x2,X,3.25,goldbet,34,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau,1x2,2,3.05,vincitu,34,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot - Metz,1x2,1,3.15,betpassion,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot - Metz,1x2,X,3.25,eurobet,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot - Metz,1x2,2,2.25,quigioco,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Fc Annecy - Laval,1x2,1,2.25,fastbet,12,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Fc Annecy - Laval,1x2,X,3.33,stake,12,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Fc Annecy - Laval,1x2,2,3.25,eplay24,12,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble - Guingamp,1x2,1,3.25,fastbet,13,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble - Guingamp,1x2,X,3.4,winamax,13,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Grenoble - Guingamp,1x2,2,2.2,quigioco,13,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Dunkerque - Red Star,1x2,1,3.05,quigioco,13,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Dunkerque - Red Star,1x2,X,3.4,eplay24,13,2026-11-29T14:17:30
+2026-12-05,Ligue 2,Dunkerque - Red Star,1x2,2,2.4,stake,13,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez - Reims,1x2,1,3.15,quigioco,12,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez - Reims,1x2,X,3.55,eplay24,12,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez - Reims,1x2,2,2.14,fastbet,12,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Rodez - Reims,1x2,1,3.5,gioca7,6,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Rodez - Reims,1x2,X,2.38,zonagioco,6,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Rodez - Reims,1x2,2,2.62,zonagioco,6,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau FC,1x2,1,3.0,fastbet,21,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau FC,1x2,X,2.08,zonagioco,21,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Boulogne - Pau FC,1x2,2,3.65,stanleybet,21,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Annecy - Stade Lavallois,1x2,1,2.2,betpassion,5,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Annecy - Stade Lavallois,1x2,X,3.25,betpassion,5,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,Annecy - Stade Lavallois,1x2,2,3.25,betpassion,5,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-Montbeliard,1x2,1,1.92,vincitu,16,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-Montbeliard,1x2,X,3.6,goldbet,16,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-Montbeliard,1x2,2,3.9,vincitu,16,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez Aveyron - Reims,1x2,1,3.0,goldbet,5,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez Aveyron - Reims,1x2,X,3.65,winamax,5,2026-11-29T14:17:30
+2026-12-07,Ligue 2,Rodez Aveyron - Reims,1x2,2,2.2,goldbet,5,2026-11-29T14:17:30
+2026-11-30,Ligue 2,SFAX RAILWAYS - US TATAOUINE,1x2,1,1.88,fastbet,11,2026-11-29T14:17:30
+2026-11-30,Ligue 2,SFAX RAILWAYS - US TATAOUINE,1x2,X,3.1,eplay24,11,2026-11-29T14:17:30
+2026-11-30,Ligue 2,SFAX RAILWAYS - US TATAOUINE,1x2,2,3.95,eplay24,11,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Jamono Fatick - Teranga SC,1x2,1,1.73,fastbet,2,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Jamono Fatick - Teranga SC,1x2,X,3.0,fastbet,2,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Jamono Fatick - Teranga SC,1x2,2,4.75,fastbet,2,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Oslo FA - AS Douanes Dakar,1x2,1,2.43,fastbet,2,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Oslo FA - AS Douanes Dakar,1x2,X,2.75,fastbet,2,2026-11-29T14:17:30
+2026-11-29,Ligue 2,Oslo FA - AS Douanes Dakar,1x2,2,2.9,fastbet,2,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Laval,1x2,1,2.8,fastbet,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Laval,1x2,X,2.22,zonagioco,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Annecy - Laval,1x2,2,3.75,gioca7,7,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot-Metz,1x2,1,3.62,betpassion,4,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot-Metz,1x2,X,2.13,betpassion,4,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Clermont Foot-Metz,1x2,2,2.77,betpassion,4,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,FC ANNECY-Stade Lavallois,1x2,1,2.55,betpassion,4,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,FC ANNECY-Stade Lavallois,1x2,X,2.43,betpassion,4,2026-11-29T14:17:30
+2026-12-04,France - Ligue 2,FC ANNECY-Stade Lavallois,1x2,2,3.5,betpassion,4,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-montbeliard,1x2,1,2.44,marathonbet,9,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-montbeliard,1x2,X,2.24,marathonbet,9,2026-11-29T14:17:30
+2026-12-04,Ligue 2,Digione - Sochaux-montbeliard,1x2,2,4.3,stanleybet,9,2026-11-29T14:17:30
