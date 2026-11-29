@@ -67,6 +67,11 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 OUT_OGGI = DATA / "pronostico_motore.csv"
 OUT_STO = DATA / "pronostico_motore_storico.csv"
 OUT_BIL = DATA / "bilancio_motore.csv"
+# 🆕 29/11 seme con gli esiti gia' accertati PRIMA che il campione diventasse
+#    cumulativo. Serve a recuperare le 69 partite (16-21/11) che la vecchia
+#    regola a finestra mobile aveva gia' buttato via: senza questo file il
+#    campione ripartirebbe da 47 casi invece che da 116.
+OUT_SEME = DATA / "bilancio_precedente.csv"
 OUT_JSON = DATA / "bilancio_motore.json"
 
 # stesse leghe/slug di step20 (risultati ESPN)
@@ -320,14 +325,42 @@ def aggiorna_bilancio(giorni_indietro=7):
     print(f"   🧊 pronostici congelati prima del via: {len(st)} partite"
           + (f" · {_n_escl} rilevazioni scartate (dopo il via o sostituite)" if _n_escl else ""))
     oggi = datetime.now().date()
+    # 🆕 29/11 IL CAMPIONE DEVE ACCUMULARE, NON SCIVOLARE.
+    #    Fino al 28/11 il bilancio ricalcolava SOLO gli ultimi 7 giorni e ogni run
+    #    sovrascriveva il file: le partite piu' vecchie sparivano e il numero
+    #    pubblicato non era un totale ma una finestra mobile. Effetto misurato:
+    #    "verificati" scendeva da 73 a 47 mentre il motore aggiungeva pronostici.
+    #    Un campione che si accorcia non dice se il motore migliora: dice solo che
+    #    giorno e'. Ora (1) gli esiti gia' accertati si riportano avanti congelati,
+    #    (2) si ricalcolano solo le date ancora aperte.
+    vecchie = {}
+    # il seme si legge PRIMA: il bilancio in corso lo sovrascrive solo se piu' recente
+    for _f in (OUT_SEME, OUT_BIL):
+        if not _f.exists():
+            continue
+        try:
+            _old = pd.read_csv(_f)
+            _n0 = len(vecchie)
+            for _, _r in _old[_old["verificato"] == 1].iterrows():
+                vecchie[(str(_r["data"]), str(_r["partita"]))] = _r.to_dict()
+            if len(vecchie) > _n0:
+                print(f"   📚 {_f.name}: +{len(vecchie) - _n0} esiti accertati")
+        except Exception as _e:
+            print(f"   ⚠️ {_f.name} non leggibile: {_e}")
+    if vecchie:
+        print(f"   📚 esiti gia' accertati riportati avanti: {len(vecchie)}")
     date_da_verificare = sorted({
         d for d in st["data"].unique()
         if d and d != "nan" and str(oggi - timedelta(days=giorni_indietro)) <= d < str(oggi)
     })
     # includi anche oggi: le partite gia' finite devono entrare subito
     date_da_verificare.append(str(oggi))
+    # le date con esiti gia' accertati non si ricalcolano: altrimenti una partita
+    # verificata sparirebbe appena esce dalla finestra dei 7 giorni
+    _coperte = {k[0] for k in vecchie}
+    date_da_verificare = [d for d in date_da_verificare if d not in _coperte]
 
-    righe = []
+    righe = list(vecchie.values())
     for d in date_da_verificare:
         sub = st[st["data"] == d]
         if sub.empty:
@@ -400,13 +433,68 @@ def aggiorna_bilancio(giorni_indietro=7):
         "per_mercato": ({str(k): {"n": int(len(s)), "acc_pct": round(float(s["colto"].mean() * 100), 1)}
                          for k, s in v.groupby("mercato")} if len(v) else {}),
         "per_giorno": per_giorno,
+        # 🆕 22/11 CALIBRAZIONE PER FASCIA — l'indicatore di salute piu' importante.
+        #    L'accuratezza media NASCONDE il difetto: un modello che dice sempre 52%
+        #    e azzecca il 52% e' ottimo; uno che dice 70% e azzecca il 35% e' rotto,
+        #    ma la media puo' sembrare simile.
+        #    MISURATO il 22/11 su 73 verificati: fasce 60-65% → reale 35,7%
+        #    (scarto -26,5pp) e 70%+ → reale 0% su 4 casi (scarto -72,3pp).
+        #    Piu' il modello e' sicuro, piu' sbaglia: e' il contrario di calibrato.
+        "calibrazione": _calibrazione(v),
+        # 🆕 22/11 i mercati dove il modello sceglie piu' spesso e rende peggio.
+        #    Serve a dire al lettore su COSA non fidarsi, non solo quanto.
+        "avvertenze": _avvertenze(v),
         "non_verificabili": int((b["verificato"] == 0).sum()),
+        # 🆕 29/11 il campione e' cumulativo: si dichiara da quando a quando,
+        #    cosi' il lettore sa su quanti giorni e' misura l'accuratezza.
+        "dal": (str(min(v["data"])) if len(v) else None),
+        "al": (str(max(v["data"])) if len(v) else None),
+        "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, "
+                           "resta nel bilancio anche quando esce dalla finestra di verifica",
+        "finestra_giorni": int(giorni_indietro),
+        "esiti_riportati": int(len(vecchie)),
     }
     OUT_JSON.write_text(json.dumps(tot, indent=1, ensure_ascii=False))
     print(f"📊 BILANCIO: {tot['verificati']} verificati · colti {tot['colti']} "
           f"({tot['acc_pct']}%) · prob media dichiarata {tot['prob_media_pct']}% · "
           f"scarto {tot['scarto_pp']:+}pp" if tot["verificati"] else "📊 BILANCIO: nessun esito ancora")
     return tot
+
+
+def _calibrazione(v):
+    """Tabella 'quando dice X%, succede davvero X%?' per fasce di probabilita'."""
+    fasce = [(50, 55), (55, 60), (60, 65), (65, 70), (70, 101)]
+    out = []
+    for lo, hi in fasce:
+        s = v[(v["prob_pct"] >= lo) & (v["prob_pct"] < hi)]
+        if len(s) < 3:
+            continue
+        diceva = float(s["prob_pct"].mean())
+        reale = float(s["colto"].mean() * 100)
+        out.append({"fascia": f"{lo}-{hi}%", "n": int(len(s)),
+                    "diceva_pct": round(diceva, 1), "reale_pct": round(reale, 1),
+                    "scarto_pp": round(reale - diceva, 1)})
+    return out
+
+
+def _avvertenze(v):
+    """Mercati in cui l'accuratezza reale e' sotto il 50% con almeno 8 casi.
+
+    Il 50% non e' arbitrario: sotto quella soglia il modello, su quel mercato,
+    non batte nemmeno una scelta a caso fra due esiti. Va detto in chiaro.
+    """
+    out = []
+    for m, s in v.groupby("mercato"):
+        if len(s) < 8:
+            continue
+        acc = float(s["colto"].mean() * 100)
+        if acc < 50.0:
+            out.append({"mercato": str(m), "n": int(len(s)),
+                        "acc_pct": round(acc, 1),
+                        "nota": (f"dichiara {s['prob_pct'].mean():.1f}% e azzecca {acc:.1f}%: "
+                                 f"sotto il 50%, quindi su questo mercato il pronostico non "
+                                 f"batte nemmeno una scelta a caso fra due esiti")})
+    return out
 
 
 def main():

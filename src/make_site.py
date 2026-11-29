@@ -440,7 +440,13 @@ def build_pronostici():
                 f"<div class='card'><div class='lbl'>Scarto</div><div class='val {classe}'>{_k(scarto, 'pp')}</div></div>"
                 f"</div>"
                 f"<p class='sub'>Lo <b>scarto</b> dice se il motore è onesto: positivo = azzecca più di quanto dichiara, "
-                f"negativo = promette più di quanto mantiene. Con campioni sotto le 100 partite va letto come indicazione, non come verità.</p>")
+                f"negativo = promette più di quanto mantiene. Con campioni sotto le 100 partite va letto come indicazione, non come verità.</p>"
+                + (f"<p class='sub'>📚 Campione <b>cumulativo</b>: dal <b>{bil['dal']}</b> al <b>{bil['al']}</b>. "
+                   f"Una partita, una volta verificata, <b>resta</b> nel conteggio anche quando esce dalla "
+                   f"finestra di controllo (oggi {bil.get('finestra_giorni', 7)} giorni): così il numero "
+                   f"cresce invece di accorciarsi. Prima del 29/11 non era così e l'accuratezza pubblicata "
+                   f"era una media degli ultimi giorni, non un totale.</p>"
+                   if bil.get("dal") and bil.get("al") else ""))
     # per giorno
     giri = ""
     for g in (bil.get("per_giorno") or [])[-10:]:
@@ -451,6 +457,22 @@ def build_pronostici():
                  f"<td data-label='Azzeccati'>{g.get('colti')}</td>"
                  f"<td data-label='Accuratezza' class='{cls}'>{acc}%</td>"
                  f"<td data-label='Prob. media'>{g.get('prob_media')}%</td></tr>")
+    # 🆕 22/11 calibrazione e avvertenze (calcolate da step35 nel JSON)
+    cal = ""
+    for c in (bil.get("calibrazione") or []):
+        sc = c.get("scarto_pp", 0)
+        cls = "ev-pos" if sc >= -5 else ("ev-neg" if sc <= -15 else "")
+        cal += (f"<tr><td data-label='Fascia'><b>{c.get('fascia')}</b></td>"
+                f"<td data-label='Casi'>{c.get('n')}</td>"
+                f"<td data-label='Diceva'>{c.get('diceva_pct')}%</td>"
+                f"<td data-label='Reale'>{c.get('reale_pct')}%</td>"
+                f"<td data-label='Scarto' class='{cls}'>{sc:+.1f}pp</td></tr>")
+    avv = ""
+    for a in (bil.get("avvertenze") or []):
+        avv += (f"<tr><td data-label='Mercato'><b>{a.get('mercato')}</b></td>"
+                f"<td data-label='Casi'>{a.get('n')}</td>"
+                f"<td data-label='Accuratezza' class='ev-neg'>{a.get('acc_pct')}%</td>"
+                f"<td data-label='Perché' class='sub'>{a.get('nota')}</td></tr>")
     # per mercato
     perm = ""
     for m, v in (bil.get("per_mercato") or {}).items():
@@ -482,6 +504,8 @@ incertezza, mai una certezza.</p>
 {card if card else "<p class='sub'>Nessun pronostico ancora verificato: il bilancio compare quando le partite finiscono.</p>"}
 {"<h3>Ultimi giorni</h3><div class='tbl'><table><thead><tr><th>Data</th><th>Pronostici</th><th>Azzeccati</th><th>Accuratezza</th><th>Prob. media</th></tr></thead><tbody>" + giri + "</tbody></table></div>" if giri else ""}
 {"<h3>Per mercato</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Pronostici</th><th>Accuratezza</th></tr></thead><tbody>" + perm + "</tbody></table></div>" if perm else ""}
+{"<h3>Quando dice X%, succede X%?</h3><p class='sub'>L'accuratezza media nasconde il difetto. Questa tabella invece lo mostra: se lo scarto è molto negativo, il motore è troppo sicuro di sé e va letto con più cautela.</p><div class='tbl'><table><thead><tr><th>Fascia</th><th>Casi</th><th>Diceva</th><th>Reale</th><th>Scarto</th></tr></thead><tbody>" + cal + "</tbody></table></div>" if cal else ""}
+{"<h3>⚠️ Dove NON fidarsi</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Casi</th><th>Accuratezza</th><th>Perché</th></tr></thead><tbody>" + avv + "</tbody></table></div>" if avv else ""}
 <p class="sub">Il bilancio è calcolato <b>confrontando i pronostici salvati prima delle partite</b> con gli esiti
 reali recuperati dopo. I file sono pubblici in <code>data/</code>: chiunque può verificare.
 I pronostici non verificabili (partite rinviate, leghe senza copertura risultati) sono esclusi dal conteggio,
@@ -555,7 +579,9 @@ def build_index():
         _parti.append(
             f"<b>Motore pronostici</b>: {_bm['verificati']} partite verificate, "
             f"<b>{_bm.get('acc_pct')}%</b> azzeccate "
-            f"(dichiara {_bm.get('prob_media_pct')}%, scarto {_bm.get('scarto_pp'):+}pp) — "
+            f"(dichiara {_bm.get('prob_media_pct')}%, scarto {_bm.get('scarto_pp'):+}pp"
+            + (f", dal {_bm['dal']} al {_bm['al']}" if _bm.get("dal") and _bm.get("al") else "")
+            + ") — "
             f"<a href='pronostici.html'>tutti i pronostici →</a>")
     if _bt.get("giocate") and _bt.get("roi_pct") is not None:
         _roi = _bt["roi_pct"]
@@ -585,10 +611,11 @@ def build_index():
   <p class="sub" style="margin-top:2px">🕒 Ultimo aggiornamento dati: <b>{_agg}</b>{' <span style="color:#f59e0b;font-weight:700">· ⚠️ dati non recenti</span>' if _vecchio else ''}</p>
   <p class="sub" style="margin-top:8px;border-left:3px solid #38bdf8;padding-left:10px">
   <b>Due cose diverse, due numeri diversi.</b> Il <b>motore pronostici</b> indica l'esito più probabile
-  di ogni partita: azzecca circa 6 volte su 10. Le <b>giocate</b> invece puntano sugli esiti in cui il
-  modello si discosta dal mercato, ed è lì che perde. Le due pagine rispondono a due domande diverse:
+  di ogni partita. Le <b>giocate</b> invece puntano sugli esiti in cui il modello si discosta dal mercato.
+  Le due pagine rispondono a due domande diverse:
   <a href="pronostici.html">Pronostici</a> = «qual è l'esito più probabile» ·
-  <a href="giocata_multi.html">Giocate</a> = «dove c'è valore secondo il modello».</p>
+  <a href="giocata_multi.html">Giocate</a> = «dove c'è valore secondo il modello».
+  {'<br><b>Stato attuale del motore:</b> ' + str(_bm.get('acc_pct')) + '% di pronostici azzeccati su ' + str(_bm.get('verificati')) + ' verificati, mentre dichiarava ' + str(_bm.get('prob_media_pct')) + '% — e i mercati Over/Under e GG/NG sono <b>sotto il 50%</b>: su quelli il pronostico non batte nemmeno una scelta a caso. Dettagli e calibrazione in <a href=\'pronostici.html\'>Pronostici</a>.' if _bm.get('avvertenze') else ''}</p>
   <p style="margin-top:10px"><a href="diretta.html" style="display:inline-block;background:#dc2626;color:#fff;font-weight:800;font-size:17px;padding:12px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 18px rgba(220,38,38,.5)">🔴 VAI ALLA DIRETTA (score live)</a></p>
   <div class="warn" style="margin-top:10px">⚠️ <b>18+</b> · Solo operatori con <b>licenza ADM</b> · Gioca responsabilmente ·
   Autoesclusione <b>autoesclusione.it</b> · 800 558822 · Sito solo informativo: non raccogliamo scommesse né gestiamo denaro.</div>
