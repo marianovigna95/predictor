@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-11-29T14:07:45",
- "pronostici_totali": 138,
- "partite_distinte": 138,
+ "aggiornato": "2026-11-29T18:24:46",
+ "pronostici_totali": 129,
+ "partite_distinte": 129,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
- "verificati": 116,
- "colti": 57,
- "acc_pct": 49.1,
+ "verificati": 119,
+ "colti": 59,
+ "acc_pct": 49.6,
  "prob_media_pct": 59.8,
- "scarto_pp": -10.7,
+ "scarto_pp": -10.2,
  "per_mercato": {
   "1X2": {
    "n": 18,
@@ -18,8 +18,8 @@
    "acc_pct": 49.1
   },
   "O/U 2.5": {
-   "n": 43,
-   "acc_pct": 44.2
+   "n": 46,
+   "acc_pct": 45.7
   }
  },
  "per_giorno": [
@@ -99,29 +99,36 @@
    "colti": 8,
    "acc_pct": 72.7,
    "prob_media": 59.6
+  },
+  {
+   "data": "2026-11-29",
+   "pronostici": 3,
+   "colti": 2,
+   "acc_pct": 66.7,
+   "prob_media": 57.3
   }
  ],
  "calibrazione": [
   {
    "fascia": "50-55%",
-   "n": 28,
+   "n": 29,
    "diceva_pct": 53.7,
-   "reale_pct": 50.0,
-   "scarto_pp": -3.7
+   "reale_pct": 51.7,
+   "scarto_pp": -2.0
   },
   {
    "fascia": "55-60%",
-   "n": 45,
+   "n": 46,
    "diceva_pct": 57.4,
-   "reale_pct": 44.4,
-   "scarto_pp": -13.0
+   "reale_pct": 43.5,
+   "scarto_pp": -13.9
   },
   {
    "fascia": "60-65%",
-   "n": 20,
+   "n": 21,
    "diceva_pct": 62.1,
-   "reale_pct": 45.0,
-   "scarto_pp": -17.1
+   "reale_pct": 47.6,
+   "scarto_pp": -14.5
   },
   {
    "fascia": "65-70%",
@@ -143,19 +150,121 @@
    "mercato": "GG/NG",
    "n": 55,
    "acc_pct": 49.1,
-   "nota": "dichiara 58.0% e azzecca 49.1%: sotto il 50%, quindi su questo mercato il pronostico non batte nemmeno una scelta a caso fra due esiti"
+   "nota": "dichiara 58.0% e azzecca 49.1%: la probabilità mostrata è troppo alta di 9 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   },
   {
    "mercato": "O/U 2.5",
-   "n": 43,
-   "acc_pct": 44.2,
-   "nota": "dichiara 61.0% e azzecca 44.2%: sotto il 50%, quindi su questo mercato il pronostico non batte nemmeno una scelta a caso fra due esiti"
+   "n": 46,
+   "acc_pct": 45.7,
+   "nota": "dichiara 60.7% e azzecca 45.7%: la probabilità mostrata è troppo alta di 15 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   }
  ],
- "non_verificabili": 22,
+ "non_verificabili": 10,
  "dal": "2026-11-16",
- "al": "2026-11-28",
+ "al": "2026-11-29",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
- "esiti_riportati": 116
+ "esiti_riportati": 116,
+ "curva": {
+  "disponibile": true,
+  "voci": 833,
+  "partite": 119,
+  "prob_media_pct": 42.9,
+  "reale_pct": 42.9,
+  "scarto_pp": -0.0,
+  "scarto_ic95_pp": [
+   -0.0,
+   0.0
+  ],
+  "pendenza": 0.829,
+  "pendenza_ic95": [
+   0.57,
+   1.12
+  ],
+  "pendenza_affidabile": true,
+  "pick_dichiarato_pct": 59.8,
+  "pick_curva_pct": 57.1,
+  "selezione_pp": 2.7,
+  "per_fascia": [
+   {
+    "fascia": "10-25%",
+    "n": 127,
+    "diceva_pct": 21.2,
+    "reale_pct": 17.3,
+    "scarto_pp": -3.9
+   },
+   {
+    "fascia": "25-40%",
+    "n": 187,
+    "diceva_pct": 32.4,
+    "reale_pct": 35.3,
+    "scarto_pp": 2.9
+   },
+   {
+    "fascia": "40-50%",
+    "n": 236,
+    "diceva_pct": 45.6,
+    "reale_pct": 53.4,
+    "scarto_pp": 7.8
+   },
+   {
+    "fascia": "50-60%",
+    "n": 205,
+    "diceva_pct": 54.3,
+    "reale_pct": 48.8,
+    "scarto_pp": -5.5
+   },
+   {
+    "fascia": "60-75%",
+    "n": 73,
+    "diceva_pct": 65.0,
+    "reale_pct": 53.4,
+    "scarto_pp": -11.6
+   }
+  ]
+ },
+ "ripetitivita": [
+  {
+   "mercato": "1X2",
+   "n": 18,
+   "scelta_piu_frequente": "1",
+   "quota_pct": 100.0,
+   "modello_pct": 61.1,
+   "regola": "«1» (casa) sempre",
+   "regola_pct": 61.1,
+   "differenza_pp": 0.0,
+   "differenza_ic95": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "mercato": "GG/NG",
+   "n": 55,
+   "scelta_piu_frequente": "GG",
+   "quota_pct": 98.2,
+   "modello_pct": 49.1,
+   "regola": "«GG» sempre",
+   "regola_pct": 50.9,
+   "differenza_pp": -1.8,
+   "differenza_ic95": [
+    -5.5,
+    0.0
+   ]
+  },
+  {
+   "mercato": "O/U 2.5",
+   "n": 46,
+   "scelta_piu_frequente": "Under 2.5",
+   "quota_pct": 63.0,
+   "modello_pct": 45.7,
+   "regola": "«Over 2.5» sempre",
+   "regola_pct": 56.5,
+   "differenza_pp": -10.9,
+   "differenza_ic95": [
+    -34.8,
+    10.9
+   ]
+  }
+ ]
 }
