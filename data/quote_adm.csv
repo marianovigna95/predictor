@@ -1,130 +1,128 @@
 data,lega,partita,mercato,esito,quota_adm_best,book,n_book,aggiornato
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,gg,GG,1.48,stake,34,2026-11-30T14:39:44
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,gg,NG,2.73,stanleybet,34,2026-11-30T14:39:44
-2026-12-05,LaLiga,Rayo Vallecano - Levante,gg,GG,1.71,stake,44,2026-11-30T14:39:44
-2026-12-05,LaLiga,Rayo Vallecano - Levante,gg,NG,2.23,leovegas,44,2026-11-30T14:39:44
-2026-12-05,LaLiga,Villarreal - Real Sociedad,gg,GG,1.44,bwin,45,2026-11-30T14:39:44
-2026-12-05,LaLiga,Villarreal - Real Sociedad,gg,NG,2.95,eurobet,45,2026-11-30T14:39:44
-2026-12-05,LaLiga,Barcellona - Celta Vigo,gg,GG,1.85,snai,38,2026-11-30T14:39:44
-2026-12-05,LaLiga,Barcellona - Celta Vigo,gg,NG,1.97,betpassion,38,2026-11-30T14:39:44
-2026-12-06,LaLiga,Osasuna - Elche,gg,GG,1.76,stake,45,2026-11-30T14:39:44
-2026-12-06,LaLiga,Osasuna - Elche,gg,NG,2.06,leovegas,45,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Bilbao - Real Madrid,gg,GG,1.57,snai,11,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Bilbao - Real Madrid,gg,NG,2.28,eplay24,11,2026-11-30T14:39:44
-2026-12-06,LaLiga,Getafe - Valencia,gg,GG,2.3,betpassion,45,2026-11-30T14:39:44
-2026-12-06,LaLiga,Getafe - Valencia,gg,NG,1.7,leovegas,45,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Madrid - Betis,gg,GG,1.57,snai,4,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Madrid - Betis,gg,NG,2.26,quigioco,4,2026-11-30T14:39:44
-2026-12-07,LaLiga,Siviglia - Malaga,gg,GG,1.98,eplay24,42,2026-11-30T14:39:44
-2026-12-07,LaLiga,Siviglia - Malaga,gg,NG,1.86,leovegas,42,2026-11-30T14:39:44
-2026-12-06,LaLiga,Athletic Bilbao - Real Madrid,gg,GG,1.6,stake,33,2026-11-30T14:39:44
-2026-12-06,LaLiga,Athletic Bilbao - Real Madrid,gg,NG,2.4,eurobet,33,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Madrid - Real Betis,gg,GG,1.6,stake,37,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atletico Madrid - Real Betis,gg,NG,2.45,eurobet,37,2026-11-30T14:39:44
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruna,gg,GG,3.45,betflag,3,2026-11-30T14:39:44
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruna,gg,NG,1.29,fastbet,3,2026-11-30T14:39:44
-2026-12-07,LaLiga,Sevilla - Malaga,gg,GG,4.5,fastbet,2,2026-11-30T14:39:44
-2026-12-07,LaLiga,Sevilla - Malaga,gg,NG,1.17,fastbet,2,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,Real Sociedad B - Leganés,gg,GG,4.0,leovegas,3,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,Real Sociedad B - Leganés,gg,NG,1.15,leovegas,3,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,Sabadell FC - Eibar,gg,GG,4.7,leovegas,3,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,Sabadell FC - Eibar,gg,NG,1.1,leovegas,3,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,CD Tenerife - CD Eldense,gg,GG,4.7,leovegas,3,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,CD Tenerife - CD Eldense,gg,NG,1.1,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,CD Castellon - Almeria,gg,GG,3.55,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,CD Castellon - Almeria,gg,NG,1.2,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,AD Ceuta FC - Albacete Balompié,gg,GG,1.62,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,AD Ceuta FC - Albacete Balompié,gg,NG,2.08,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Sporting de Gijón - Granada,gg,GG,1.8,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Sporting de Gijón - Granada,gg,NG,1.84,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atlético Madrid - Real Betis,gg,GG,2.8,fastbet,5,2026-11-30T14:39:44
-2026-12-06,LaLiga,Atlético Madrid - Real Betis,gg,NG,1.4,leovegas,5,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Girona - Valladolid,gg,GG,4.1,leovegas,3,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Girona - Valladolid,gg,NG,1.14,leovegas,3,2026-11-30T14:39:44
-2026-12-07,LaLiga,Siviglia - Málaga,gg,GG,3.25,leovegas,3,2026-11-30T14:39:44
-2026-12-07,LaLiga,Siviglia - Málaga,gg,NG,1.25,leovegas,3,2026-11-30T14:39:44
-2026-11-30,LaLiga 2,Real Oviedo - RC Celta de Vigo B,gg,GG,1.75,giocodigitale,6,2026-11-30T14:39:44
-2026-11-30,LaLiga 2,Real Oviedo - RC Celta de Vigo B,gg,NG,1.93,giocodigitale,6,2026-11-30T14:39:44
-2026-12-04,LaLiga,Deportivo Alaves - Espanyol,gg,GG,1.85,bwin,2,2026-11-30T14:39:44
-2026-12-04,LaLiga,Deportivo Alaves - Espanyol,gg,NG,1.85,bwin,2,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,CE Sabadell FC - Eibar,gg,GG,1.9,betpassion,9,2026-11-30T14:39:44
-2026-12-05,LaLiga 2,CE Sabadell FC - Eibar,gg,NG,1.85,giocodigitale,9,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Sporting Gijón - Granada,gg,GG,1.79,vincitu,11,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Sporting Gijón - Granada,gg,NG,1.98,giocodigitale,11,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Girona - Real Valladolid,gg,GG,1.71,vincitu,8,2026-11-30T14:39:44
-2026-12-06,LaLiga 2,Girona - Real Valladolid,gg,NG,2.1,giocodigitale,8,2026-11-30T14:39:44
-2026-12-05,LaLiga,RAC SANTANDER - DEPORTIVO LA CORUNA,gg,GG,1.46,eplay24,7,2026-11-30T14:39:44
-2026-12-05,LaLiga,RAC SANTANDER - DEPORTIVO LA CORUNA,gg,NG,2.52,eplay24,7,2026-11-30T14:39:44
-2026-11-30,LaLiga 2,Oviedo - Celta Vigo B,gg,GG,1.77,stake,3,2026-11-30T14:39:44
-2026-11-30,LaLiga 2,Oviedo - Celta Vigo B,gg,NG,1.92,fastbet,3,2026-11-30T14:39:44
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,2.5,O2.5,1.15,fastbet,33,2026-11-30T14:39:45
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,2.5,U2.5,5.2,stanleybet,33,2026-11-30T14:39:45
-2026-12-05,LaLiga,Rayo Vallecano - Levante,2.5,O2.5,1.22,fastbet,40,2026-11-30T14:39:45
-2026-12-05,LaLiga,Rayo Vallecano - Levante,2.5,U2.5,4.4,leovegas,40,2026-11-30T14:39:45
-2026-12-05,LaLiga,Villarreal - Real Sociedad,2.5,O2.5,1.11,fastbet,41,2026-11-30T14:39:45
-2026-12-05,LaLiga,Villarreal - Real Sociedad,2.5,U2.5,6.4,stanleybet,41,2026-11-30T14:39:45
-2026-12-05,LaLiga,Barcellona - Celta Vigo,2.5,U2.5,12.0,stanleybet,31,2026-11-30T14:39:45
-2026-12-05,LaLiga,Barcellona - Celta Vigo,2.5,O2.5,1.2,bwin,39,2026-11-30T14:39:45
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,1x2,1,2.32,fastbet,35,2026-11-30T14:39:46
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,1x2,X,3.75,totosi,35,2026-11-30T14:39:46
-2026-12-05,LaLiga,Racing Santander - Deportivo La Coruña,1x2,2,2.9,snai,35,2026-11-30T14:39:46
-2026-12-05,LaLiga,Rayo Vallecano - Levante,1x2,1,1.84,betpassion,45,2026-11-30T14:39:46
-2026-12-05,LaLiga,Rayo Vallecano - Levante,1x2,X,3.85,winamax,45,2026-11-30T14:39:46
-2026-12-05,LaLiga,Rayo Vallecano - Levante,1x2,2,4.25,stake,45,2026-11-30T14:39:46
-2026-12-05,LaLiga,Villarreal - Real Sociedad,1x2,1,1.8,fastbet,46,2026-11-30T14:39:46
-2026-12-05,LaLiga,Villarreal - Real Sociedad,1x2,X,4.26,betpassion,46,2026-11-30T14:39:46
-2026-12-05,LaLiga,Villarreal - Real Sociedad,1x2,2,4.1,leovegas,46,2026-11-30T14:39:46
-2026-12-05,LaLiga,Barcellona - Celta Vigo,1x2,1,1.12,bwin,40,2026-11-30T14:39:46
-2026-12-05,LaLiga,Barcellona - Celta Vigo,1x2,X,11.0,snai,40,2026-11-30T14:39:46
-2026-12-05,LaLiga,Barcellona - Celta Vigo,1x2,2,18.04,betpassion,40,2026-11-30T14:39:46
-2026-12-06,LaLiga,Osasuna - Elche,1x2,1,2.17,quigioco,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Osasuna - Elche,1x2,X,3.62,fastbet,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Osasuna - Elche,1x2,2,3.45,quigioco,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Bilbao - Real Madrid,1x2,1,4.7,daznbet,11,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Bilbao - Real Madrid,1x2,X,4.25,snai,11,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Bilbao - Real Madrid,1x2,2,1.64,daznbet,11,2026-11-30T14:39:46
-2026-12-06,LaLiga,Getafe - Valencia,1x2,1,2.43,totosi,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Getafe - Valencia,1x2,X,3.05,betitaly,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Getafe - Valencia,1x2,2,3.35,fastbet,46,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Betis,1x2,1,1.6,snai,4,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Betis,1x2,X,4.25,snai,4,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Betis,1x2,2,4.8,quigioco,4,2026-11-30T14:39:46
-2026-12-07,LaLiga,Siviglia - Malaga,1x2,1,1.46,betpassion,43,2026-11-30T14:39:46
-2026-12-07,LaLiga,Siviglia - Malaga,1x2,X,4.7,totosi,43,2026-11-30T14:39:46
-2026-12-07,LaLiga,Siviglia - Malaga,1x2,2,7.0,totosi,43,2026-11-30T14:39:46
-2026-12-06,LaLiga,Athletic Bilbao - Real Madrid,1x2,1,4.75,fastbet,34,2026-11-30T14:39:46
-2026-12-06,LaLiga,Athletic Bilbao - Real Madrid,1x2,X,4.5,stake,34,2026-11-30T14:39:46
-2026-12-06,LaLiga,Athletic Bilbao - Real Madrid,1x2,2,1.65,bwin,34,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Real Betis,1x2,1,1.61,bwin,38,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Real Betis,1x2,X,4.5,winamax,38,2026-11-30T14:39:46
-2026-12-06,LaLiga,Atletico Madrid - Real Betis,1x2,2,5.15,fastbet,38,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Sabadell - Eibar,1x2,1,2.35,winamax,7,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Sabadell - Eibar,1x2,X,3.2,stake,7,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Sabadell - Eibar,1x2,2,3.1,888sport,7,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Tenerife - Eldense,1x2,1,2.1,888sport,12,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Tenerife - Eldense,1x2,X,3.15,vincitu,12,2026-11-30T14:39:46
-2026-12-05,LaLiga 2,Tenerife - Eldense,1x2,2,3.8,giocodigitale,12,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Castellon - Almeria,1x2,1,1.76,winamax,15,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Castellon - Almeria,1x2,X,3.75,fastbet,15,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Castellon - Almeria,1x2,2,4.75,stake,15,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Sporting Gijon - Granada,1x2,1,2.45,vincitu,11,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Sporting Gijon - Granada,1x2,X,3.15,betpassion,11,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Sporting Gijon - Granada,1x2,2,2.9,vincitu,11,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Girona - Real Valladolid,1x2,1,1.72,vincitu,9,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Girona - Real Valladolid,1x2,X,3.85,vincitu,9,2026-11-30T14:39:46
-2026-12-06,LaLiga 2,Girona - Real Valladolid,1x2,2,4.5,betpassion,9,2026-11-30T14:39:46
-2026-12-07,LaLiga,Sevilla - Malaga,1x2,1,1.42,fastbet,3,2026-11-30T14:39:46
-2026-12-07,LaLiga,Sevilla - Malaga,1x2,X,4.65,fastbet,3,2026-11-30T14:39:46
-2026-12-07,LaLiga,Sevilla - Malaga,1x2,2,7.5,stake,3,2026-11-30T14:39:46
-2026-12-11,LaLiga,Elche - Sevilla,1x2,1,3.15,zonagioco,2,2026-11-30T14:39:46
-2026-12-11,LaLiga,Elche - Sevilla,1x2,X,3.46,zonagioco,2,2026-11-30T14:39:46
-2026-12-11,LaLiga,Elche - Sevilla,1x2,2,2.23,zonagioco,2,2026-11-30T14:39:46
-2026-12-12,LaLiga,Levante - Alaves,1x2,1,2.65,winamax,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Levante - Alaves,1x2,X,3.4,winamax,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Levante - Alaves,1x2,2,2.69,zonagioco,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Villarreal - Rayo Vallecano,1x2,1,1.62,zonagioco,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Villarreal - Rayo Vallecano,1x2,X,4.25,stake,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Villarreal - Rayo Vallecano,1x2,2,4.95,zonagioco,3,2026-11-30T14:39:46
-2026-12-12,LaLiga,Malaga - Barcelona,1x2,1,12.5,zonagioco,2,2026-11-30T14:39:46
-2026-12-12,LaLiga,Malaga - Barcelona,1x2,X,8.0,stake,2,2026-11-30T14:39:46
-2026-12-12,LaLiga,Malaga - Barcelona,1x2,2,1.18,zonagioco,2,2026-11-30T14:39:46
+2026-12-04,The Championship,Sheffield United - West Ham,gg,GG,1.7,betpassion,11,2026-11-30T18:40:05
+2026-12-04,The Championship,Sheffield United - West Ham,gg,NG,2.1,snai,11,2026-11-30T18:40:05
+2026-12-05,Championship,Bristol City - Swansea,gg,GG,1.71,stake,11,2026-11-30T18:40:05
+2026-12-05,Championship,Bristol City - Swansea,gg,NG,2.12,quigioco,11,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby,gg,GG,1.87,stake,5,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby,gg,NG,1.97,quigioco,5,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn,gg,GG,1.57,betpassion,19,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn,gg,NG,2.4,snai,19,2026-11-30T18:40:05
+2026-12-05,Championship,Watford - Millwall,gg,GG,1.67,stake,43,2026-11-30T18:40:05
+2026-12-05,Championship,Watford - Millwall,gg,NG,2.23,quigioco,43,2026-11-30T18:40:05
+2026-12-05,Championship,Portsmouth - West Bromwich,gg,GG,1.85,betpassion,38,2026-11-30T18:40:05
+2026-12-05,Championship,Portsmouth - West Bromwich,gg,NG,1.95,snai,38,2026-11-30T18:40:05
+2026-12-05,Championship,Wolverhampton - Southampton,gg,GG,1.7,goldbet,33,2026-11-30T18:40:05
+2026-12-05,Championship,Wolverhampton - Southampton,gg,NG,2.14,quigioco,33,2026-11-30T18:40:05
+2026-12-05,Championship,Charlton - Birmingham,gg,GG,1.77,stake,17,2026-11-30T18:40:05
+2026-12-05,Championship,Charlton - Birmingham,gg,NG,2.03,quigioco,17,2026-11-30T18:40:05
+2026-12-01,Championship,Dunfermline Athletic Fc - Arbroath Fc,gg,GG,2.1,stanleybet,39,2026-11-30T18:40:05
+2026-12-01,Championship,Dunfermline Athletic Fc - Arbroath Fc,gg,NG,1.74,leovegas,39,2026-11-30T18:40:05
+2026-12-01,Championship,Greenock Morton Fc - Ayr United Fc,gg,GG,1.76,leovegas,34,2026-11-30T18:40:05
+2026-12-01,Championship,Greenock Morton Fc - Ayr United Fc,gg,NG,2.1,eurobet,34,2026-11-30T18:40:05
+2026-12-05,The Championship,Bristol City - Swansea City,gg,GG,1.7,betpassion,25,2026-11-30T18:40:05
+2026-12-05,The Championship,Bristol City - Swansea City,gg,NG,2.05,eurobet,25,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby County,gg,GG,1.82,goldbet,38,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby County,gg,NG,1.92,betpassion,38,2026-11-30T18:40:05
+2026-12-05,Championship,Cardiff - Lincoln,gg,GG,1.5,eplay24,11,2026-11-30T18:40:05
+2026-12-05,Championship,Cardiff - Lincoln,gg,NG,2.5,eurobet,11,2026-11-30T18:40:05
+2026-12-05,Championship,Norwich - Wrexham,gg,GG,1.74,stake,39,2026-11-30T18:40:05
+2026-12-05,Championship,Norwich - Wrexham,gg,NG,2.09,quigioco,39,2026-11-30T18:40:05
+2026-12-05,Championship,Stoke City - Qpr,gg,GG,1.8,betpassion,8,2026-11-30T18:40:05
+2026-12-05,Championship,Stoke City - Qpr,gg,NG,1.99,quigioco,8,2026-11-30T18:40:05
+2026-12-06,Championship,Burnley - Preston,gg,GG,1.69,stake,16,2026-11-30T18:40:05
+2026-12-06,Championship,Burnley - Preston,gg,NG,2.2,eurobet,16,2026-11-30T18:40:05
+2026-12-01,Championship,Greenock Morton - Ayr United,gg,GG,4.35,leovegas,5,2026-11-30T18:40:05
+2026-12-01,Championship,Greenock Morton - Ayr United,gg,NG,1.19,sportium,5,2026-11-30T18:40:05
+2026-12-01,Championship,Dunfermline Athletic - Arbroath,gg,GG,5.25,betflag,5,2026-11-30T18:40:05
+2026-12-01,Championship,Dunfermline Athletic - Arbroath,gg,NG,1.13,sportium,5,2026-11-30T18:40:05
+2026-12-04,Championship,Sheffield United - West Ham United,gg,GG,1.69,vincitu,21,2026-11-30T18:40:05
+2026-12-04,Championship,Sheffield United - West Ham United,gg,NG,2.05,goldbet,21,2026-11-30T18:40:05
+2026-12-04,Championship,Preston Lions - Sydney United,gg,GG,3.85,leovegas,3,2026-11-30T18:40:05
+2026-12-04,Championship,Preston Lions - Sydney United,gg,NG,1.2,leovegas,3,2026-11-30T18:40:05
+2026-12-04,Championship,Livingston - Raith Rovers,gg,GG,1.89,stanleybet,30,2026-11-30T18:40:05
+2026-12-04,Championship,Livingston - Raith Rovers,gg,NG,2.0,leovegas,30,2026-11-30T18:40:05
+2026-12-05,Championship,Broadmeadow Magic FC - South Melbourne,gg,GG,1.56,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Broadmeadow Magic FC - South Melbourne,gg,NG,2.23,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn Rovers,gg,GG,3.8,leovegas,4,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn Rovers,gg,NG,1.2,betflag,4,2026-11-30T18:40:05
+2026-12-05,Championship,Partick Thistle - Dunfermline Athletic,gg,GG,1.78,stanleybet,11,2026-11-30T18:40:05
+2026-12-05,Championship,Partick Thistle - Dunfermline Athletic,gg,NG,2.0,leovegas,11,2026-11-30T18:40:05
+2026-12-05,Championship,Queen's Park - Arbroath,gg,GG,4.5,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Queen's Park - Arbroath,gg,NG,1.1,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Greenock Morton - Inverness CT,gg,GG,1.77,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Greenock Morton - Inverness CT,gg,NG,1.87,leovegas,3,2026-11-30T18:40:05
+2026-12-05,Championship,Stoke City - Queens Park Rangers,gg,GG,1.79,vincitu,24,2026-11-30T18:40:05
+2026-12-05,Championship,Stoke City - Queens Park Rangers,gg,NG,2.04,888sport,24,2026-11-30T18:40:05
+2026-12-04,The Championship,Sheffield United - West Ham,2.5,O2.5,1.25,snai,10,2026-11-30T18:40:05
+2026-12-04,The Championship,Sheffield United - West Ham,2.5,U2.5,3.8,888sport,10,2026-11-30T18:40:05
+2026-12-05,Championship,Bristol City - Swansea,2.5,O2.5,1.27,daznbet,10,2026-11-30T18:40:05
+2026-12-05,Championship,Bristol City - Swansea,2.5,U2.5,3.55,goldbet,10,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby,2.5,O2.5,1.1,snai,4,2026-11-30T18:40:05
+2026-12-05,Championship,Middlesbrough - Derby,2.5,U2.5,6.3,quigioco,4,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn,2.5,O2.5,1.2,gioca7,14,2026-11-30T18:40:05
+2026-12-05,Championship,Bolton - Blackburn,2.5,U2.5,4.3,quigioco,14,2026-11-30T18:40:05
+2026-12-05,Championship,Watford - Millwall,2.5,O2.5,1.24,sunbet,38,2026-11-30T18:40:05
+2026-12-05,Championship,Watford - Millwall,2.5,U2.5,3.9,giocodigitale,38,2026-11-30T18:40:05
+2026-12-04,The Championship,Sheffield United - West Ham,1x2,1,3.25,888sport,12,2026-11-30T18:40:06
+2026-12-04,The Championship,Sheffield United - West Ham,1x2,X,3.5,betpassion,12,2026-11-30T18:40:06
+2026-12-04,The Championship,Sheffield United - West Ham,1x2,2,2.2,snai,12,2026-11-30T18:40:06
+2026-12-05,Championship,Bristol City - Swansea,1x2,1,2.55,goldbet,12,2026-11-30T18:40:06
+2026-12-05,Championship,Bristol City - Swansea,1x2,X,3.4,snai,12,2026-11-30T18:40:06
+2026-12-05,Championship,Bristol City - Swansea,1x2,2,2.71,stake,12,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby,1x2,1,1.23,quigioco,5,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby,1x2,X,6.67,stake,5,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby,1x2,2,11.0,stake,5,2026-11-30T18:40:06
+2026-12-05,Championship,Bolton - Blackburn,1x2,1,2.3,betpassion,20,2026-11-30T18:40:06
+2026-12-05,Championship,Bolton - Blackburn,1x2,X,3.65,betpassion,20,2026-11-30T18:40:06
+2026-12-05,Championship,Bolton - Blackburn,1x2,2,2.9,stake,20,2026-11-30T18:40:06
+2026-12-05,Championship,Watford - Millwall,1x2,1,2.9,stake,44,2026-11-30T18:40:06
+2026-12-05,Championship,Watford - Millwall,1x2,X,3.6,giocodigitale,44,2026-11-30T18:40:06
+2026-12-05,Championship,Watford - Millwall,1x2,2,2.38,stake,44,2026-11-30T18:40:06
+2026-12-05,Championship,Portsmouth - West Bromwich,1x2,1,3.25,codere,39,2026-11-30T18:40:06
+2026-12-05,Championship,Portsmouth - West Bromwich,1x2,X,3.4,giocodigitale,39,2026-11-30T18:40:06
+2026-12-05,Championship,Portsmouth - West Bromwich,1x2,2,2.3,888sport,39,2026-11-30T18:40:06
+2026-12-05,Championship,Wolverhampton - Southampton,1x2,1,1.76,codere,34,2026-11-30T18:40:06
+2026-12-05,Championship,Wolverhampton - Southampton,1x2,X,4.0,totosi,34,2026-11-30T18:40:06
+2026-12-05,Championship,Wolverhampton - Southampton,1x2,2,4.4,goldbet,34,2026-11-30T18:40:06
+2026-12-05,Championship,Charlton - Birmingham,1x2,1,3.85,betpassion,18,2026-11-30T18:40:06
+2026-12-05,Championship,Charlton - Birmingham,1x2,X,3.67,stake,18,2026-11-30T18:40:06
+2026-12-05,Championship,Charlton - Birmingham,1x2,2,1.92,betpassion,18,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic Fc - Arbroath Fc,1x2,1,1.42,888sport,40,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic Fc - Arbroath Fc,1x2,X,4.5,vincitu,40,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic Fc - Arbroath Fc,1x2,2,7.4,vincitu,40,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton Fc - Ayr United Fc,1x2,1,3.2,leovegas,35,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton Fc - Ayr United Fc,1x2,X,3.4,winamax,35,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton Fc - Ayr United Fc,1x2,2,2.25,eurobet,35,2026-11-30T18:40:06
+2026-12-05,The Championship,Bristol City - Swansea City,1x2,1,2.65,888sport,25,2026-11-30T18:40:06
+2026-12-05,The Championship,Bristol City - Swansea City,1x2,X,3.5,giocodigitale,25,2026-11-30T18:40:06
+2026-12-05,The Championship,Bristol City - Swansea City,1x2,2,2.65,bwin,25,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby County,1x2,1,1.25,bwin,39,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby County,1x2,X,6.6,totosi,39,2026-11-30T18:40:06
+2026-12-05,Championship,Middlesbrough - Derby County,1x2,2,11.0,888sport,39,2026-11-30T18:40:06
+2026-12-05,Championship,Cardiff - Lincoln,1x2,1,1.78,stake,11,2026-11-30T18:40:06
+2026-12-05,Championship,Cardiff - Lincoln,1x2,X,4.2,eurobet,11,2026-11-30T18:40:06
+2026-12-05,Championship,Cardiff - Lincoln,1x2,2,4.15,eplay24,11,2026-11-30T18:40:06
+2026-12-05,Championship,Norwich - Wrexham,1x2,1,1.8,giocodigitale,40,2026-11-30T18:40:06
+2026-12-05,Championship,Norwich - Wrexham,1x2,X,3.85,totosi,40,2026-11-30T18:40:06
+2026-12-05,Championship,Norwich - Wrexham,1x2,2,4.33,stake,40,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Qpr,1x2,1,2.45,betpassion,8,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Qpr,1x2,X,3.3,betpassion,8,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Qpr,1x2,2,2.85,eurobet,8,2026-11-30T18:40:06
+2026-12-06,Championship,Burnley - Preston,1x2,1,1.65,betpassion,16,2026-11-30T18:40:06
+2026-12-06,Championship,Burnley - Preston,1x2,X,4.05,eplay24,16,2026-11-30T18:40:06
+2026-12-06,Championship,Burnley - Preston,1x2,2,5.0,stake,16,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic - Arbroath,1x2,1,1.96,leovegas,29,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic - Arbroath,1x2,X,2.45,bwin,29,2026-11-30T18:40:06
+2026-12-01,Championship,Dunfermline Athletic - Arbroath,1x2,2,7.5,stanleybet,29,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton - Ayr United,1x2,1,3.75,leovegas,25,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton - Ayr United,1x2,X,2.25,bwin,25,2026-11-30T18:40:06
+2026-12-01,Championship,Greenock Morton - Ayr United,1x2,2,2.85,stanleybet,25,2026-11-30T18:40:06
+2026-12-04,Championship,Livingston - Raith Rovers,1x2,1,1.84,888sport,32,2026-11-30T18:40:06
+2026-12-04,Championship,Livingston - Raith Rovers,1x2,X,3.55,vincitu,32,2026-11-30T18:40:06
+2026-12-04,Championship,Livingston - Raith Rovers,1x2,2,4.25,fastbet,32,2026-11-30T18:40:06
+2026-12-04,Championship,Sheffield United - West Ham United,1x2,1,3.2,codere,21,2026-11-30T18:40:06
+2026-12-04,Championship,Sheffield United - West Ham United,1x2,X,3.6,totosi,21,2026-11-30T18:40:06
+2026-12-04,Championship,Sheffield United - West Ham United,1x2,2,2.2,goldbet,21,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Queens Park Rangers,1x2,1,2.45,888sport,25,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Queens Park Rangers,1x2,X,3.4,giocodigitale,25,2026-11-30T18:40:06
+2026-12-05,Championship,Stoke City - Queens Park Rangers,1x2,2,2.9,goldbet,25,2026-11-30T18:40:06
