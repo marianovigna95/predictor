@@ -1,6 +1,6 @@
 # Confronto interno quota best-price vs quota ADM
 
-_Aggiornato: 2026-11-29T14:17:31 — uso interno, non pubblicato_
+_Aggiornato: 2026-11-30T07:27:15 — uso interno, non pubblicato_
 
 - giocate confrontate in questa run: **1** (fuori copertura ADM: 7)
 - **campione accumulato: 14 confronti** · delta medio +6.34% · mediana +0.00% · ok 9 / edge perso 3

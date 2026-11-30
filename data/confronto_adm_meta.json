@@ -1,43 +1,25 @@
 {
- "aggiornato": "2026-11-29T22:20:02",
- "stato": "nessuna_corrispondenza",
- "giocate_non_coperte": 8,
- "diagnosi": {
-  "date_giocate": [
-   "2026-11-29",
-   "2026-11-30",
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "date_quote_adm": [
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "date_in_comune": [
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "mercati_giocate": [
-   "1x2",
-   "gg",
-   "o2.5",
-   "u2.5"
-  ],
-  "mercati_adm": [
-   "1x2",
-   "2.5",
-   "gg"
-  ],
-  "leghe_adm": [
-   "2. Bundesliga"
-  ],
-  "giocate_su_date_coperte": 3,
-  "causa_probabile": "NOMI O ABBINAMENTO: date e mercati in comune e giocate presenti, ma nessuna partita agganciata → probabile differenza di denominazione squadre."
- }
+ "aggiornato": "2026-11-30T07:27:15",
+ "stato": "ok",
+ "confronti": 1,
+ "giocate_non_coperte": 7,
+ "storico_aggiunte": 14,
+ "storico_righe": 14,
+ "storico_delta_medio_pct": 6.34,
+ "storico_delta_mediana_pct": 0.0,
+ "storico_tenuta_ok": 9,
+ "storico_edge_perso": 3,
+ "storico_aggiornato": "2026-11-30T07:27:15",
+ "delta_medio_pct": -39.22,
+ "delta_min_pct": -39.22,
+ "delta_max_pct": -39.22,
+ "tenuta_ok": 0,
+ "tenuta_limite": 0,
+ "edge_perso": 1,
+ "EV_positivo_su_quota_adm": 0,
+ "soglie": {
+  "ok": -0.015,
+  "rossa": -0.05
+ },
+ "nota": "USO INTERNO: non pubblicato sul sito (licenza Display non acquisita)."
 }
