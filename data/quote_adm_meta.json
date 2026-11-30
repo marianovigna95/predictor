@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-11-30T07:27:15",
+ "aggiornato": "2026-11-30T14:39:47",
  "stato": "ok",
  "richieste_usate": 3,
- "quote": 318,
- "righe": 140,
+ "quote": 333,
+ "righe": 129,
  "copertura": {
   "ok": true,
   "italy": 47,
-  "total": 212
+  "total": 213
  },
  "feed": {
   "ok": true,
