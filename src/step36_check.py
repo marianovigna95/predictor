@@ -194,6 +194,61 @@ def main():
         except Exception as e:
             print(f"   ⚠️  impronta forecast non calcolata ({type(e).__name__})")
 
+    # ---- 6. COPERTURA DEL BILANCIO: una giornata intera sparita? ----
+    #    🆕 1/12 PERCHE' ESISTE (bug mio del 29/11, trovato il 1/12)
+    #    Avevo scritto nel bilancio:
+    #        _coperte = {k[0] for k in vecchie}   # <-- k[0] e' la DATA
+    #        date_da_verificare = [d for d in date ... if d not in _coperte]
+    #    Un solo esito accertato escludeva l'INTERA giornata dalla verifica.
+    #    Risultato: il 29/11 aveva 49 partite pronosticate e solo 3 nel bilancio,
+    #    il 30/11 nove e solo 3. Nessun altro controllo se ne accorgeva: il file
+    #    era fresco, leggibile, con numeri plausibili. Solo un numero PIU' BASSO
+    #    del giusto, che e' il tipo di errore che non si nota guardando il sito.
+    #    Qui si confronta, giorno per giorno, quante partite sono state
+    #    pronosticate e quante sono entrate nel bilancio. Se una giornata gia'
+    #    passata ne perde piu' della meta', e' un allarme.
+    bp = os.path.join(DATA, "bilancio_motore.csv")
+    sp = os.path.join(DATA, "pronostico_motore_storico.csv")
+    if os.path.exists(bp) and os.path.exists(sp):
+        try:
+            import datetime as _dt
+            import pandas as _pd
+            bil = _pd.read_csv(bp)
+            sto = _pd.read_csv(sp, dtype=str, low_memory=False)
+            sto["data"] = sto["data"].astype(str)
+            oggi = _dt.date.today()
+            fatti = {str(d): int(n) for d, n in
+                     sto.groupby("data")["partita"].nunique().items()}
+            dentro = {}
+            for d, g in bil.groupby("data"):
+                dentro[str(d)] = int(g[g["verificato"] == 1]["partita"].nunique())
+            persi = []
+            for d, n in sorted(fatti.items()):
+                # solo giornate gia' passate da almeno 2 giorni: oggi e' normale
+                try:
+                    gg = _dt.date.fromisoformat(d)
+                except Exception:
+                    continue
+                if (oggi - gg).days < 2:
+                    continue
+                dentro_n = dentro.get(d, 0)
+                if n >= 5 and dentro_n < n * 0.5:
+                    persi.append((d, n, dentro_n))
+            if persi:
+                tot = sum(p[1] - p[2] for p in persi)
+                avvisi.append(f"{len(persi)} giornate con copertura del bilancio "
+                              f"sotto il 50% ({tot} partite non verificate)")
+                print(f"   ⚠️  COPERTURA BILANCIO: {len(persi)} giornate perse")
+                for d, n, k in persi[-6:]:
+                    print(f"      {d}: {n} pronosticate -> {k} nel bilancio")
+                print(f"      (non bloccante: può essere una fonte risultati che non "
+                      f"risponde, ma se persiste il campione pubblicato è più piccolo "
+                      f"del vero)")
+            else:
+                print(f"   ✅ copertura bilancio: nessuna giornata persa")
+        except Exception as e:
+            print(f"   ⚠️  copertura bilancio non calcolata ({type(e).__name__}: {e})")
+
     # ---- verdetto ----
     print()
     if errori:

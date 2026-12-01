@@ -72,6 +72,10 @@ OUT_BIL = DATA / "bilancio_motore.csv"
 #    regola a finestra mobile aveva gia' buttato via: senza questo file il
 #    campione ripartirebbe da 47 casi invece che da 116.
 OUT_SEME = DATA / "bilancio_precedente.csv"
+# 🆕 1/12 per quante giornate indietro si RITENTA la verifica di una partita
+#    ancora senza esito. 21 giorni coprono le ferie di una fonte risultati senza
+#    ri-scaricare mesi di partite a ogni run.
+RECUPERO_GIORNI = 21
 OUT_JSON = DATA / "bilancio_motore.json"
 
 # stesse leghe/slug di step20 (risultati ESPN)
@@ -349,16 +353,23 @@ def aggiorna_bilancio(giorni_indietro=7):
             print(f"   ⚠️ {_f.name} non leggibile: {_e}")
     if vecchie:
         print(f"   📚 esiti gia' accertati riportati avanti: {len(vecchie)}")
+    # 🆕 1/12 CORREZIONE DI UN BUG MIO DEL 29/11.
+    #    Il 29/11 avevo scritto:
+    #        _coperte = {k[0] for k in vecchie}          # <-- chiavi (data, partita)
+    #        date_da_verificare = [d for d in date ... if d not in _coperte]
+    #    k[0] e' la DATA, non la partita: bastava UN esito accertato perche'
+    #    l'intera giornata uscisse dalla verifica. Effetto misurato il 1/12:
+    #    il 29/11 aveva 49 partite nello storico e solo 3 nel bilancio, il 30/11
+    #    nove e solo 3. Circa 50 partite perse in due giorni, in silenzio.
+    #    Ora si esclude la SINGOLA partita gia' accertata, non il giorno.
     date_da_verificare = sorted({
         d for d in st["data"].unique()
-        if d and d != "nan" and str(oggi - timedelta(days=giorni_indietro)) <= d < str(oggi)
+        if d and d != "nan"
+        and str(oggi - timedelta(days=max(giorni_indietro, RECUPERO_GIORNI))) <= d < str(oggi)
     })
     # includi anche oggi: le partite gia' finite devono entrare subito
     date_da_verificare.append(str(oggi))
-    # le date con esiti gia' accertati non si ricalcolano: altrimenti una partita
-    # verificata sparirebbe appena esce dalla finestra dei 7 giorni
-    _coperte = {k[0] for k in vecchie}
-    date_da_verificare = [d for d in date_da_verificare if d not in _coperte]
+    _coperte = set(vecchie.keys())
 
     righe = list(vecchie.values())
     for d in date_da_verificare:
@@ -368,6 +379,8 @@ def aggiorna_bilancio(giorni_indietro=7):
         res = esiti_da_locali(d)
         espn = None
         for _, r in sub.iterrows():
+            if (str(d), str(r["partita"])) in _coperte:
+                continue
             aggancio = None
             parti = str(r["partita"]).split(" - ")
             if len(parti) < 2:
