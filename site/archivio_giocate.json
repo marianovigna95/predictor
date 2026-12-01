@@ -1,22 +1,6 @@
 {
  "giocate": [
   {
-   "data": "2026-11-30",
-   "tipo": "SINGOLA",
-   "lega": "Serie B",
-   "partita": "Catanzaro - Avellino",
-   "mercato": "GG",
-   "esito": "GG",
-   "p_modello%": "61.5",
-   "quota_best": "1.64",
-   "EV%": "0.86",
-   "motivo": "Il modello punta su «vittoria in trasferta» (Catanzaro - Avellino). Perché: secondo l'Elo Avellino è più forte di circa 99 punti (1521 contro 1422); nelle ultime 5 partite Catanzaro ha fatto 1.2 gol a partita subendone 2.6, Avellino 1.6 fatti e 0.8 subiti; il modello si aspetta più gol per Catanzaro (2.0 contro 1.2 di Avellino); in classifica Avellino è sopra (6° contro 20°), e questo pesa a sfavore di Catanzaro. La quota di 2.85 fa sembrare l'esito meno probabile (35.1%) di quanto lo stimi il modello (52.7%): c'è un margine (edge +17.6 punti %) a favore della scelta. Resta una stima con incertezza, non una certezza.",
-   "perche": "💬 💬 Perché GG: gol attesi per entrambe (2.0 e 1.2): è plausibile che segnino tutte e due.",
-   "gap_pp": "0.5",
-   "stake%": "0.0",
-   "verdetto": "⚠️ BORDERLINE — edge minimo (EV < +5%): si Gioca solo se l'EV resta >0 dopo il margine di sicurezza ~2%. Stima, non garanzia."
-  },
-  {
    "data": "2026-12-01",
    "tipo": "SINGOLA",
    "lega": "Premier League",
@@ -207,6 +191,38 @@
    "gap_pp": "",
    "stake%": "0.0",
    "verdetto": "⚠️ BORDERLINE — edge minimo (EV < +5%): si Gioca solo se l'EV resta >0 dopo il margine di sicurezza ~2%. Stima, non garanzia."
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "SINGOLA",
+   "lega": "Champions League",
+   "partita": "Bayern Munich - Slavia Prague",
+   "mercato": "GG",
+   "esito": "GG",
+   "p_modello%": "69.3",
+   "quota_best": "1.68",
+   "EV%": "16.42",
+   "motivo": "Il modello punta su «vittoria della casa» (Bayern Munich - Slavia Prague). Perché: secondo l'Elo Bayern Munich è più forte di circa 196 punti (1641 contro 1446); nelle ultime 4 partite Bayern Munich ha fatto 3.0 gol a partita subendone 1.2, Slavia Prague 1.2 fatti e 2.2 subiti; il modello si aspetta più gol per Bayern Munich (2.2 contro 1.5 di Slavia Prague); in classifica Bayern Munich è sopra (13° contro 34°). La quota di 1.23 è più alta di quanto il modello reputi giusto (mercato 81.3% vs modello 66.1%, edge -15.2 pp): il mercato la sopravvaluta. Resta una stima con incertezza, non una certezza.",
+   "perche": "💬 💬 Perché GG: gol attesi per entrambe (2.2 e 1.5): è plausibile che segnino tutte e due. La quota 1.68 paga come se valesse 60%, il modello invece dà 69%: c'è margine.",
+   "gap_pp": "9.8",
+   "stake%": "2.01",
+   "verdetto": "✅ VAI — edge forte (EV ≥ +15%): il valore atteso copre bene il margine di stima. Stima, non garanzia."
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "RADDOPPIO",
+   "lega": "Champions League",
+   "partita": "Bayern Munich - Slavia Prague [GG GG] + Napoli - Club Brugge [GG GG]",
+   "mercato": "GG/GG",
+   "esito": "GG/GG",
+   "p_modello%": "43.7",
+   "quota_best": "2.42",
+   "EV%": "5.77",
+   "motivo": "Bayern Munich - Slavia Prague [GG GG] p=69.3% @ 1.68 — Il modello punta su «vittoria della casa» (Bayern Munich - Slavia Prague). Perché: secondo l'Elo Bayern Munich è più forte di circa 196 punti (1641 contro 1446); nelle ultime 4 partite Bayern Munich ha fatto 3.0 gol a partita subendone 1.2,… | Napoli - Club Brugge [GG GG] p=70.1% @ 1.44 — Il modello punta su «vittoria in trasferta» (Napoli - Club Brugge). Perché: secondo l'Elo Club Brugge è più forte di circa 179 punti (1560 contro 1381); nelle ultime 4 partite Napoli ha fatto 1.5 gol a partita subendone 2.8, Club Brugge 2.8…",
+   "perche": "💬 Perché GG: gol attesi per entrambe (2.2 e 1.5): è plausibile che segnino tutte e due. La quota 1.68 paga come se valesse 60%, il modello invece dà 69%: c'è margine. · Perché GG: gol attesi per entrambe (1.5 e 2.2): è plausibile che segnino tutte e due.",
+   "gap_pp": "",
+   "stake%": "0.0",
+   "verdetto": "👍 VAI — edge buono (EV +5%…+15%): valore atteso positivo, stake ¼ Kelly. Stima, non garanzia."
   }
  ],
  "verifiche": [

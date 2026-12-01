@@ -1,15 +1,16 @@
 # Confronto interno quota best-price vs quota ADM
 
-_Aggiornato: 2026-11-30T07:27:15 — uso interno, non pubblicato_
+_Aggiornato: 2026-12-01T08:14:06 — uso interno, non pubblicato_
 
-- giocate confrontate in questa run: **1** (fuori copertura ADM: 7)
-- **campione accumulato: 14 confronti** · delta medio +6.34% · mediana +0.00% · ok 9 / edge perso 3
-- delta medio: **-39.22%** (min -39.22%, max -39.22%)
-- tenuta: **0 OK** · 0 al limite · 1 con edge perso
-- EV ancora positivo con la quota ADM: **0/1**
+- giocate confrontate in questa run: **2** (fuori copertura ADM: 6)
+- **campione accumulato: 16 confronti** · delta medio +3.58% · mediana -0.32% · ok 10 / edge perso 4
+- delta medio: **-15.74%** (min -30.85%, max -0.63%)
+- tenuta: **1 OK** · 0 al limite · 1 con edge perso
+- EV ancora positivo con la quota ADM: **1/2**
 
 ## Dettaglio
 
 | Data | Partita | Mercato | best | ADM | delta | EV best | EV ADM | esito |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | Dijon - Sochaux | O2.5 | 2.04 | 1.24 | -39.22% | 15.87% | -29.57% | edge_perso |
+| 2026-12-06 | Rennes - Brest | GG | 1.6 | 1.59 | -0.63% | 15.04% | 14.32% | ok |
+| 2026-12-05 | Strasbourg - Lorient | O2.5 | 1.88 | 1.3 | -30.85% | 18.63% | -17.97% | edge_perso |

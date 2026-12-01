@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-11-30T22:15:29",
- "pronostici_totali": 122,
- "partite_distinte": 122,
+ "aggiornato": "2026-12-01T08:13:35",
+ "pronostici_totali": 123,
+ "partite_distinte": 123,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
  "verificati": 122,
  "colti": 60,
@@ -160,12 +160,12 @@
    "nota": "dichiara 60.7% e azzecca 44.7%: la probabilità mostrata è troppo alta di 16 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   }
  ],
- "non_verificabili": 0,
+ "non_verificabili": 1,
  "dal": "2026-11-16",
  "al": "2026-11-30",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
- "esiti_riportati": 119,
+ "esiti_riportati": 122,
  "curva": {
   "disponibile": true,
   "voci": 854,
