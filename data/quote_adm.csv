@@ -1,112 +1,135 @@
 data,lega,partita,mercato,esito,quota_adm_best,book,n_book,aggiornato
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,2.5,O2.5,1.14,sunbet,21,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,2.5,U2.5,6.2,stanleybet,21,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lille - Auxerre,2.5,O2.5,1.25,snai,35,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lille - Auxerre,2.5,U2.5,3.8,goldbet,35,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lens - Le Havre,2.5,O2.5,1.15,fastbet,41,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lens - Le Havre,2.5,U2.5,5.25,goldbet,41,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco  - Angers,2.5,O2.5,1.15,giocodigitale,41,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco  - Angers,2.5,U2.5,5.5,betpassion,41,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasburgo - Lorient,2.5,O2.5,1.3,snai,36,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasburgo - Lorient,2.5,U2.5,3.45,goldbet,36,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Paris FC - Le Mans,2.5,O2.5,1.18,stake,41,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Paris FC - Le Mans,2.5,U2.5,4.75,888sport,41,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,gg,GG,1.6,sunbet,22,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,gg,NG,2.45,eurobet,22,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lille - Auxerre,gg,GG,1.95,stake,36,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lille - Auxerre,gg,NG,1.87,betpassion,36,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lens - Le Havre,gg,GG,1.8,stake,45,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Lens - Le Havre,gg,NG,2.05,betpassion,45,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco  - Angers,gg,GG,1.95,stake,45,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco  - Angers,gg,NG,1.89,leovegas,45,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasburgo - Lorient,gg,GG,1.82,betpassion,40,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasburgo - Lorient,gg,NG,2.03,stanleybet,40,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Paris FC - Le Mans,gg,GG,1.8,stake,45,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Paris FC - Le Mans,gg,NG,2.0,eurobet,45,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Troyes - Lione,gg,GG,1.72,snai,36,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Troyes - Lione,gg,NG,2.12,leovegas,36,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Rennes - Brest,gg,GG,1.59,betpassion,27,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Rennes - Brest,gg,NG,2.4,snai,27,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Marsiglia - Nizza,gg,GG,1.5,leovegas,19,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Marsiglia - Nizza,gg,NG,2.5,snai,19,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Olympique Akbou - Cr Temouchent,gg,GG,2.62,stanleybet,31,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Olympique Akbou - Cr Temouchent,gg,NG,1.44,bwin,31,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Ben Aknoun - Mc Oran,gg,GG,2.13,stanleybet,33,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Ben Aknoun - Mc Oran,gg,NG,1.65,fastbet,33,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,gg,GG,2.45,betpassion,37,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,gg,NG,1.5,bwin,37,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,gg,GG,1.5,stanleybet,23,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,gg,NG,2.55,betpassion,23,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco - Angers,gg,GG,4.45,betflag,6,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Monaco - Angers,gg,NG,1.19,fastbet,6,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasbourg - Lorient,gg,GG,1.87,stake,3,2026-12-01T08:14:04
-2026-12-05,Ligue 1,Strasbourg - Lorient,gg,NG,1.95,stake,3,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Marseille - Nice,gg,GG,1.52,stake,3,2026-12-01T08:14:04
-2026-12-06,Ligue 1,Marseille - Nice,gg,NG,2.5,fastbet,3,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Toulouse - PSG,gg,GG,3.4,leovegas,5,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Toulouse - PSG,gg,NG,1.27,fastbet,5,2026-12-01T08:14:04
-2026-12-05,Ligue 1,AS Monaco - Angers,gg,GG,3.4,stake,5,2026-12-01T08:14:04
-2026-12-05,Ligue 1,AS Monaco - Angers,gg,NG,1.28,fastbet,5,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Olympique Akbou - Témouchent,gg,GG,2.62,fastbet,9,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Olympique Akbou - Témouchent,gg,NG,1.44,quigioco,9,2026-12-01T08:14:04
-2026-12-01,Ligue 1,ES Ben Aknoun - MC Oran,gg,GG,2.15,bwin,4,2026-12-01T08:14:04
-2026-12-01,Ligue 1,ES Ben Aknoun - MC Oran,gg,NG,1.63,888sport,4,2026-12-01T08:14:04
-2026-12-05,Ligue 1,ES de Hammam-Souss - Etoile Sahel,gg,GG,2.23,888sport,2,2026-12-01T08:14:04
-2026-12-05,Ligue 1,ES de Hammam-Souss - Etoile Sahel,gg,NG,1.49,888sport,2,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa FC - PSG,gg,GG,1.57,eplay24,17,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa FC - PSG,gg,NG,2.35,goldbet,17,2026-12-01T08:14:04
-2026-12-01,Ligue 1,Olympique Akbou - Temouchent,gg,GG,7.0,betflag,1,2026-12-01T08:14:04
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,1,5.8,stanleybet,23,2026-12-01T08:14:05
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,X,4.9,totosi,23,2026-12-01T08:14:05
-2026-12-04,Ligue 1,Tolosa - Paris Saint-Germain,1x2,2,1.51,sunbet,23,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,1,1.55,betpassion,36,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,X,4.25,stake,36,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lille - Auxerre,1x2,2,6.33,stake,36,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,1,1.41,888sport,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,X,5.4,totosi,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Lens - Le Havre,1x2,2,7.9,fastbet,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,1,1.3,888sport,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,X,6.2,totosi,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Monaco  - Angers,1x2,2,10.0,stake,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,1,2.1,betitaly,41,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,X,3.45,888sport,41,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasburgo - Lorient,1x2,2,3.6,snai,41,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,1,1.46,stake,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,X,4.8,sunbet,46,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Paris FC - Le Mans,1x2,2,7.0,888sport,46,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Troyes - Lione,1x2,1,3.9,vincitu,37,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Troyes - Lione,1x2,X,3.7,winamax,37,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Troyes - Lione,1x2,2,1.93,totosi,37,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Rennes - Brest,1x2,1,2.04,eplay24,28,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Rennes - Brest,1x2,X,3.7,888sport,28,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Rennes - Brest,1x2,2,3.55,888sport,28,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,1,1.96,gioca7,20,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,X,3.85,888sport,20,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marsiglia - Nizza,1x2,2,3.7,888sport,20,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Olympique Akbou - Cr Temouchent,1x2,1,1.62,admiralbet,32,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Olympique Akbou - Cr Temouchent,1x2,X,3.35,winamax,32,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Olympique Akbou - Cr Temouchent,1x2,2,6.0,eurobet,32,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Ben Aknoun - Mc Oran,1x2,1,2.86,fastbet,33,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Ben Aknoun - Mc Oran,1x2,X,2.8,goldbet,33,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Ben Aknoun - Mc Oran,1x2,2,2.6,betsson,33,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,1,3.45,goldbet,37,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,X,2.82,eplay24,37,2026-12-01T08:14:05
-2026-12-01,Ligue 1,Js Saoura - Js Kabylie,1x2,2,2.4,goldbet,37,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,1,1.97,betitaly,21,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,X,3.85,totosi,21,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Olympique Marsiglia - Nizza,1x2,2,3.6,betitaly,21,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,1,2.05,stake,3,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,X,3.42,fastbet,3,2026-12-01T08:14:05
-2026-12-05,Ligue 1,Strasbourg - Lorient,1x2,2,3.67,fastbet,3,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marseille - Nice,1x2,1,1.93,fastbet,3,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marseille - Nice,1x2,X,3.91,fastbet,3,2026-12-01T08:14:05
-2026-12-06,Ligue 1,Marseille - Nice,1x2,2,3.6,stake,3,2026-12-01T08:14:05
-2026-12-11,Ligue 1,Auxerre - Toulouse,1x2,1,3.64,zonagioco,2,2026-12-01T08:14:05
-2026-12-11,Ligue 1,Auxerre - Toulouse,1x2,X,3.64,zonagioco,2,2026-12-01T08:14:05
-2026-12-11,Ligue 1,Auxerre - Toulouse,1x2,2,1.98,zonagioco,2,2026-12-01T08:14:05
-2026-12-12,France - Ligue 1,Paris Saint-Germain - Paris FC,1x2,1,1.45,winamax,1,2026-12-01T08:14:05
-2026-12-12,France - Ligue 1,Paris Saint-Germain - Paris FC,1x2,X,4.9,winamax,1,2026-12-01T08:14:05
-2026-12-12,France - Ligue 1,Paris Saint-Germain - Paris FC,1x2,2,5.9,winamax,1,2026-12-01T08:14:05
-2026-12-12,Ligue 1,Nice - Lens,1x2,1,2.4,zonagioco,2,2026-12-01T08:14:05
-2026-12-12,Ligue 1,Nice - Lens,1x2,X,3.51,zonagioco,2,2026-12-01T08:14:05
-2026-12-12,Ligue 1,Nice - Lens,1x2,2,2.83,zonagioco,2,2026-12-01T08:14:05
+2026-12-01,Premier League,Coventry - Ipswich Town,2.5,O2.5,1.2,snai,3,2026-12-01T15:16:42
+2026-12-01,Premier League,Coventry - Ipswich Town,2.5,U2.5,3.75,snai,3,2026-12-01T15:16:42
+2026-12-02,Premier League,Chelsea - Crystal Palace,2.5,O2.5,1.16,sunbet,44,2026-12-01T15:16:42
+2026-12-02,Premier League,Chelsea - Crystal Palace,2.5,U2.5,5.75,888sport,44,2026-12-01T15:16:42
+2026-12-02,Premier League,Liverpool - Sunderland,2.5,O2.5,1.18,sunbet,44,2026-12-01T15:16:42
+2026-12-02,Premier League,Liverpool - Sunderland,2.5,U2.5,5.2,888sport,44,2026-12-01T15:16:42
+2026-12-02,Premier League,Manchester City - Leeds,2.5,O2.5,1.17,sportium,20,2026-12-01T15:16:42
+2026-12-02,Premier League,Manchester City - Leeds,2.5,U2.5,4.7,domusbet,20,2026-12-01T15:16:42
+2026-12-02,Premier League,Newcastle - Manchester United,2.5,O2.5,1.13,fastbet,14,2026-12-01T15:16:42
+2026-12-02,Premier League,Newcastle - Manchester United,2.5,U2.5,5.6,domusbet,14,2026-12-01T15:16:42
+2026-12-01,Premier League,Coventry - Ipswich Town,gg,GG,1.52,snai,3,2026-12-01T15:16:43
+2026-12-01,Premier League,Coventry - Ipswich Town,gg,NG,2.4,snai,3,2026-12-01T15:16:43
+2026-12-02,Premier League,Chelsea - Crystal Palace,gg,GG,1.6,sunbet,45,2026-12-01T15:16:43
+2026-12-02,Premier League,Chelsea - Crystal Palace,gg,NG,2.45,eurobet,45,2026-12-01T15:16:43
+2026-12-02,Premier League,Liverpool - Sunderland,gg,GG,2.0,eurobet,45,2026-12-01T15:16:43
+2026-12-02,Premier League,Liverpool - Sunderland,gg,NG,1.84,888sport,45,2026-12-01T15:16:43
+2026-12-02,Premier League,Manchester City - Leeds,gg,GG,1.62,stake,21,2026-12-01T15:16:43
+2026-12-02,Premier League,Manchester City - Leeds,gg,NG,2.31,betpassion,21,2026-12-01T15:16:43
+2026-12-02,Premier League,Newcastle - Manchester United,gg,GG,1.42,stake,15,2026-12-01T15:16:43
+2026-12-02,Premier League,Newcastle - Manchester United,gg,NG,2.8,eurobet,15,2026-12-01T15:16:43
+2026-12-02,Premier League,Brentford - Arsenal,gg,GG,1.72,sunbet,44,2026-12-01T15:16:43
+2026-12-02,Premier League,Brentford - Arsenal,gg,NG,2.2,snai,44,2026-12-01T15:16:43
+2026-12-02,Premier League,Bournemouth - Brighton,gg,GG,1.59,sunbet,44,2026-12-01T15:16:43
+2026-12-02,Premier League,Bournemouth - Brighton,gg,NG,2.4,snai,44,2026-12-01T15:16:43
+2026-12-02,Premier League,Aston Villa - Everton,gg,GG,1.65,sunbet,44,2026-12-01T15:16:43
+2026-12-02,Premier League,Aston Villa - Everton,gg,NG,2.3,eurobet,44,2026-12-01T15:16:43
+2026-12-03,Premier League,Tottenham - Fulham,gg,GG,1.78,sunbet,42,2026-12-01T15:16:43
+2026-12-03,Premier League,Tottenham - Fulham,gg,NG,2.1,goldbet,42,2026-12-01T15:16:43
+2026-12-01,Premier League,Updf Fc - Vipers,gg,GG,2.3,stanleybet,35,2026-12-01T15:16:43
+2026-12-01,Premier League,Updf Fc - Vipers,gg,NG,1.55,eurobet,35,2026-12-01T15:16:43
+2026-12-01,Premier League,Ironi Tiberias - Hapoel Ramat Gan Givatayim Fc,gg,GG,1.56,eplay24,27,2026-12-01T15:16:43
+2026-12-01,Premier League,Ironi Tiberias - Hapoel Ramat Gan Givatayim Fc,gg,NG,2.25,eurobet,27,2026-12-01T15:16:43
+2026-12-01,Premier League,Hapoel Jerusalem Fc - Hapoel Haifa,gg,GG,1.67,eplay24,31,2026-12-01T15:16:43
+2026-12-01,Premier League,Hapoel Jerusalem Fc - Hapoel Haifa,gg,NG,2.05,eurobet,31,2026-12-01T15:16:43
+2026-12-01,Premier League,Maccabi Petah Tikva Fc - Hapoel Petah Tikva Fc,gg,GG,1.61,fastbet,32,2026-12-01T15:16:43
+2026-12-01,Premier League,Maccabi Petah Tikva Fc - Hapoel Petah Tikva Fc,gg,NG,2.2,eurobet,32,2026-12-01T15:16:43
+2026-12-01,Premier League,Hapoel Ironi Kiryat Shmona Fc - Maccabi Tel Aviv Fc,gg,GG,1.68,bwin,37,2026-12-01T15:16:43
+2026-12-01,Premier League,Hapoel Ironi Kiryat Shmona Fc - Maccabi Tel Aviv Fc,gg,NG,2.1,leovegas,37,2026-12-01T15:16:43
+2026-12-01,Premier League,Coventry City - Ipswich Town,gg,GG,1.61,sunbet,26,2026-12-01T15:16:43
+2026-12-01,Premier League,Coventry City - Ipswich Town,gg,NG,2.4,888sport,26,2026-12-01T15:16:43
+2026-12-02,Premier League,Maccabi Haifa Fc - Beitar Gerusalemme,gg,GG,1.42,admiralbet,36,2026-12-01T15:16:43
+2026-12-02,Premier League,Maccabi Haifa Fc - Beitar Gerusalemme,gg,NG,2.75,eurobet,36,2026-12-01T15:16:43
+2026-12-02,Premier League,Hull City - Nottingham Forest,gg,GG,1.8,sunbet,26,2026-12-01T15:16:43
+2026-12-02,Premier League,Hull City - Nottingham Forest,gg,NG,2.02,leovegas,26,2026-12-01T15:16:43
+2026-12-03,Premier League,Al-hilal - Diriyah Club,gg,GG,1.7,betpassion,33,2026-12-01T15:16:43
+2026-12-03,Premier League,Al-hilal - Diriyah Club,gg,NG,2.12,quigioco,33,2026-12-01T15:16:43
+2026-12-03,Premier League,Hapoel Beer Sheva Fc - Bnei Sakhnin Fc,gg,GG,1.87,bwin,32,2026-12-01T15:16:43
+2026-12-03,Premier League,Hapoel Beer Sheva Fc - Bnei Sakhnin Fc,gg,NG,1.85,eurobet,32,2026-12-01T15:16:43
+2026-12-03,Premier League,Hapoel Tel Aviv Fc - Maccabi Netanya Fc,gg,GG,1.68,bwin,35,2026-12-01T15:16:43
+2026-12-03,Premier League,Hapoel Tel Aviv Fc - Maccabi Netanya Fc,gg,NG,2.1,eurobet,35,2026-12-01T15:16:43
+2026-12-05,Premier League,Fk Akron Tolyatti - Orenburg,gg,GG,1.68,fastbet,9,2026-12-01T15:16:43
+2026-12-05,Premier League,Fk Akron Tolyatti - Orenburg,gg,NG,2.12,quigioco,9,2026-12-01T15:16:43
+2026-12-05,Premier League,Rodina Moscow - Cska Mosca,gg,GG,1.53,vincitu,13,2026-12-01T15:16:43
+2026-12-05,Premier League,Rodina Moscow - Cska Mosca,gg,NG,2.4,eurobet,13,2026-12-01T15:16:43
+2026-12-05,Premier League,Zenit San Pietroburgo - Fc Baltika Kaliningrad,gg,GG,2.05,goldbet,10,2026-12-01T15:16:43
+2026-12-05,Premier League,Zenit San Pietroburgo - Fc Baltika Kaliningrad,gg,NG,1.68,eurobet,10,2026-12-01T15:16:43
+2026-12-05,Premier League,Akhmat Grozny - Lokomotiv Mosca,gg,GG,1.66,vincitu,12,2026-12-01T15:16:43
+2026-12-05,Premier League,Akhmat Grozny - Lokomotiv Mosca,gg,NG,2.05,eurobet,12,2026-12-01T15:16:43
+2026-12-06,Premier League,Fakel Voronezh - Rostov,gg,GG,2.05,fastbet,7,2026-12-01T15:16:43
+2026-12-06,Premier League,Fakel Voronezh - Rostov,gg,NG,1.67,eurobet,7,2026-12-01T15:16:43
+2026-12-06,Premier League,Spartak Mosca - Dinamo Mosca,gg,GG,1.59,vincitu,9,2026-12-01T15:16:43
+2026-12-06,Premier League,Spartak Mosca - Dinamo Mosca,gg,NG,2.2,eurobet,9,2026-12-01T15:16:43
+2026-12-06,Premier League,Krasnodar - Fk Rubin Kazan,gg,GG,1.81,quigioco,9,2026-12-01T15:16:43
+2026-12-06,Premier League,Krasnodar - Fk Rubin Kazan,gg,NG,1.89,quigioco,9,2026-12-01T15:16:43
+2026-12-01,Israel - Premier League,Ironi Tiberias - Hapoel Ramat Gan,gg,GG,1.55,betpassion,4,2026-12-01T15:16:43
+2026-12-01,Israel - Premier League,Ironi Tiberias - Hapoel Ramat Gan,gg,NG,2.2,betpassion,4,2026-12-01T15:16:43
+2026-12-02,Premier League,Manchester City - Leeds United,gg,GG,3.9,betflag,4,2026-12-01T15:16:43
+2026-12-02,Premier League,Manchester City - Leeds United,gg,NG,1.2,betflag,4,2026-12-01T15:16:43
+2026-12-01,Premier League,Coventry - Ipswich Town,1x2,1,2.45,snai,3,2026-12-01T15:16:44
+2026-12-01,Premier League,Coventry - Ipswich Town,1x2,X,3.4,snai,3,2026-12-01T15:16:44
+2026-12-01,Premier League,Coventry - Ipswich Town,1x2,2,2.8,snai,3,2026-12-01T15:16:44
+2026-12-02,Premier League,Chelsea - Crystal Palace,1x2,1,1.61,sunbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Chelsea - Crystal Palace,1x2,X,4.6,888sport,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Chelsea - Crystal Palace,1x2,2,5.4,eurobet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Liverpool - Sunderland,1x2,1,1.32,sunbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Liverpool - Sunderland,1x2,X,5.8,codere,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Liverpool - Sunderland,1x2,2,10.0,snai,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Manchester City - Leeds,1x2,1,1.65,sportium,22,2026-12-01T15:16:44
+2026-12-02,Premier League,Manchester City - Leeds,1x2,X,4.5,stake,22,2026-12-01T15:16:44
+2026-12-02,Premier League,Manchester City - Leeds,1x2,2,5.2,eurobet,22,2026-12-01T15:16:44
+2026-12-02,Premier League,Newcastle - Manchester United,1x2,1,2.32,eplay24,16,2026-12-01T15:16:44
+2026-12-02,Premier League,Newcastle - Manchester United,1x2,X,3.85,winamax,16,2026-12-01T15:16:44
+2026-12-02,Premier League,Newcastle - Manchester United,1x2,2,2.87,fastbet,16,2026-12-01T15:16:44
+2026-12-02,Premier League,Brentford - Arsenal,1x2,1,4.0,stake,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Brentford - Arsenal,1x2,X,3.7,daznbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Brentford - Arsenal,1x2,2,2.0,sunbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Bournemouth - Brighton,1x2,1,2.26,sunbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Bournemouth - Brighton,1x2,X,3.6,888sport,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Bournemouth - Brighton,1x2,2,3.3,eurobet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Aston Villa - Everton,1x2,1,2.02,sunbet,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Aston Villa - Everton,1x2,X,3.75,stake,46,2026-12-01T15:16:44
+2026-12-02,Premier League,Aston Villa - Everton,1x2,2,3.77,fastbet,46,2026-12-01T15:16:44
+2026-12-03,Premier League,Tottenham - Fulham,1x2,1,1.78,sunbet,44,2026-12-01T15:16:44
+2026-12-03,Premier League,Tottenham - Fulham,1x2,X,3.85,goldbet,44,2026-12-01T15:16:44
+2026-12-03,Premier League,Tottenham - Fulham,1x2,2,4.8,eurobet,44,2026-12-01T15:16:44
+2026-12-01,Premier League,Updf Fc - Vipers,1x2,1,6.25,daznbet,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Updf Fc - Vipers,1x2,X,3.7,betpassion,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Updf Fc - Vipers,1x2,2,1.5,888sport,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Ironi Tiberias - Hapoel Ramat Gan Givatayim Fc,1x2,1,2.6,vincitu,27,2026-12-01T15:16:44
+2026-12-01,Premier League,Ironi Tiberias - Hapoel Ramat Gan Givatayim Fc,1x2,X,3.45,vincitu,27,2026-12-01T15:16:44
+2026-12-01,Premier League,Ironi Tiberias - Hapoel Ramat Gan Givatayim Fc,1x2,2,2.55,eurobet,27,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Jerusalem Fc - Hapoel Haifa,1x2,1,2.8,vincitu,32,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Jerusalem Fc - Hapoel Haifa,1x2,X,3.4,winamax,32,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Jerusalem Fc - Hapoel Haifa,1x2,2,2.4,goldbet,32,2026-12-01T15:16:44
+2026-12-01,Premier League,Maccabi Petah Tikva Fc - Hapoel Petah Tikva Fc,1x2,1,2.01,vincitu,33,2026-12-01T15:16:44
+2026-12-01,Premier League,Maccabi Petah Tikva Fc - Hapoel Petah Tikva Fc,1x2,X,3.55,winamax,33,2026-12-01T15:16:44
+2026-12-01,Premier League,Maccabi Petah Tikva Fc - Hapoel Petah Tikva Fc,1x2,2,3.6,goldbet,33,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Ironi Kiryat Shmona Fc - Maccabi Tel Aviv Fc,1x2,1,8.0,goldbet,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Ironi Kiryat Shmona Fc - Maccabi Tel Aviv Fc,1x2,X,5.75,goldbet,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Hapoel Ironi Kiryat Shmona Fc - Maccabi Tel Aviv Fc,1x2,2,1.34,leovegas,37,2026-12-01T15:16:44
+2026-12-01,Premier League,Coventry City - Ipswich Town,1x2,1,2.5,bgame,26,2026-12-01T15:16:44
+2026-12-01,Premier League,Coventry City - Ipswich Town,1x2,X,3.6,sunbet,26,2026-12-01T15:16:44
+2026-12-01,Premier League,Coventry City - Ipswich Town,1x2,2,2.91,marathonbet,26,2026-12-01T15:16:44
+2026-12-02,Premier League,Maccabi Haifa Fc - Beitar Gerusalemme,1x2,1,2.46,fastbet,35,2026-12-01T15:16:44
+2026-12-02,Premier League,Maccabi Haifa Fc - Beitar Gerusalemme,1x2,X,3.7,winamax,35,2026-12-01T15:16:44
+2026-12-02,Premier League,Maccabi Haifa Fc - Beitar Gerusalemme,1x2,2,2.6,eurobet,35,2026-12-01T15:16:44
+2026-12-02,Premier League,Hull City - Nottingham Forest,1x2,1,3.85,888sport,27,2026-12-01T15:16:44
+2026-12-02,Premier League,Hull City - Nottingham Forest,1x2,X,3.55,eurobet,27,2026-12-01T15:16:44
+2026-12-02,Premier League,Hull City - Nottingham Forest,1x2,2,2.05,sunbet,27,2026-12-01T15:16:44
+2026-12-03,Premier League,Al-hilal - Diriyah Club,1x2,1,1.23,quigioco,35,2026-12-01T15:16:44
+2026-12-03,Premier League,Al-hilal - Diriyah Club,1x2,X,7.0,goldbet,35,2026-12-01T15:16:44
+2026-12-03,Premier League,Al-hilal - Diriyah Club,1x2,2,9.5,goldbet,35,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Beer Sheva Fc - Bnei Sakhnin Fc,1x2,1,1.4,bwin,33,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Beer Sheva Fc - Bnei Sakhnin Fc,1x2,X,4.75,bwin,33,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Beer Sheva Fc - Bnei Sakhnin Fc,1x2,2,6.7,betpassion,33,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Tel Aviv Fc - Maccabi Netanya Fc,1x2,1,1.7,goldbet,37,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Tel Aviv Fc - Maccabi Netanya Fc,1x2,X,3.85,winamax,37,2026-12-01T15:16:44
+2026-12-03,Premier League,Hapoel Tel Aviv Fc - Maccabi Netanya Fc,1x2,2,4.35,daznbet,37,2026-12-01T15:16:44
+2026-12-05,Premier League,Fk Akron Tolyatti - Orenburg,1x2,1,2.75,eurobet,10,2026-12-01T15:16:44
+2026-12-05,Premier League,Fk Akron Tolyatti - Orenburg,1x2,X,3.25,quigioco,10,2026-12-01T15:16:44
+2026-12-05,Premier League,Fk Akron Tolyatti - Orenburg,1x2,2,2.5,quigioco,10,2026-12-01T15:16:44
+2026-12-05,Premier League,Rodina Moscow - Cska Mosca,1x2,1,4.0,eurobet,14,2026-12-01T15:16:44
+2026-12-05,Premier League,Rodina Moscow - Cska Mosca,1x2,X,4.05,quigioco,14,2026-12-01T15:16:44
+2026-12-05,Premier League,Rodina Moscow - Cska Mosca,1x2,2,1.74,quigioco,14,2026-12-01T15:16:44

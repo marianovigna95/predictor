@@ -1,25 +1,46 @@
 {
- "aggiornato": "2026-12-01T08:14:06",
- "stato": "ok",
- "confronti": 2,
- "giocate_non_coperte": 6,
- "storico_aggiunte": 16,
- "storico_righe": 16,
- "storico_delta_medio_pct": 3.58,
- "storico_delta_mediana_pct": -0.32,
- "storico_tenuta_ok": 10,
- "storico_edge_perso": 4,
- "storico_aggiornato": "2026-12-01T08:14:06",
- "delta_medio_pct": -15.74,
- "delta_min_pct": -30.85,
- "delta_max_pct": -0.63,
- "tenuta_ok": 1,
- "tenuta_limite": 0,
- "edge_perso": 1,
- "EV_positivo_su_quota_adm": 1,
- "soglie": {
-  "ok": -0.015,
-  "rossa": -0.05
- },
- "nota": "USO INTERNO: non pubblicato sul sito (licenza Display non acquisita)."
+ "aggiornato": "2026-12-01T15:16:45",
+ "stato": "nessuna_corrispondenza",
+ "giocate_non_coperte": 8,
+ "diagnosi": {
+  "date_giocate": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08"
+  ],
+  "date_quote_adm": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "date_in_comune": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "mercati_giocate": [
+   "gg",
+   "o2.5"
+  ],
+  "mercati_adm": [
+   "1x2",
+   "2.5",
+   "gg"
+  ],
+  "leghe_adm": [
+   "Israel - Premier League",
+   "Premier League"
+  ],
+  "giocate_su_date_coperte": 5,
+  "causa_probabile": "NOMI O ABBINAMENTO: date e mercati in comune e giocate presenti, ma nessuna partita agganciata → probabile differenza di denominazione squadre."
+ }
 }
