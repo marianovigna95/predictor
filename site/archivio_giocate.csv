@@ -1,5 +1,4 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-01,SINGOLA,Premier League,Coventry - Ipswich,O2.5,Over 2.5,52.6,2.25,18.35,0.49,,
 giocata,2026-12-02,SINGOLA,LaLiga,Sociedad - Real Madrid,GG,GG,70.4,1.46,2.78,0.0,,
 giocata,2026-12-02,RADDOPPIO,LaLiga + Premier League,Liverpool - Sunderland [NG NG] + Sociedad - Real Madrid [GG GG],NG/GG,NG/GG,34.9,2.92,2.0,0.0,,
 giocata,2026-12-03,SINGOLA,Premier League,Tottenham - Fulham,O2.5,Over 2.5,48.5,2.14,3.79,0.0,,
@@ -9,10 +8,12 @@ giocata,2026-12-05,SINGOLA,Ligue 1,Strasbourg - Lorient,O2.5,Over 2.5,63.1,1.88,
 giocata,2026-12-05,RADDOPPIO,Bundesliga + Serie B,Augsburg - FC Koln [GG GG] + Modena - Arezzo [1X2 1],GG/1X2,GG/1,51.7,2.03,5.08,0.0,,
 giocata,2026-12-06,SINGOLA,Ligue 1,Rennes - Brest,GG,GG,71.9,1.6,15.04,2.03,,
 giocata,2026-12-06,RADDOPPIO,Bundesliga + Ligue 1,Elversberg - Stuttgart [GG GG] + Rennes - Brest [GG GG],GG/GG,GG/GG,49.7,2.21,9.7,0.64,,
-giocata,2026-12-07,SINGOLA,Serie A,Venezia - Sassuolo,GG,GG,67.6,1.57,6.13,0.0,,
+giocata,2026-12-07,SINGOLA,Süper Lig,Kasimpasa - Goztep,1X2,1,44.7,2.67,19.35,0.09,,
 giocata,2026-12-07,RADDOPPIO,Serie A,Venezia - Sassuolo [GG GG] + Fiorentina - Cagliari [GG GG],GG/GG,GG/GG,37.3,2.72,1.37,0.0,,
 giocata,2026-12-08,SINGOLA,Champions League,Bayern Munich - Slavia Prague,GG,GG,69.3,1.68,16.42,2.01,,
 giocata,2026-12-08,RADDOPPIO,Champions League,Bayern Munich - Slavia Prague [GG GG] + Napoli - Club Brugge [GG GG],GG/GG,GG/GG,43.7,2.42,5.77,0.0,,
+giocata,2026-12-09,SINGOLA,Champions League,Slovan Bratislava - Shakhtar Donetsk,GG,GG,71.0,1.62,15.02,1.86,,
+giocata,2026-12-09,RADDOPPIO,Champions League,Slovan Bratislava - Shakhtar Donetsk [GG GG] + LASK - Fenerbahçe [GG GG],GG/GG,GG/GG,48.9,2.33,14.04,1.32,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
