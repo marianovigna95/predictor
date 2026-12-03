@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-03T06:13:10",
+ "aggiornato": "2026-12-03T15:57:49",
  "stato": "vuoto",
  "richieste_usate": 3,
  "quote": 0,
  "righe": 0,
  "copertura": {
   "ok": true,
-  "italy": 45,
-  "total": 210
+  "italy": 46,
+  "total": 211
  },
  "feed": {
   "ok": true,
