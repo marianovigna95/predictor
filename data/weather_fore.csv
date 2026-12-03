@@ -24,7 +24,7 @@ Roma,2026-12-08,1.0
 Roma,2026-12-09,1.0
 Roma,2026-12-10,1.0
 Roma,2026-12-11,1.0
-Roma,2026-12-12,1.0
+Roma,2026-12-12,0.95
 Roma,2026-12-13,1.0
 Roma,2026-12-14,1.0
 Roma,2026-12-15,1.0
@@ -40,7 +40,7 @@ Bergamo,2026-12-08,1.0
 Bergamo,2026-12-09,1.0
 Bergamo,2026-12-10,1.0
 Bergamo,2026-12-11,1.0
-Bergamo,2026-12-12,0.95
+Bergamo,2026-12-12,1.0
 Bergamo,2026-12-13,0.97
 Bergamo,2026-12-14,1.0
 Bergamo,2026-12-15,1.0
@@ -55,8 +55,8 @@ Bologna,2026-12-07,1.0
 Bologna,2026-12-08,1.0
 Bologna,2026-12-09,1.0
 Bologna,2026-12-10,1.0
-Bologna,2026-12-11,0.95
-Bologna,2026-12-12,0.9
+Bologna,2026-12-11,1.0
+Bologna,2026-12-12,1.0
 Bologna,2026-12-13,1.0
 Bologna,2026-12-14,1.0
 Bologna,2026-12-15,1.0
@@ -71,7 +71,7 @@ Firenze,2026-12-07,1.0
 Firenze,2026-12-08,1.0
 Firenze,2026-12-09,1.0
 Firenze,2026-12-10,1.0
-Firenze,2026-12-11,0.95
+Firenze,2026-12-11,1.0
 Firenze,2026-12-12,1.0
 Firenze,2026-12-13,1.0
 Firenze,2026-12-14,1.0
@@ -88,7 +88,7 @@ Torino,2026-12-08,1.0
 Torino,2026-12-09,1.0
 Torino,2026-12-10,1.0
 Torino,2026-12-11,1.0
-Torino,2026-12-12,0.95
+Torino,2026-12-12,1.0
 Torino,2026-12-13,1.0
 Torino,2026-12-14,0.97
 Torino,2026-12-15,1.0
@@ -103,11 +103,11 @@ Lecce,2026-12-07,1.0
 Lecce,2026-12-08,1.0
 Lecce,2026-12-09,1.0
 Lecce,2026-12-10,0.95
-Lecce,2026-12-11,0.95
-Lecce,2026-12-12,0.9
-Lecce,2026-12-13,0.95
-Lecce,2026-12-14,0.9
-Lecce,2026-12-15,0.95
+Lecce,2026-12-11,0.9
+Lecce,2026-12-12,1.0
+Lecce,2026-12-13,1.0
+Lecce,2026-12-14,1.0
+Lecce,2026-12-15,1.0
 Lecce,2026-12-16,1.0
 Lecce,2026-12-17,1.0
 Lecce,2026-12-18,1.0
@@ -121,8 +121,8 @@ Napoli,2026-12-09,0.95
 Napoli,2026-12-10,0.95
 Napoli,2026-12-11,1.0
 Napoli,2026-12-12,1.0
-Napoli,2026-12-13,0.95
-Napoli,2026-12-14,0.95
+Napoli,2026-12-13,1.0
+Napoli,2026-12-14,1.0
 Napoli,2026-12-15,1.0
 Napoli,2026-12-16,1.0
 Napoli,2026-12-17,1.0
@@ -136,7 +136,7 @@ Parma,2026-12-08,1.0
 Parma,2026-12-09,1.0
 Parma,2026-12-10,1.0
 Parma,2026-12-11,1.0
-Parma,2026-12-12,0.95
+Parma,2026-12-12,1.0
 Parma,2026-12-13,1.0
 Parma,2026-12-14,1.0
 Parma,2026-12-15,1.0
@@ -205,7 +205,7 @@ Genova,2026-12-13,1.0
 Genova,2026-12-14,1.0
 Genova,2026-12-15,1.0
 Genova,2026-12-16,1.0
-Genova,2026-12-17,1.0
+Genova,2026-12-17,0.95
 Genova,2026-12-18,0.95
 Reggio Emilia,2026-12-03,1.0
 Reggio Emilia,2026-12-04,1.0
@@ -215,8 +215,8 @@ Reggio Emilia,2026-12-07,1.0
 Reggio Emilia,2026-12-08,1.0
 Reggio Emilia,2026-12-09,1.0
 Reggio Emilia,2026-12-10,1.0
-Reggio Emilia,2026-12-11,0.95
-Reggio Emilia,2026-12-12,0.95
+Reggio Emilia,2026-12-11,1.0
+Reggio Emilia,2026-12-12,1.0
 Reggio Emilia,2026-12-13,1.0
 Reggio Emilia,2026-12-14,1.0
 Reggio Emilia,2026-12-15,1.0
@@ -279,7 +279,7 @@ Hull,2026-12-07,1.0
 Hull,2026-12-08,1.0
 Hull,2026-12-09,1.0
 Hull,2026-12-10,1.0
-Hull,2026-12-11,0.95
+Hull,2026-12-11,1.0
 Hull,2026-12-12,1.0
 Hull,2026-12-13,1.0
 Hull,2026-12-14,1.0
@@ -372,20 +372,20 @@ Manchester,2026-12-04,1.0
 Manchester,2026-12-05,1.0
 Manchester,2026-12-06,1.0
 Manchester,2026-12-07,1.0
-Manchester,2026-12-08,1.0
+Manchester,2026-12-08,0.95
 Manchester,2026-12-09,0.95
 Manchester,2026-12-10,1.0
 Manchester,2026-12-11,1.0
 Manchester,2026-12-12,1.0
 Manchester,2026-12-13,1.0
 Manchester,2026-12-14,1.0
-Manchester,2026-12-15,0.95
-Manchester,2026-12-16,1.0
+Manchester,2026-12-15,1.0
+Manchester,2026-12-16,0.95
 Manchester,2026-12-17,1.0
 Manchester,2026-12-18,1.0
 Newcastle-upon-Tyne,2026-12-03,1.0
 Newcastle-upon-Tyne,2026-12-04,1.0
-Newcastle-upon-Tyne,2026-12-05,1.0
+Newcastle-upon-Tyne,2026-12-05,0.95
 Newcastle-upon-Tyne,2026-12-06,1.0
 Newcastle-upon-Tyne,2026-12-07,1.0
 Newcastle-upon-Tyne,2026-12-08,1.0
@@ -422,7 +422,7 @@ Liverpool,2026-12-06,1.0
 Liverpool,2026-12-07,1.0
 Liverpool,2026-12-08,1.0
 Liverpool,2026-12-09,1.0
-Liverpool,2026-12-10,0.95
+Liverpool,2026-12-10,1.0
 Liverpool,2026-12-11,1.0
 Liverpool,2026-12-12,1.0
 Liverpool,2026-12-13,1.0
@@ -433,7 +433,7 @@ Liverpool,2026-12-17,1.0
 Liverpool,2026-12-18,1.0
 Sunderland,2026-12-03,1.0
 Sunderland,2026-12-04,1.0
-Sunderland,2026-12-05,1.0
+Sunderland,2026-12-05,0.95
 Sunderland,2026-12-06,1.0
 Sunderland,2026-12-07,1.0
 Sunderland,2026-12-08,1.0
@@ -1488,7 +1488,7 @@ Carrara,2026-12-16,1.0
 Carrara,2026-12-17,0.95
 Carrara,2026-12-18,1.0
 Mantova,2026-12-03,0.97
-Mantova,2026-12-04,1.0
+Mantova,2026-12-04,0.97
 Mantova,2026-12-05,0.97
 Mantova,2026-12-06,1.0
 Mantova,2026-12-07,0.97
@@ -1604,7 +1604,7 @@ Swansea,2026-12-04,1.0
 Swansea,2026-12-05,1.0
 Swansea,2026-12-06,1.0
 Swansea,2026-12-07,1.0
-Swansea,2026-12-08,0.95
+Swansea,2026-12-08,1.0
 Swansea,2026-12-09,1.0
 Swansea,2026-12-10,0.95
 Swansea,2026-12-11,1.0
@@ -1622,7 +1622,7 @@ Bristol,2026-12-06,1.0
 Bristol,2026-12-07,1.0
 Bristol,2026-12-08,1.0
 Bristol,2026-12-09,1.0
-Bristol,2026-12-10,0.95
+Bristol,2026-12-10,1.0
 Bristol,2026-12-11,1.0
 Bristol,2026-12-12,1.0
 Bristol,2026-12-13,1.0
@@ -1654,7 +1654,7 @@ Cardiff,2026-12-06,1.0
 Cardiff,2026-12-07,1.0
 Cardiff,2026-12-08,1.0
 Cardiff,2026-12-09,1.0
-Cardiff,2026-12-10,0.95
+Cardiff,2026-12-10,1.0
 Cardiff,2026-12-11,1.0
 Cardiff,2026-12-12,1.0
 Cardiff,2026-12-13,1.0
@@ -1670,7 +1670,7 @@ Wrexham,2026-12-06,1.0
 Wrexham,2026-12-07,1.0
 Wrexham,2026-12-08,1.0
 Wrexham,2026-12-09,1.0
-Wrexham,2026-12-10,0.95
+Wrexham,2026-12-10,1.0
 Wrexham,2026-12-11,1.0
 Wrexham,2026-12-12,1.0
 Wrexham,2026-12-13,1.0
@@ -1686,7 +1686,7 @@ Bolton,2026-12-06,1.0
 Bolton,2026-12-07,1.0
 Bolton,2026-12-08,0.95
 Bolton,2026-12-09,0.95
-Bolton,2026-12-10,1.0
+Bolton,2026-12-10,0.95
 Bolton,2026-12-11,1.0
 Bolton,2026-12-12,1.0
 Bolton,2026-12-13,1.0
@@ -1700,9 +1700,9 @@ Blackburn,2026-12-04,1.0
 Blackburn,2026-12-05,1.0
 Blackburn,2026-12-06,1.0
 Blackburn,2026-12-07,1.0
-Blackburn,2026-12-08,0.95
-Blackburn,2026-12-09,0.95
-Blackburn,2026-12-10,1.0
+Blackburn,2026-12-08,0.9
+Blackburn,2026-12-09,0.9
+Blackburn,2026-12-10,0.95
 Blackburn,2026-12-11,1.0
 Blackburn,2026-12-12,1.0
 Blackburn,2026-12-13,1.0
@@ -1844,9 +1844,9 @@ Preston,2026-12-04,1.0
 Preston,2026-12-05,1.0
 Preston,2026-12-06,1.0
 Preston,2026-12-07,1.0
-Preston,2026-12-08,0.95
+Preston,2026-12-08,0.9
 Preston,2026-12-09,0.95
-Preston,2026-12-10,1.0
+Preston,2026-12-10,0.95
 Preston,2026-12-11,1.0
 Preston,2026-12-12,1.0
 Preston,2026-12-13,1.0
@@ -1878,7 +1878,7 @@ Sheffield,2026-12-06,1.0
 Sheffield,2026-12-07,1.0
 Sheffield,2026-12-08,1.0
 Sheffield,2026-12-09,1.0
-Sheffield,2026-12-10,0.95
+Sheffield,2026-12-10,1.0
 Sheffield,2026-12-11,1.0
 Sheffield,2026-12-12,1.0
 Sheffield,2026-12-13,1.0
@@ -2385,7 +2385,7 @@ Karlsruhe,2026-12-17,0.97
 Karlsruhe,2026-12-18,1.0
 Heidenheim,2026-12-03,0.97
 Heidenheim,2026-12-04,0.97
-Heidenheim,2026-12-05,1.0
+Heidenheim,2026-12-05,0.97
 Heidenheim,2026-12-06,0.97
 Heidenheim,2026-12-07,0.97
 Heidenheim,2026-12-08,0.97
@@ -2863,7 +2863,7 @@ Nijmegen,2026-12-15,1.0
 Nijmegen,2026-12-16,1.0
 Nijmegen,2026-12-17,1.0
 Nijmegen,2026-12-18,1.0
-Eindhoven,2026-12-03,0.95
+Eindhoven,2026-12-03,1.0
 Eindhoven,2026-12-04,1.0
 Eindhoven,2026-12-05,1.0
 Eindhoven,2026-12-06,1.0
@@ -3553,7 +3553,7 @@ Brugge,2026-12-17,1.0
 Brugge,2026-12-18,1.0
 Athens,2026-12-03,1.0
 Athens,2026-12-04,0.95
-Athens,2026-12-05,1.0
+Athens,2026-12-05,0.9
 Athens,2026-12-06,1.0
 Athens,2026-12-07,0.9
 Athens,2026-12-08,1.0
@@ -3604,8 +3604,8 @@ Glasgow,2026-12-04,1.0
 Glasgow,2026-12-05,1.0
 Glasgow,2026-12-06,1.0
 Glasgow,2026-12-07,1.0
-Glasgow,2026-12-08,1.0
-Glasgow,2026-12-09,1.0
+Glasgow,2026-12-08,0.95
+Glasgow,2026-12-09,0.95
 Glasgow,2026-12-10,1.0
 Glasgow,2026-12-11,1.0
 Glasgow,2026-12-12,1.0
@@ -3681,7 +3681,7 @@ Levski Sofia,2026-12-17,0.97
 Levski Sofia,2026-12-18,0.97
 Dinamo Zagreb,2026-12-03,0.97
 Dinamo Zagreb,2026-12-04,0.97
-Dinamo Zagreb,2026-12-05,1.0
+Dinamo Zagreb,2026-12-05,0.97
 Dinamo Zagreb,2026-12-06,1.0
 Dinamo Zagreb,2026-12-07,0.97
 Dinamo Zagreb,2026-12-08,0.97
@@ -4018,7 +4018,7 @@ Sint-Truiden,2026-12-18,1.0
 Red Star Belgrade,2026-12-03,0.97
 Red Star Belgrade,2026-12-04,0.97
 Red Star Belgrade,2026-12-05,1.0
-Red Star Belgrade,2026-12-06,0.97
+Red Star Belgrade,2026-12-06,1.0
 Red Star Belgrade,2026-12-07,0.97
 Red Star Belgrade,2026-12-08,0.97
 Red Star Belgrade,2026-12-09,1.0
@@ -4255,22 +4255,6 @@ Borac Banja Luka,2026-12-15,1.0
 Borac Banja Luka,2026-12-16,1.0
 Borac Banja Luka,2026-12-17,1.0
 Borac Banja Luka,2026-12-18,1.0
-Egnatia,2026-12-03,1.0
-Egnatia,2026-12-04,1.0
-Egnatia,2026-12-05,1.0
-Egnatia,2026-12-06,1.0
-Egnatia,2026-12-07,1.0
-Egnatia,2026-12-08,1.0
-Egnatia,2026-12-09,1.0
-Egnatia,2026-12-10,1.0
-Egnatia,2026-12-11,1.0
-Egnatia,2026-12-12,1.0
-Egnatia,2026-12-13,1.0
-Egnatia,2026-12-14,0.97
-Egnatia,2026-12-15,1.0
-Egnatia,2026-12-16,1.0
-Egnatia,2026-12-17,1.0
-Egnatia,2026-12-18,1.0
 Paphos,2026-12-03,0.95
 Paphos,2026-12-04,1.0
 Paphos,2026-12-05,1.0
