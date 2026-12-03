@@ -8,12 +8,12 @@ giocata,2026-12-06,SINGOLA,Ligue 1,Rennes - Brest,GG,GG,71.9,1.6,15.04,2.03,,
 giocata,2026-12-06,RADDOPPIO,Bundesliga + Ligue 1,Elversberg - Stuttgart [GG GG] + Rennes - Brest [GG GG],GG/GG,GG/GG,49.7,2.21,9.7,0.64,,
 giocata,2026-12-07,SINGOLA,Süper Lig,Kasimpasa - Goztep,1X2,1,44.7,2.67,19.35,0.09,,
 giocata,2026-12-07,RADDOPPIO,Serie A,Venezia - Sassuolo [GG GG] + Fiorentina - Cagliari [GG GG],GG/GG,GG/GG,37.3,2.72,1.37,0.0,,
-giocata,2026-12-08,SINGOLA,Serie B,Ascoli - Juve Stabia,1X2,1,58.5,2.03,18.75,1.42,,
-giocata,2026-12-08,RADDOPPIO,Champions League + Serie B,Napoli - Club Brugge [GG GG] + Ascoli - Juve Stabia [1X2 1],GG/1X2,GG/1,35.1,2.92,2.6,0.0,,
+giocata,2026-12-08,SINGOLA,Serie B,Ascoli - Juve Stabia,1X2,1,58.5,1.98,15.83,0.83,,
+giocata,2026-12-08,RADDOPPIO,Champions League + Serie B,Napoli - Club Brugge [GG GG] + Ascoli - Juve Stabia [1X2 1],GG/1X2,GG/1,35.1,2.85,0.07,0.0,,
 giocata,2026-12-09,SINGOLA,Serie B,Catanzaro - Virtus Entella,GG,GG,64.6,1.77,14.34,1.11,,
 giocata,2026-12-09,RADDOPPIO,Champions League,LASK - Fenerbahçe [GG GG] + Liverpool - FC Porto [GG GG],GG/GG,GG/GG,45.3,2.3,4.42,0.0,,
-giocata,2026-12-10,SINGOLA,Conference League,Kairat Almaty - Universitatea Craiova,GG,GG,64.0,1.85,18.4,1.72,,
-giocata,2026-12-10,RADDOPPIO,Conference League,Freiburg - Panathinaikos [GG GG] + AGF - FC Twente [GG GG],GG/GG,GG/GG,39.4,2.67,5.18,0.0,,
+giocata,2026-12-10,SINGOLA,Europa League,Leverkusen - Beşiktaş,NG,NG,49.1,2.52,23.73,0.97,,
+giocata,2026-12-10,RADDOPPIO,Conference League,Brann - Braga [GG GG] + AGF - FC Twente [GG GG],GG/GG,GG/GG,38.2,2.62,0.07,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
