@@ -1,17 +1,17 @@
 {
- "aggiornato": "2026-12-02T17:05:29",
+ "aggiornato": "2026-12-03T06:13:11",
  "stato": "nessuna_corrispondenza",
  "giocate_non_coperte": 8,
  "diagnosi": {
   "date_giocate": [
-   "2026-12-02",
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
    "2026-12-07",
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "date_quote_adm": [
    "2026-12-01",
@@ -21,7 +21,6 @@
    "2026-12-06"
   ],
   "date_in_comune": [
-   "2026-12-02",
    "2026-12-03",
    "2026-12-05",
    "2026-12-06"
@@ -29,6 +28,7 @@
   "mercati_giocate": [
    "1x2",
    "gg",
+   "ng",
    "o2.5"
   ],
   "mercati_adm": [
@@ -40,7 +40,7 @@
    "Israel - Premier League",
    "Premier League"
   ],
-  "giocate_su_date_coperte": 4,
+  "giocate_su_date_coperte": 3,
   "causa_probabile": "NOMI O ABBINAMENTO: date e mercati in comune e giocate presenti, ma nessuna partita agganciata → probabile differenza di denominazione squadre."
  }
 }

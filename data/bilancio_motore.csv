@@ -130,13 +130,14 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-11-18,Friendlies,Uruguay - Dominican Republic,1X2,1,62.4,11.7,,,n.d.,,0
 2026-11-21,Ligue 2,Nantes - Grenoble,O/U 2.5,Under 2.5,67.4,6.3,,,n.d.,,0
 2026-11-29,LaLiga 2,Real Valladolid - Real Sociedad B,O/U 2.5,Under 2.5,53.6,1.6,,,n.d.,,0
-2026-12-02,Premier League,Aston Villa - Everton,GG/NG,GG,53.8,1.7,,,n.d.,,0
-2026-12-02,LaLiga,Barcelona - Ath Madrid,O/U 2.5,Over 2.5,64.5,3.5,,,n.d.,,0
-2026-12-02,Premier League,Bournemouth - Brighton,GG/NG,GG,58.3,2.2,,,n.d.,,0
-2026-12-02,Premier League,Brentford - Arsenal,O/U 2.5,Under 2.5,52.5,2.3,,,n.d.,,0
-2026-12-02,Premier League,Chelsea - Crystal Palace,O/U 2.5,Under 2.5,65.1,8.5,,,n.d.,,0
-2026-12-02,Premier League,Hull - Nott'm Forest,GG/NG,GG,61.2,2.3,,,n.d.,,0
-2026-12-02,Premier League,Liverpool - Sunderland,O/U 2.5,Under 2.5,64.1,7.1,,,n.d.,,0
-2026-12-02,Premier League,Man City - Leeds,GG/NG,GG,58.0,3.4,,,n.d.,,0
+2026-12-02,Premier League,Aston Villa - Everton,GG/NG,GG,53.8,1.7,2,1,2-1,1,1
+2026-12-02,LaLiga,Barcelona - Ath Madrid,O/U 2.5,Over 2.5,64.5,3.5,2,1,2-1,1,1
+2026-12-02,Premier League,Bournemouth - Brighton,GG/NG,GG,58.3,2.2,0,0,0-0,0,1
+2026-12-02,Premier League,Brentford - Arsenal,O/U 2.5,Under 2.5,52.5,2.3,1,1,1-1,1,1
+2026-12-02,Premier League,Chelsea - Crystal Palace,O/U 2.5,Under 2.5,65.1,8.5,2,1,2-1,0,1
+2026-12-02,Premier League,Hull - Nott'm Forest,GG/NG,GG,61.2,2.3,1,1,1-1,1,1
+2026-12-02,Premier League,Liverpool - Sunderland,O/U 2.5,Under 2.5,64.1,7.1,2,1,2-1,0,1
+2026-12-02,Premier League,Man City - Leeds,GG/NG,GG,58.0,3.4,2,0,2-0,0,1
 2026-12-02,Premier League,Newcastle - Man United,GG/NG,GG,58.9,4.6,,,n.d.,,0
-2026-12-02,LaLiga,Sociedad - Real Madrid,GG/NG,GG,70.4,0.8,,,n.d.,,0
+2026-12-02,LaLiga,Sociedad - Real Madrid,GG/NG,GG,70.4,0.8,0,4,0-4,0,1
+2026-12-03,Premier League,Tottenham - Fulham,GG/NG,GG,52.2,0.7,,,n.d.,,0
