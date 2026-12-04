@@ -42,6 +42,8 @@ USO
 
 import argparse
 import glob
+
+import pandas as pd
 import os
 import re
 import zipfile
@@ -52,6 +54,14 @@ DATA = os.path.join(ROOT, "data")
 SITE = os.path.join(ROOT, "site")
 ARCH = os.path.join(DATA, "archivio_storico.zip")
 
+# 🆕 4/12 PODA DELL'ARCHIVIO QUOTE (per il CLV). A differenza degli altri archivi
+#    questo file NON si archivia in zip: si TRONCA, tenendo solo le ultime
+#    RITAGLIO_QUOTE giorni. Motivo: serve a calcolare il movimento delle quote
+#    PRIMA del fischio, quindi le righe molto vecchie non servono a niente e
+#    lasciarle crescere gonfierebbe il repo (stima: ~3 MB in 60 giorni, con
+#    quattro run al giorno). Truncare e' piu' semplice che archiviare e non
+#    perde nulla di utile.
+RITAGLIO_QUOTE = 45
 GIORNI_ODDS = 60
 GIORNI_SCHEDINE = 30
 
@@ -137,6 +147,37 @@ def applica(file_da_arch, dry_run=False):
     return rimossi
 
 
+
+def pota_quote(giorni=RITAGLIO_QUOTE, dry=False):
+    """Tiene solo le rilevazioni degli ultimi `giorni` giorni.
+
+    Oltre quella soglia non servono al CLV (confronto apertura -> ultimo
+    avvistamento prima del via) e fanno crescere il repo senza motivo.
+    """
+    # DATA qui è una STRINGA, non un Path: con "DATA / nome" si otteneva
+    # "unsupported operand type(s) for /" e la potatura veniva saltata in silenzio
+    p = os.path.join(DATA, "pronostico_quote_storico.csv")
+    if not os.path.exists(p):
+        return 0
+    try:
+        q = pd.read_csv(p, dtype={"data": str})
+    except Exception:
+        return 0
+    if q.empty or "data" not in q.columns:
+        return 0
+    gg = pd.to_datetime(q["data"], errors="coerce")
+    limite = pd.Timestamp(datetime.now().date() - timedelta(days=giorni))
+    vecchie = int((gg < limite).sum())
+    if not vecchie:
+        return 0
+    if dry:
+        print(f"   [dry-run] poterei {vecchie} rilevazioni piu' vecchie di {giorni} giorni")
+        return vecchie
+    q[gg >= limite].to_csv(p, index=False)
+    print(f"   ✂️  quote: {vecchie} rilevazioni oltre {giorni} giorni rimosse")
+    return vecchie
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -166,6 +207,13 @@ def main():
     # conta cosa resta, per il log
     restanti = len(glob.glob(os.path.join(DATA, "odds_window_*_bestprice.csv")))
     print(f"   finestre quote ancora attive: {restanti}")
+
+    # 🆕 4/12 potatura dell'archivio quote (va PRIMA del return, non dopo:
+    #    la prima versione l'aveva messa dopo "return 0" e non veniva mai eseguita)
+    try:
+        pota_quote(dry=a.dry_run)
+    except Exception as _e:
+        print(f"   ⚠️  potatura quote saltata: {_e}")
     return 0
 
 

@@ -76,6 +76,15 @@ OUT_SEME = DATA / "bilancio_precedente.csv"
 #    ancora senza esito. 21 giorni coprono le ferie di una fonte risultati senza
 #    ri-scaricare mesi di partite a ogni run.
 RECUPERO_GIORNI = 21
+# 🆕 4/12 ARCHIVIO COMPLETO DELLE RILEVAZIONI (per il CLV).
+#    Fino a oggi salva_pronostici() teneva UNA riga per (data, partita, mercato,
+#    esito): ogni run sovrascriveva quella precedente. Misurato: 1,08 rilevazioni
+#    per partita. Quindi l'ARCO delle quote non esisteva da nessuna parte, e il
+#    CLV (confronto fra la quota a cui abbiamo "comprato" e quella di chiusura)
+#    era impossibile da calcolare sul nostro periodo.
+#    Ora ogni rilevazione si APPENDE qui: due righe per la stessa partita sono
+#    due fotografie in momenti diversi, non un doppione.
+OUT_STO_QUOTE = DATA / "pronostico_quote_storico.csv"
 OUT_JSON = DATA / "bilancio_motore.json"
 
 # stesse leghe/slug di step20 (risultati ESPN)
@@ -202,6 +211,26 @@ def salva_pronostici(df, quando=None):
         comb.to_csv(OUT_STO, index=False)
     except Exception as e:
         print(f"   ⚠️ storico non aggiornato: {e}")
+    # 🆕 4/12 QUI si tiene l'arco delle quote, non l'ultima fotografia.
+    #    Stesso contenuto di prima, ma APPESO (nessun dedup): se una partita ha
+    #    una quota alle 08:00 e una alle 13:00, restano entrambe. E' il dato che
+    #    serve al CLV, e finora veniva sovrascritto a ogni run.
+    try:
+        q = df.copy()
+        if OUT_STO_QUOTE.exists():
+            try:
+                oldq = pd.read_csv(OUT_STO_QUOTE, dtype={"data": str})
+                q = pd.concat([oldq, q], ignore_index=True)
+            except Exception:
+                pass
+        q = q.drop_duplicates(subset=["data", "partita", "mercato", "esito", "rilevato"],
+                              keep="last")
+        q.sort_values(["data", "partita", "rilevato"], inplace=True)
+        q.to_csv(OUT_STO_QUOTE, index=False)
+        print(f"📈 {OUT_STO_QUOTE.name}: {len(q)} rilevazioni "
+              f"(arco quote per il CLV)")
+    except Exception as e:
+        print(f"   ⚠️ archivio quote non aggiornato: {e}")
     print(f"💾 {OUT_OGGI.name}: {len(df)} pronostici · storico {len(comb)} righe")
 
 
@@ -475,6 +504,7 @@ def aggiorna_bilancio(giorni_indietro=7):
         "esiti_riportati": int(len(vecchie)),
         "curva": curva,
         "ripetitivita": _ripetitivita(v),
+        "clv": _clv(),
     }
     OUT_JSON.write_text(json.dumps(tot, indent=1, ensure_ascii=False))
     print(f"📊 BILANCIO: {tot['verificati']} verificati · colti {tot['colti']} "
@@ -715,6 +745,103 @@ def _ripetitivita(v, n_boot=2000):
                                 round(float(np.percentile(boot, 97.5)), 1)],
         })
     return fuori
+
+
+def _clv(giorni=60):
+    """CLV grezzo: la quota si e' mossa a nostro favore prima del fischio?
+
+    COS'E' E PERCHE' NON E' IL CLV "VERO"
+        CLV classico = quota di apertura a cui abbiamo giocato vs quota di
+        CHIUSURA del mercato (l'ultima prima del via). Serve una fonte di
+        chiusura che copra il nostro periodo: oggi non c'e' (le chiusure di
+        matches.csv finiscono il 2/11, le nostre partite iniziano il 16/11).
+
+        Quindi qui si misura una versione piu' debole ma onesta: confronto fra
+        la PRIMA e l'ULTIMA quota best-price che abbiamo visto noi, prima del
+        fischio d'inizio. Se la quota scende, il mercato si e' mosso verso di
+        noi (CLV positivo). Non e' la chiusura vera: e' il nostro ultimo
+        avvistamento. Va detto, non spacciato per CLV pieno.
+
+    PERCHE' CONTA PIU' DELL'ACCURATEZZA
+        L'accuratezza del pick piu' probabile ha una varianza enorme: con
+        centinaia di casi non distingue un modello buono da uno mediocre.
+        Il movimento della quota e' un segnale molto piu' sensibile, ed e' la
+        metrica con cui si misura davvero se un modello sa qualcosa.
+
+    LIMITE STRUTTURALE, DICHIARATO
+        L'arco delle quote esiste solo dal 4/12 (prima veniva sovrascritto).
+        Per le partite piu' vecchie c'e' una sola rilevazione e quindi nessun
+        movimento: restano fuori. Il campione parte vuoto e cresce da qui.
+    """
+    fuori = {"disponibile": False}
+    if not OUT_STO_QUOTE.exists():
+        return fuori
+    try:
+        q = pd.read_csv(OUT_STO_QUOTE, dtype={"data": str})
+    except Exception:
+        return fuori
+    if q.empty or "quota" not in q.columns:
+        return fuori
+    q["quota"] = pd.to_numeric(q["quota"], errors="coerce")
+    q = q[q["quota"].notna()]
+    if q.empty:
+        return fuori
+    q["rk"] = pd.to_datetime(q["rilevato"], errors="coerce", utc=True)
+    q["kk"] = pd.to_datetime(q["kickoff_utc"], errors="coerce", utc=True)
+    # solo le rilevazioni PRIMA del via: dopo non sono piu' un pronostico
+    q = q[(q["kk"].isna()) | (q["rk"] < q["kk"])]
+    q = q[q["rk"].notna()]
+    if q.empty:
+        return fuori
+    oggi = datetime.now().date()
+    q["gg"] = pd.to_datetime(q["data"], errors="coerce")
+    q = q[q["gg"].notna()]
+    q = q[(pd.Timestamp(oggi) - q["gg"]).dt.days <= giorni]
+    righe = []
+    for (d, pt), g in q.groupby(["data", "partita"]):
+        g = g.sort_values("rk")
+        if len(g) < 2:
+            continue
+        a, z = g.iloc[0], g.iloc[-1]
+        if a["mercato"] != z["mercato"] or a["esito"] != z["esito"]:
+            continue          # il pronostico e' cambiato: non e' lo stesso "acquisto"
+        try:
+            qa, qz = float(a["quota"]), float(z["quota"])
+        except Exception:
+            continue
+        if qa <= 1.01 or qz <= 1.01:
+            continue
+        # CLV in punti percentuali di probabilita' implicita.
+        # ATTENZIONE AL SEGNO (errore trovato dal test del 4/12): se la quota
+        # SCENDE (qz < qa) il mercato si e' mosso verso di noi e il CLV deve
+        # uscire POSITIVO. Quindi "probabilita' di chiusura MENO quella presa":
+        #     (1/qz - 1/qa)
+        # La versione invertita faceva risultare negativo un CLV positivo e il
+        # test l'ha smascherato: 8 quote su 12 scendevano, media negativa.
+        clv = (1.0 / qz - 1.0 / qa) * 100.0
+        righe.append({"data": str(d), "partita": str(pt), "quota_apertura": round(qa, 3),
+                      "quota_finale": round(qz, 3), "clv_pp": round(clv, 2),
+                      "n_rilevazioni": int(len(g))})
+    if len(righe) < 8:
+        return {"disponibile": False, "casi": len(righe),
+                "nota": "servono almeno 8 partite con piu' di una rilevazione prima del via"}
+    t = pd.DataFrame(righe)
+    rng = np.random.default_rng(41)
+    v = t["clv_pp"].values
+    boot = [v[rng.integers(0, len(v), len(v))].mean() for _ in range(2000)]
+    return {
+        "disponibile": True,
+        "casi": int(len(t)),
+        "clv_medio_pp": round(float(v.mean()), 2),
+        "clv_ic95": [round(float(np.percentile(boot, 2.5)), 2),
+                     round(float(np.percentile(boot, 97.5)), 2)],
+        # positivo = il mercato si e' mosso verso di noi, cioe' avevamo ragione
+        "quota_scesa_pct": round(float((t["quota_finale"] < t["quota_apertura"]).mean() * 100), 1),
+        "n_rilevazioni_medie": round(float(t["n_rilevazioni"].mean()), 2),
+        "dal": str(t["data"].min()), "al": str(t["data"].max()),
+        "definizione": "quota di apertura vs ULTIMA quota vista prima del via "
+                       "(non la chiusura ufficiale del mercato)",
+    }
 
 
 def main():

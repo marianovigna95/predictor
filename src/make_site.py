@@ -549,6 +549,41 @@ def build_pronostici():
             "fissa. Vicino a zero = si equivalgono. Negativa = su quel mercato una regola "
             "fissa avrebbe fatto meglio.</p>")
 
+    # 🆕 4/12 CLV: la metrica giusta per chiedersi "il modello sa qualcosa
+    #    che il mercato non prezza?". L'accuratezza del pick, con margini di
+    #    2-3 punti, richiede decine di migliaia di casi; il movimento della
+    #    quota ne richiede molte meno. Qui pero' e' ancora vuota: l'arco delle
+    #    quote esiste solo dal 4/12 (prima veniva sovrascritto a ogni run).
+    _cl = bil.get("clv") or {}
+    clv_html = ""
+    if _cl.get("disponibile"):
+        _ic = _cl.get("clv_ic95") or [0, 0]
+        _pos = _cl.get("clv_medio_pp", 0) > 0
+        clv_html = (
+            "<h3>Il mercato si muove verso di noi? (CLV)</h3>"
+            "<p class='sub'>L'accuratezza dice quante volte indoviniamo; il <b>CLV</b> dice se "
+            "il mercato si muove nella nostra direzione dopo che abbiamo scelto. È la misura "
+            "più sensibile: distingue un modello che sa qualcosa da uno fortunato con molti "
+            "meno casi. Confronto: prima quota best-price vista contro l'<b>ultima prima del "
+            "fischio</b>. Se la quota scende, il mercato si è mosso verso di noi.</p>"
+            f"<div class='cards'>"
+            f"<div class='card'><div class='lbl'>Casi</div><div class='val'>{_cl.get('casi')}</div></div>"
+            f"<div class='card'><div class='lbl'>CLV medio</div><div class='val "
+            f"{'ev-pos' if _pos else 'ev-neg'}'>{_cl.get('clv_medio_pp'):+.2f}pp</div></div>"
+            f"<div class='card'><div class='lbl'>Intervallo 95%</div><div class='val' "
+            f"style='font-size:15px'>{_ic[0]:+.2f} – {_ic[1]:+.2f}</div></div>"
+            f"<div class='card'><div class='lbl'>Quota scesa</div><div class='val'>"
+            f"{_cl.get('quota_scesa_pct')}%</div></div>"
+            f"</div>"
+            f"<p class='sub'>Come si legge: CLV positivo = il mercato ha finito più basso di "
+            f"dove l'abbiamo preso, cioè avevamo ragione. Intervallo che contiene lo zero = "
+            f"ancora troppo pochi casi per concludere. Campione dal {_cl.get('dal')} al "
+            f"{_cl.get('al')}, {_cl.get('n_rilevazioni_medie')} rilevazioni medie per partita.</p>"
+            f"<p class='sub'>⚠️ <b>Non è il CLV ufficiale</b>: manca la quota di chiusura vera "
+            f"del mercato. Quello che si misura qui è il nostro ultimo avvistamento prima del "
+            f"via. L'arco delle quote viene registrato dal 4/12: prima ogni run sovrascriveva "
+            f"la precedente e il movimento era impossibile da ricostruire.</p>")
+
     # per mercato
     perm = ""
     for m, v in (bil.get("per_mercato") or {}).items():
@@ -582,6 +617,7 @@ incertezza, mai una certezza.</p>
 {"<h3>Per mercato</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Pronostici</th><th>Accuratezza</th></tr></thead><tbody>" + perm + "</tbody></table></div>" if perm else ""}
 {"<h3>Quando dice X%, succede X%?</h3><p class='sub'>L'accuratezza media nasconde il difetto. Questa tabella invece lo mostra: se lo scarto è molto negativo, il motore è troppo sicuro di sé e va letto con più cautela.</p><div class='tbl'><table><thead><tr><th>Fascia</th><th>Casi</th><th>Diceva</th><th>Reale</th><th>Scarto</th></tr></thead><tbody>" + cal + "</tbody></table></div>" if cal else ""}
 {curva_html}
+{clv_html}
 {rip_html}
 {"<h3>⚠️ Dove NON fidarsi</h3><div class='tbl'><table><thead><tr><th>Mercato</th><th>Casi</th><th>Accuratezza</th><th>Perché</th></tr></thead><tbody>" + avv + "</tbody></table></div>" if avv else ""}
 <p class="sub">Il bilancio è calcolato <b>confrontando i pronostici salvati prima delle partite</b> con gli esiti
