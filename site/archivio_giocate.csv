@@ -9,12 +9,12 @@ giocata,2026-12-08,SINGOLA,Championship,Millwall - Sheffield United,O2.5,Over 2.
 giocata,2026-12-08,RADDOPPIO,Champions League + Championship,Napoli - Club Brugge [GG GG] + Millwall - Sheffield United [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,35.6,2.84,1.0,0.0,,
 giocata,2026-12-09,SINGOLA,Serie B,Catanzaro - Virtus Entella,GG,GG,64.6,1.77,14.34,1.11,,
 giocata,2026-12-09,RADDOPPIO,Champions League,LASK - Fenerbahçe [GG GG] + Liverpool - FC Porto [GG GG],GG/GG,GG/GG,45.3,2.32,5.07,0.0,,
-giocata,2026-12-10,SINGOLA,Europa League,Leverkusen - Beşiktaş,NG,NG,49.1,2.52,23.73,0.97,,
+giocata,2026-12-10,SINGOLA,Conference League,Kairat Almaty - Universitatea Craiova,GG,GG,64.0,1.85,18.4,1.72,,
 giocata,2026-12-10,RADDOPPIO,Conference League,Brann - Braga [GG GG] + AGF - FC Twente [GG GG],GG/GG,GG/GG,38.2,2.62,0.07,0.0,,
 giocata,2026-12-11,SINGOLA,Ligue 2,Nantes - Annecy,U2.5,Under 2.5,59.9,2.0,19.8,1.48,,
 giocata,2026-12-11,RADDOPPIO,Bundesliga + Ligue 1,Hamburg - Schalke 04 [GG GG] + Auxerre - Toulouse [GG GG],GG/GG,GG/GG,36.7,2.72,0.01,0.0,,
-giocata,2026-12-12,SINGOLA,Premier League,Fulham - Brentford,O2.5,Over 2.5,54.8,2.22,21.66,1.24,,
-giocata,2026-12-12,RADDOPPIO,Bundesliga + Serie A,Lecce - Sassuolo [GG GG] + Stuttgart - Union Berlin [GG GG],GG/GG,GG/GG,38.6,2.62,1.17,0.0,,
+giocata,2026-12-12,SINGOLA,Serie A,Lecce - Sassuolo,O2.5,Over 2.5,58.5,2.06,20.51,1.45,,
+giocata,2026-12-12,RADDOPPIO,Bundesliga + Ligue 1,Stuttgart - Union Berlin [GG GG] + Le Havre - Le Mans [GG GG],GG/GG,GG/GG,39.9,2.53,0.78,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅

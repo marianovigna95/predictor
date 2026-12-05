@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-05T03:02:29",
- "pronostici_totali": 195,
- "partite_distinte": 195,
+ "aggiornato": "2026-12-05T15:06:30",
+ "pronostici_totali": 164,
+ "partite_distinte": 164,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
  "verificati": 134,
  "colti": 65,
@@ -180,7 +180,7 @@
    "nota": "dichiara 60.7% e azzecca 44.2%: la probabilità mostrata è troppo alta di 17 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   }
  ],
- "non_verificabili": 61,
+ "non_verificabili": 30,
  "dal": "2026-11-16",
  "al": "2026-12-02",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
@@ -290,14 +290,14 @@
  ],
  "clv": {
   "disponibile": true,
-  "casi": 144,
-  "clv_medio_pp": -0.01,
+  "casi": 145,
+  "clv_medio_pp": 0.02,
   "clv_ic95": [
-   -0.05,
-   0.01
+   0.0,
+   0.05
   ],
-  "quota_scesa_pct": 0.7,
-  "n_rilevazioni_medie": 2.85,
+  "quota_scesa_pct": 1.4,
+  "n_rilevazioni_medie": 3.72,
   "dal": "2026-12-05",
   "al": "2026-12-12",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
