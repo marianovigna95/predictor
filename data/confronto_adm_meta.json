@@ -1,10 +1,9 @@
 {
- "aggiornato": "2026-12-06T21:25:01",
+ "aggiornato": "2026-12-06T23:50:13",
  "stato": "nessuna_corrispondenza",
- "giocate_non_coperte": 8,
+ "giocate_non_coperte": 7,
  "diagnosi": {
   "date_giocate": [
-   "2026-12-06",
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
@@ -20,9 +19,7 @@
    "2026-12-05",
    "2026-12-06"
   ],
-  "date_in_comune": [
-   "2026-12-06"
-  ],
+  "date_in_comune": [],
   "mercati_giocate": [
    "1x2",
    "gg",
@@ -38,7 +35,7 @@
    "Israel - Premier League",
    "Premier League"
   ],
-  "giocate_su_date_coperte": 1,
-  "causa_probabile": "COPERTURA TROPPO STRETTA: le quote ADM coprono solo 1 data/e (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, 2026-12-06) su 8 date di giocate. Il confronto puo' avvenire solo nei giorni in cui l'API restituisce quote delle nostre leghe. Aumentare le richieste non serve: serve che le leghe ruotate abbiano partite nelle date coperte."
+  "giocate_su_date_coperte": 0,
+  "causa_probabile": "COPERTURA TROPPO STRETTA: le quote ADM coprono solo 0 data/e (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, 2026-12-06) su 7 date di giocate. Il confronto puo' avvenire solo nei giorni in cui l'API restituisce quote delle nostre leghe. Aumentare le richieste non serve: serve che le leghe ruotate abbiano partite nelle date coperte."
  }
 }
