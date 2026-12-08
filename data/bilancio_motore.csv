@@ -151,14 +151,11 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-05,Friendlies,England - Ukraine,O/U 2.5,Under 2.5,52.7,2.6,,,n.d.,,0
 2026-12-06,LaLiga,Villarreal - Sociedad,GG/NG,GG,57.4,3.2,,,n.d.,,0
 2026-12-08,Champions League,AEK Athens - Galatasaray,O/U 2.5,Over 2.5,73.4,1.8,,,n.d.,,0
-2026-12-08,Serie B,Ascoli - Juve Stabia,1X2,1,58.5,4.4,,,n.d.,,0
 2026-12-08,Champions League,Aston Villa - Paris SG,O/U 2.5,Over 2.5,83.0,2.1,,,n.d.,,0
 2026-12-08,Champions League,Barcelona - Man City,O/U 2.5,Over 2.5,72.5,1.4,,,n.d.,,0
-2026-12-08,Champions League,Bayern Munich - Slavia Prague,O/U 2.5,Over 2.5,71.0,1.7,,,n.d.,,0
-2026-12-08,Serie B,Benevento - Padova,1X2,1,55.7,4.3,,,n.d.,,0
+2026-12-08,Champions League,Bayern Munich - Slavia Prague,O/U 2.5,Over 2.5,67.7,0.9,,,n.d.,,0
 2026-12-08,Championship,Birmingham City - Watford,1X2,1,54.8,1.4,,,n.d.,,0
 2026-12-08,Championship,Blackburn Rovers - Norwich City,GG/NG,GG,58.9,4.0,,,n.d.,,0
-2026-12-08,Serie B,Carrarese - Pisa,GG/NG,GG,59.9,3.4,,,n.d.,,0
 2026-12-08,Champions League,Man United - RB Leipzig,O/U 2.5,Over 2.5,80.0,7.7,,,n.d.,,0
 2026-12-08,Championship,Millwall - Sheffield United,GG/NG,GG,59.9,0.7,,,n.d.,,0
 2026-12-08,Champions League,Napoli - Club Brugge,O/U 2.5,Over 2.5,71.7,1.6,,,n.d.,,0
@@ -166,7 +163,6 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-08,Champions League,Roma - Sporting CP,GG/NG,GG,64.9,0.8,,,n.d.,,0
 2026-12-08,Serie B,Sampdoria - Modena,1X2,2,61.3,7.6,,,n.d.,,0
 2026-12-08,Championship,Swansea City - Bolton Wanderers,GG/NG,GG,58.9,4.0,,,n.d.,,0
-2026-12-08,Serie B,Vicenza - Mantova,1X2,2,58.3,3.2,,,n.d.,,0
 2026-12-08,Champions League,Viking - Feyenoord,O/U 2.5,Over 2.5,75.6,6.0,,,n.d.,,0
 2026-12-08,Champions League,Villarreal - Sabah FK,GG/NG,GG,72.3,0.3,,,n.d.,,0
 2026-12-08,Championship,West Bromwich Albion - Cardiff City,GG/NG,GG,58.9,4.0,,,n.d.,,0
