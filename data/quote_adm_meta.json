@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T02:58:50",
+ "aggiornato": "2026-12-08T06:03:04",
  "stato": "vuoto",
  "richieste_usate": 3,
  "quote": 0,
@@ -7,7 +7,7 @@
  "copertura": {
   "ok": true,
   "italy": 46,
-  "total": 213
+  "total": 212
  },
  "feed": {
   "ok": true,
