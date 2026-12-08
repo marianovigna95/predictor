@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-07T18:09:26",
- "pronostici_totali": 151,
- "partite_distinte": 151,
+ "aggiornato": "2026-12-08T02:56:39",
+ "pronostici_totali": 173,
+ "partite_distinte": 173,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
- "verificati": 138,
- "colti": 66,
- "acc_pct": 47.8,
+ "verificati": 142,
+ "colti": 69,
+ "acc_pct": 48.6,
  "prob_media_pct": 59.7,
- "scarto_pp": -11.9,
+ "scarto_pp": -11.1,
  "per_mercato": {
   "1X2": {
    "n": 19,
    "acc_pct": 57.9
   },
   "GG/NG": {
-   "n": 65,
-   "acc_pct": 47.7
+   "n": 68,
+   "acc_pct": 48.5
   },
   "O/U 2.5": {
-   "n": 54,
-   "acc_pct": 44.4
+   "n": 55,
+   "acc_pct": 45.5
   }
  },
  "per_giorno": [
@@ -141,29 +141,36 @@
    "colti": 1,
    "acc_pct": 50.0,
    "prob_media": 59.6
+  },
+  {
+   "data": "2026-12-07",
+   "pronostici": 4,
+   "colti": 3,
+   "acc_pct": 75.0,
+   "prob_media": 56.9
   }
  ],
  "calibrazione": [
   {
    "fascia": "50-55%",
-   "n": 34,
+   "n": 36,
    "diceva_pct": 53.7,
-   "reale_pct": 55.9,
-   "scarto_pp": 2.1
+   "reale_pct": 58.3,
+   "scarto_pp": 4.6
   },
   {
    "fascia": "55-60%",
-   "n": 51,
+   "n": 52,
    "diceva_pct": 57.5,
-   "reale_pct": 39.2,
-   "scarto_pp": -18.2
+   "reale_pct": 38.5,
+   "scarto_pp": -19.0
   },
   {
    "fascia": "60-65%",
-   "n": 28,
+   "n": 29,
    "diceva_pct": 62.2,
-   "reale_pct": 46.4,
-   "scarto_pp": -15.8
+   "reale_pct": 48.3,
+   "scarto_pp": -13.9
   },
   {
    "fascia": "65-70%",
@@ -183,27 +190,27 @@
  "avvertenze": [
   {
    "mercato": "GG/NG",
-   "n": 65,
-   "acc_pct": 47.7,
-   "nota": "dichiara 58.1% e azzecca 47.7%: la probabilità mostrata è troppo alta di 10 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
+   "n": 68,
+   "acc_pct": 48.5,
+   "nota": "dichiara 58.0% e azzecca 48.5%: la probabilità mostrata è troppo alta di 10 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   },
   {
    "mercato": "O/U 2.5",
-   "n": 54,
-   "acc_pct": 44.4,
-   "nota": "dichiara 60.8% e azzecca 44.4%: la probabilità mostrata è troppo alta di 16 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
+   "n": 55,
+   "acc_pct": 45.5,
+   "nota": "dichiara 60.7% e azzecca 45.5%: la probabilità mostrata è troppo alta di 15 punti. La scelta dell'esito non è peggiore di una regola fissa, ma la fiducia che il numero trasmette sì"
   }
  ],
- "non_verificabili": 13,
+ "non_verificabili": 31,
  "dal": "2026-11-16",
- "al": "2026-12-06",
+ "al": "2026-12-07",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
  "esiti_riportati": 138,
  "curva": {
   "disponibile": true,
-  "voci": 966,
-  "partite": 138,
+  "voci": 994,
+  "partite": 142,
   "prob_media_pct": 42.9,
   "reale_pct": 42.9,
   "scarto_pp": -0.0,
@@ -211,50 +218,50 @@
    -0.0,
    0.0
   ],
-  "pendenza": 0.761,
+  "pendenza": 0.772,
   "pendenza_ic95": [
-   0.52,
+   0.51,
    1.03
   ],
   "pendenza_affidabile": true,
   "pick_dichiarato_pct": 59.7,
-  "pick_curva_pct": 56.0,
-  "selezione_pp": 3.8,
+  "pick_curva_pct": 56.1,
+  "selezione_pp": 3.6,
   "per_fascia": [
    {
     "fascia": "10-25%",
-    "n": 143,
+    "n": 147,
     "diceva_pct": 21.2,
-    "reale_pct": 18.2,
-    "scarto_pp": -3.0
+    "reale_pct": 18.4,
+    "scarto_pp": -2.9
    },
    {
     "fascia": "25-40%",
-    "n": 226,
-    "diceva_pct": 32.5,
-    "reale_pct": 35.8,
-    "scarto_pp": 3.3
+    "n": 233,
+    "diceva_pct": 32.6,
+    "reale_pct": 35.6,
+    "scarto_pp": 3.0
    },
    {
     "fascia": "40-50%",
-    "n": 270,
+    "n": 279,
     "diceva_pct": 45.5,
-    "reale_pct": 54.4,
-    "scarto_pp": 8.9
+    "reale_pct": 54.1,
+    "scarto_pp": 8.6
    },
    {
     "fascia": "50-60%",
-    "n": 235,
+    "n": 241,
     "diceva_pct": 54.3,
-    "reale_pct": 46.8,
-    "scarto_pp": -7.5
+    "reale_pct": 46.9,
+    "scarto_pp": -7.4
    },
    {
     "fascia": "60-75%",
-    "n": 87,
-    "diceva_pct": 64.8,
-    "reale_pct": 52.9,
-    "scarto_pp": -11.9
+    "n": 89,
+    "diceva_pct": 64.7,
+    "reale_pct": 53.9,
+    "scarto_pp": -10.8
    }
   ]
  },
@@ -275,43 +282,43 @@
   },
   {
    "mercato": "GG/NG",
-   "n": 65,
+   "n": 68,
    "scelta_piu_frequente": "GG",
    "quota_pct": 98.5,
-   "modello_pct": 47.7,
+   "modello_pct": 48.5,
    "regola": "«GG» sempre",
-   "regola_pct": 49.2,
+   "regola_pct": 50.0,
    "differenza_pp": -1.5,
    "differenza_ic95": [
-    -4.6,
+    -4.4,
     0.0
    ]
   },
   {
    "mercato": "O/U 2.5",
-   "n": 54,
+   "n": 55,
    "scelta_piu_frequente": "Under 2.5",
-   "quota_pct": 63.0,
-   "modello_pct": 44.4,
+   "quota_pct": 63.6,
+   "modello_pct": 45.5,
    "regola": "«Over 2.5» sempre",
-   "regola_pct": 59.3,
-   "differenza_pp": -14.8,
+   "regola_pct": 58.2,
+   "differenza_pp": -12.7,
    "differenza_ic95": [
-    -35.2,
-    5.6
+    -34.5,
+    9.1
    ]
   }
  ],
  "clv": {
   "disponibile": true,
   "casi": 199,
-  "clv_medio_pp": -0.04,
+  "clv_medio_pp": -0.02,
   "clv_ic95": [
    -0.3,
-   0.26
+   0.31
   ],
-  "quota_scesa_pct": 15.6,
-  "n_rilevazioni_medie": 7.93,
+  "quota_scesa_pct": 20.1,
+  "n_rilevazioni_medie": 8.58,
   "dal": "2026-12-05",
   "al": "2026-12-14",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
