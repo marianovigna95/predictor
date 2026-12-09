@@ -303,6 +303,22 @@ Falmer,2026-12-21,1.0
 Falmer,2026-12-22,0.95
 Falmer,2026-12-23,1.0
 Falmer,2026-12-24,1.0
+Brentford,2026-12-09,1.0
+Brentford,2026-12-10,1.0
+Brentford,2026-12-11,1.0
+Brentford,2026-12-12,0.95
+Brentford,2026-12-13,1.0
+Brentford,2026-12-14,0.95
+Brentford,2026-12-15,1.0
+Brentford,2026-12-16,1.0
+Brentford,2026-12-17,1.0
+Brentford,2026-12-18,0.9
+Brentford,2026-12-19,0.95
+Brentford,2026-12-20,1.0
+Brentford,2026-12-21,1.0
+Brentford,2026-12-22,1.0
+Brentford,2026-12-23,1.0
+Brentford,2026-12-24,1.0
 Bournemouth,2026-12-09,1.0
 Bournemouth,2026-12-10,1.0
 Bournemouth,2026-12-11,1.0
@@ -320,7 +336,7 @@ Bournemouth,2026-12-22,1.0
 Bournemouth,2026-12-23,1.0
 Bournemouth,2026-12-24,1.0
 Leeds,2026-12-09,1.0
-Leeds,2026-12-10,0.95
+Leeds,2026-12-10,1.0
 Leeds,2026-12-11,1.0
 Leeds,2026-12-12,0.9215
 Leeds,2026-12-13,0.95
@@ -336,7 +352,7 @@ Leeds,2026-12-22,0.9025
 Leeds,2026-12-23,1.0
 Leeds,2026-12-24,1.0
 London,2026-12-09,1.0
-London,2026-12-10,1.0
+London,2026-12-10,0.95
 London,2026-12-11,1.0
 London,2026-12-12,0.95
 London,2026-12-13,1.0
@@ -351,8 +367,8 @@ London,2026-12-21,1.0
 London,2026-12-22,1.0
 London,2026-12-23,1.0
 London,2026-12-24,1.0
-Manchester,2026-12-09,0.95
-Manchester,2026-12-10,0.9
+Manchester,2026-12-09,1.0
+Manchester,2026-12-10,0.95
 Manchester,2026-12-11,1.0
 Manchester,2026-12-12,0.9
 Manchester,2026-12-13,1.0
@@ -449,7 +465,7 @@ Ipswich,2026-12-23,1.0
 Ipswich,2026-12-24,1.0
 Coventry,2026-12-09,1.0
 Coventry,2026-12-10,1.0
-Coventry,2026-12-11,1.0
+Coventry,2026-12-11,0.95
 Coventry,2026-12-12,0.9
 Coventry,2026-12-13,1.0
 Coventry,2026-12-14,0.95
@@ -527,27 +543,11 @@ Madrid,2026-12-21,1.0
 Madrid,2026-12-22,1.0
 Madrid,2026-12-23,1.0
 Madrid,2026-12-24,1.0
-Santander,2026-12-09,1.0
-Santander,2026-12-10,1.0
-Santander,2026-12-11,0.9
-Santander,2026-12-12,0.95
-Santander,2026-12-13,1.0
-Santander,2026-12-14,1.0
-Santander,2026-12-15,1.0
-Santander,2026-12-16,0.95
-Santander,2026-12-17,0.9
-Santander,2026-12-18,0.95
-Santander,2026-12-19,0.95
-Santander,2026-12-20,0.95
-Santander,2026-12-21,0.95
-Santander,2026-12-22,1.0
-Santander,2026-12-23,1.0
-Santander,2026-12-24,1.0
 San Sebastian,2026-12-09,1.0
 San Sebastian,2026-12-10,1.0
 San Sebastian,2026-12-11,0.95
 San Sebastian,2026-12-12,0.95
-San Sebastian,2026-12-13,0.9
+San Sebastian,2026-12-13,0.95
 San Sebastian,2026-12-14,1.0
 San Sebastian,2026-12-15,1.0
 San Sebastian,2026-12-16,0.95
@@ -623,6 +623,22 @@ Vitoria-Gasteiz,2026-12-21,0.95
 Vitoria-Gasteiz,2026-12-22,1.0
 Vitoria-Gasteiz,2026-12-23,1.0
 Vitoria-Gasteiz,2026-12-24,1.0
+Pamplona,2026-12-09,1.0
+Pamplona,2026-12-10,1.0
+Pamplona,2026-12-11,1.0
+Pamplona,2026-12-12,1.0
+Pamplona,2026-12-13,1.0
+Pamplona,2026-12-14,1.0
+Pamplona,2026-12-15,1.0
+Pamplona,2026-12-16,1.0
+Pamplona,2026-12-17,1.0
+Pamplona,2026-12-18,0.95
+Pamplona,2026-12-19,0.95
+Pamplona,2026-12-20,0.95
+Pamplona,2026-12-21,0.9
+Pamplona,2026-12-22,1.0
+Pamplona,2026-12-23,1.0
+Pamplona,2026-12-24,1.0
 Malaga,2026-12-09,1.0
 Malaga,2026-12-10,1.0
 Malaga,2026-12-11,1.0
@@ -704,7 +720,7 @@ Elche,2026-12-22,1.0
 Elche,2026-12-23,1.0
 Elche,2026-12-24,1.0
 Cologne,2026-12-09,0.95
-Cologne,2026-12-10,0.9
+Cologne,2026-12-10,0.95
 Cologne,2026-12-11,0.95
 Cologne,2026-12-12,1.0
 Cologne,2026-12-13,0.95
@@ -720,7 +736,7 @@ Cologne,2026-12-22,0.95
 Cologne,2026-12-23,1.0
 Cologne,2026-12-24,1.0
 Aue,2026-12-09,0.9
-Aue,2026-12-10,0.9
+Aue,2026-12-10,0.95
 Aue,2026-12-11,0.95
 Aue,2026-12-12,0.95
 Aue,2026-12-13,0.95
@@ -784,9 +800,9 @@ Hamburg Norderstedt,2026-12-22,0.9
 Hamburg Norderstedt,2026-12-23,0.95
 Hamburg Norderstedt,2026-12-24,1.0
 Leverkusen,2026-12-09,0.95
-Leverkusen,2026-12-10,0.95
+Leverkusen,2026-12-10,0.9
 Leverkusen,2026-12-11,0.95
-Leverkusen,2026-12-12,0.95
+Leverkusen,2026-12-12,1.0
 Leverkusen,2026-12-13,0.95
 Leverkusen,2026-12-14,0.95
 Leverkusen,2026-12-15,1.0
@@ -819,7 +835,7 @@ Gelsenkirchen,2026-12-09,0.95
 Gelsenkirchen,2026-12-10,0.95
 Gelsenkirchen,2026-12-11,0.95
 Gelsenkirchen,2026-12-12,1.0
-Gelsenkirchen,2026-12-13,0.9
+Gelsenkirchen,2026-12-13,0.95
 Gelsenkirchen,2026-12-14,0.95
 Gelsenkirchen,2026-12-15,1.0
 Gelsenkirchen,2026-12-16,1.0
@@ -864,7 +880,7 @@ Bremen,2026-12-22,0.95
 Bremen,2026-12-23,0.95
 Bremen,2026-12-24,1.0
 Borussia Mönchengladbach,2026-12-09,0.95
-Borussia Mönchengladbach,2026-12-10,0.95
+Borussia Mönchengladbach,2026-12-10,0.9
 Borussia Mönchengladbach,2026-12-11,0.95
 Borussia Mönchengladbach,2026-12-12,1.0
 Borussia Mönchengladbach,2026-12-13,0.95
@@ -960,7 +976,7 @@ Sinsheim,2026-12-22,0.95
 Sinsheim,2026-12-23,0.95
 Sinsheim,2026-12-24,1.0
 Spiesen-Elversberg,2026-12-09,0.9215
-Spiesen-Elversberg,2026-12-10,0.9
+Spiesen-Elversberg,2026-12-10,0.95
 Spiesen-Elversberg,2026-12-11,1.0
 Spiesen-Elversberg,2026-12-12,1.0
 Spiesen-Elversberg,2026-12-13,0.95
@@ -975,6 +991,22 @@ Spiesen-Elversberg,2026-12-21,1.0
 Spiesen-Elversberg,2026-12-22,0.95
 Spiesen-Elversberg,2026-12-23,1.0
 Spiesen-Elversberg,2026-12-24,1.0
+RB Leipzig,2026-12-09,0.95
+RB Leipzig,2026-12-10,0.95
+RB Leipzig,2026-12-11,0.95
+RB Leipzig,2026-12-12,1.0
+RB Leipzig,2026-12-13,0.95
+RB Leipzig,2026-12-14,0.95
+RB Leipzig,2026-12-15,0.95
+RB Leipzig,2026-12-16,1.0
+RB Leipzig,2026-12-17,0.95
+RB Leipzig,2026-12-18,1.0
+RB Leipzig,2026-12-19,0.95
+RB Leipzig,2026-12-20,0.9
+RB Leipzig,2026-12-21,1.0
+RB Leipzig,2026-12-22,0.95
+RB Leipzig,2026-12-23,1.0
+RB Leipzig,2026-12-24,1.0
 Paris,2026-12-09,1.0
 Paris,2026-12-10,1.0
 Paris,2026-12-11,1.0
@@ -995,8 +1027,8 @@ Lille,2026-12-09,1.0
 Lille,2026-12-10,0.95
 Lille,2026-12-11,1.0
 Lille,2026-12-12,1.0
-Lille,2026-12-13,1.0
-Lille,2026-12-14,1.0
+Lille,2026-12-13,0.95
+Lille,2026-12-14,0.95
 Lille,2026-12-15,1.0
 Lille,2026-12-16,1.0
 Lille,2026-12-17,1.0
@@ -1055,28 +1087,12 @@ Auxerre,2026-12-21,1.0
 Auxerre,2026-12-22,0.95
 Auxerre,2026-12-23,1.0
 Auxerre,2026-12-24,1.0
-Monaco,2026-12-09,1.0
-Monaco,2026-12-10,1.0
-Monaco,2026-12-11,1.0
-Monaco,2026-12-12,1.0
-Monaco,2026-12-13,1.0
-Monaco,2026-12-14,1.0
-Monaco,2026-12-15,1.0
-Monaco,2026-12-16,1.0
-Monaco,2026-12-17,1.0
-Monaco,2026-12-18,1.0
-Monaco,2026-12-19,1.0
-Monaco,2026-12-20,1.0
-Monaco,2026-12-21,1.0
-Monaco,2026-12-22,1.0
-Monaco,2026-12-23,0.95
-Monaco,2026-12-24,1.0
 Lens,2026-12-09,1.0
 Lens,2026-12-10,0.95
 Lens,2026-12-11,1.0
 Lens,2026-12-12,1.0
 Lens,2026-12-13,0.95
-Lens,2026-12-14,1.0
+Lens,2026-12-14,0.95
 Lens,2026-12-15,1.0
 Lens,2026-12-16,1.0
 Lens,2026-12-17,0.95
@@ -1295,6 +1311,22 @@ Empoli,2026-12-21,1.0
 Empoli,2026-12-22,1.0
 Empoli,2026-12-23,1.0
 Empoli,2026-12-24,1.0
+Palermo,2026-12-09,1.0
+Palermo,2026-12-10,1.0
+Palermo,2026-12-11,1.0
+Palermo,2026-12-12,1.0
+Palermo,2026-12-13,1.0
+Palermo,2026-12-14,1.0
+Palermo,2026-12-15,1.0
+Palermo,2026-12-16,1.0
+Palermo,2026-12-17,1.0
+Palermo,2026-12-18,1.0
+Palermo,2026-12-19,1.0
+Palermo,2026-12-20,1.0
+Palermo,2026-12-21,1.0
+Palermo,2026-12-22,1.0
+Palermo,2026-12-23,1.0
+Palermo,2026-12-24,1.0
 Catanzaro,2026-12-09,1.0
 Catanzaro,2026-12-10,1.0
 Catanzaro,2026-12-11,1.0
@@ -1551,22 +1583,6 @@ Swansea,2026-12-21,0.95
 Swansea,2026-12-22,0.95
 Swansea,2026-12-23,1.0
 Swansea,2026-12-24,1.0
-Bristol,2026-12-09,1.0
-Bristol,2026-12-10,1.0
-Bristol,2026-12-11,1.0
-Bristol,2026-12-12,0.95
-Bristol,2026-12-13,1.0
-Bristol,2026-12-14,0.95
-Bristol,2026-12-15,0.95
-Bristol,2026-12-16,0.95
-Bristol,2026-12-17,1.0
-Bristol,2026-12-18,0.9
-Bristol,2026-12-19,0.95
-Bristol,2026-12-20,1.0
-Bristol,2026-12-21,1.0
-Bristol,2026-12-22,1.0
-Bristol,2026-12-23,1.0
-Bristol,2026-12-24,1.0
 Stoke-on-Trent,2026-12-09,0.95
 Stoke-on-Trent,2026-12-10,0.95
 Stoke-on-Trent,2026-12-11,1.0
@@ -1584,7 +1600,7 @@ Stoke-on-Trent,2026-12-22,0.95
 Stoke-on-Trent,2026-12-23,1.0
 Stoke-on-Trent,2026-12-24,1.0
 Cardiff,2026-12-09,1.0
-Cardiff,2026-12-10,0.95
+Cardiff,2026-12-10,1.0
 Cardiff,2026-12-11,1.0
 Cardiff,2026-12-12,0.9
 Cardiff,2026-12-13,1.0
@@ -1599,7 +1615,7 @@ Cardiff,2026-12-21,0.95
 Cardiff,2026-12-22,0.95
 Cardiff,2026-12-23,1.0
 Cardiff,2026-12-24,1.0
-Wrexham,2026-12-09,1.0
+Wrexham,2026-12-09,0.95
 Wrexham,2026-12-10,0.95
 Wrexham,2026-12-11,1.0
 Wrexham,2026-12-12,0.9
@@ -1615,6 +1631,22 @@ Wrexham,2026-12-21,0.95
 Wrexham,2026-12-22,0.95
 Wrexham,2026-12-23,1.0
 Wrexham,2026-12-24,1.0
+Bolton,2026-12-09,0.95
+Bolton,2026-12-10,0.95
+Bolton,2026-12-11,1.0
+Bolton,2026-12-12,0.873
+Bolton,2026-12-13,0.95
+Bolton,2026-12-14,0.9
+Bolton,2026-12-15,0.9
+Bolton,2026-12-16,0.95
+Bolton,2026-12-17,0.95
+Bolton,2026-12-18,0.9
+Bolton,2026-12-19,0.9
+Bolton,2026-12-20,0.95
+Bolton,2026-12-21,0.95
+Bolton,2026-12-22,0.95
+Bolton,2026-12-23,1.0
+Bolton,2026-12-24,1.0
 Blackburn,2026-12-09,0.95
 Blackburn,2026-12-10,0.95
 Blackburn,2026-12-11,1.0
@@ -1648,7 +1680,7 @@ Middlesbrough,2026-12-22,0.95
 Middlesbrough,2026-12-23,1.0
 Middlesbrough,2026-12-24,1.0
 Derby,2026-12-09,1.0
-Derby,2026-12-10,1.0
+Derby,2026-12-10,0.95
 Derby,2026-12-11,1.0
 Derby,2026-12-12,0.873
 Derby,2026-12-13,1.0
@@ -1711,7 +1743,7 @@ Wolverhampton,2026-12-21,0.95
 Wolverhampton,2026-12-22,1.0
 Wolverhampton,2026-12-23,1.0
 Wolverhampton,2026-12-24,1.0
-Norwich,2026-12-09,1.0
+Norwich,2026-12-09,0.95
 Norwich,2026-12-10,0.95
 Norwich,2026-12-11,1.0
 Norwich,2026-12-12,1.0
@@ -1935,6 +1967,22 @@ Eibar,2026-12-21,0.9
 Eibar,2026-12-22,1.0
 Eibar,2026-12-23,1.0
 Eibar,2026-12-24,1.0
+Gijón,2026-12-09,1.0
+Gijón,2026-12-10,1.0
+Gijón,2026-12-11,0.95
+Gijón,2026-12-12,1.0
+Gijón,2026-12-13,1.0
+Gijón,2026-12-14,1.0
+Gijón,2026-12-15,1.0
+Gijón,2026-12-16,1.0
+Gijón,2026-12-17,0.95
+Gijón,2026-12-18,0.95
+Gijón,2026-12-19,1.0
+Gijón,2026-12-20,1.0
+Gijón,2026-12-21,1.0
+Gijón,2026-12-22,1.0
+Gijón,2026-12-23,1.0
+Gijón,2026-12-24,1.0
 La Línea de la Concepción,2026-12-09,1.0
 La Línea de la Concepción,2026-12-10,1.0
 La Línea de la Concepción,2026-12-11,1.0
@@ -2015,22 +2063,6 @@ Elda,2026-12-21,1.0
 Elda,2026-12-22,1.0
 Elda,2026-12-23,1.0
 Elda,2026-12-24,1.0
-Córdoba,2026-12-09,1.0
-Córdoba,2026-12-10,1.0
-Córdoba,2026-12-11,1.0
-Córdoba,2026-12-12,1.0
-Córdoba,2026-12-13,1.0
-Córdoba,2026-12-14,1.0
-Córdoba,2026-12-15,1.0
-Córdoba,2026-12-16,1.0
-Córdoba,2026-12-17,1.0
-Córdoba,2026-12-18,1.0
-Córdoba,2026-12-19,1.0
-Córdoba,2026-12-20,1.0
-Córdoba,2026-12-21,1.0
-Córdoba,2026-12-22,1.0
-Córdoba,2026-12-23,1.0
-Córdoba,2026-12-24,1.0
 Girona,2026-12-09,1.0
 Girona,2026-12-10,1.0
 Girona,2026-12-11,1.0
@@ -2115,7 +2147,7 @@ Bochum,2026-12-09,0.95
 Bochum,2026-12-10,0.95
 Bochum,2026-12-11,0.95
 Bochum,2026-12-12,1.0
-Bochum,2026-12-13,0.9
+Bochum,2026-12-13,0.95
 Bochum,2026-12-14,0.95
 Bochum,2026-12-15,1.0
 Bochum,2026-12-16,1.0
@@ -2127,7 +2159,7 @@ Bochum,2026-12-21,1.0
 Bochum,2026-12-22,0.95
 Bochum,2026-12-23,1.0
 Bochum,2026-12-24,1.0
-Cottbus,2026-12-09,0.95
+Cottbus,2026-12-09,0.9
 Cottbus,2026-12-10,0.95
 Cottbus,2026-12-11,0.95
 Cottbus,2026-12-12,1.0
@@ -2143,7 +2175,7 @@ Cottbus,2026-12-21,0.95
 Cottbus,2026-12-22,0.95
 Cottbus,2026-12-23,0.95
 Cottbus,2026-12-24,1.0
-Kaiserslautern,2026-12-09,0.95
+Kaiserslautern,2026-12-09,1.0
 Kaiserslautern,2026-12-10,0.95
 Kaiserslautern,2026-12-11,1.0
 Kaiserslautern,2026-12-12,1.0
@@ -2176,7 +2208,7 @@ Wolfsburg,2026-12-22,0.95
 Wolfsburg,2026-12-23,0.95
 Wolfsburg,2026-12-24,1.0
 Nürnberg,2026-12-09,0.95
-Nürnberg,2026-12-10,0.95
+Nürnberg,2026-12-10,0.9
 Nürnberg,2026-12-11,0.95
 Nürnberg,2026-12-12,1.0
 Nürnberg,2026-12-13,0.95
@@ -2191,8 +2223,8 @@ Nürnberg,2026-12-21,0.95
 Nürnberg,2026-12-22,0.95
 Nürnberg,2026-12-23,1.0
 Nürnberg,2026-12-24,1.0
-Hannover,2026-12-09,0.95
-Hannover,2026-12-10,0.95
+Hannover,2026-12-09,0.9
+Hannover,2026-12-10,0.9
 Hannover,2026-12-11,0.95
 Hannover,2026-12-12,1.0
 Hannover,2026-12-13,0.9
@@ -2240,7 +2272,7 @@ Braunschweig,2026-12-22,0.95
 Braunschweig,2026-12-23,0.95
 Braunschweig,2026-12-24,1.0
 Fürth,2026-12-09,0.95
-Fürth,2026-12-10,0.95
+Fürth,2026-12-10,0.9
 Fürth,2026-12-11,0.95
 Fürth,2026-12-12,1.0
 Fürth,2026-12-13,0.95
@@ -2255,7 +2287,23 @@ Fürth,2026-12-21,1.0
 Fürth,2026-12-22,0.95
 Fürth,2026-12-23,1.0
 Fürth,2026-12-24,1.0
-Karlsruhe,2026-12-09,0.95
+Darmstadt,2026-12-09,0.95
+Darmstadt,2026-12-10,0.95
+Darmstadt,2026-12-11,1.0
+Darmstadt,2026-12-12,1.0
+Darmstadt,2026-12-13,0.95
+Darmstadt,2026-12-14,0.95
+Darmstadt,2026-12-15,0.95
+Darmstadt,2026-12-16,1.0
+Darmstadt,2026-12-17,0.9
+Darmstadt,2026-12-18,0.95
+Darmstadt,2026-12-19,0.95
+Darmstadt,2026-12-20,0.95
+Darmstadt,2026-12-21,1.0
+Darmstadt,2026-12-22,0.95
+Darmstadt,2026-12-23,1.0
+Darmstadt,2026-12-24,1.0
+Karlsruhe,2026-12-09,1.0
 Karlsruhe,2026-12-10,0.9
 Karlsruhe,2026-12-11,0.95
 Karlsruhe,2026-12-12,1.0
@@ -2319,7 +2367,7 @@ Dresden,2026-12-21,1.0
 Dresden,2026-12-22,0.95
 Dresden,2026-12-23,1.0
 Dresden,2026-12-24,1.0
-Holstein Kiel,2026-12-09,0.9
+Holstein Kiel,2026-12-09,0.95
 Holstein Kiel,2026-12-10,0.95
 Holstein Kiel,2026-12-11,1.0
 Holstein Kiel,2026-12-12,0.97
@@ -2335,7 +2383,7 @@ Holstein Kiel,2026-12-21,0.95
 Holstein Kiel,2026-12-22,0.9
 Holstein Kiel,2026-12-23,0.95
 Holstein Kiel,2026-12-24,1.0
-Magdeburg,2026-12-09,0.95
+Magdeburg,2026-12-09,0.9
 Magdeburg,2026-12-10,0.95
 Magdeburg,2026-12-11,0.95
 Magdeburg,2026-12-12,1.0
@@ -2465,10 +2513,10 @@ Dijon,2026-12-23,1.0
 Dijon,2026-12-24,1.0
 Clermont,2026-12-09,1.0
 Clermont,2026-12-10,1.0
-Clermont,2026-12-11,1.0
+Clermont,2026-12-11,0.95
 Clermont,2026-12-12,1.0
 Clermont,2026-12-13,1.0
-Clermont,2026-12-14,0.95
+Clermont,2026-12-14,1.0
 Clermont,2026-12-15,1.0
 Clermont,2026-12-16,0.95
 Clermont,2026-12-17,1.0
@@ -2512,7 +2560,7 @@ Laval,2026-12-22,1.0
 Laval,2026-12-23,1.0
 Laval,2026-12-24,1.0
 Nancy,2026-12-09,0.95
-Nancy,2026-12-10,0.95
+Nancy,2026-12-10,0.9
 Nancy,2026-12-11,1.0
 Nancy,2026-12-12,1.0
 Nancy,2026-12-13,0.95
@@ -2545,7 +2593,7 @@ Grenoble,2026-12-23,0.9
 Grenoble,2026-12-24,1.0
 Rodez,2026-12-09,1.0
 Rodez,2026-12-10,1.0
-Rodez,2026-12-11,0.95
+Rodez,2026-12-11,1.0
 Rodez,2026-12-12,1.0
 Rodez,2026-12-13,1.0
 Rodez,2026-12-14,1.0
@@ -2559,22 +2607,22 @@ Rodez,2026-12-21,0.9
 Rodez,2026-12-22,0.95
 Rodez,2026-12-23,0.9
 Rodez,2026-12-24,1.0
-Dunkerque,2026-12-09,1.0
-Dunkerque,2026-12-10,1.0
-Dunkerque,2026-12-11,1.0
-Dunkerque,2026-12-12,1.0
-Dunkerque,2026-12-13,1.0
-Dunkerque,2026-12-14,1.0
-Dunkerque,2026-12-15,1.0
-Dunkerque,2026-12-16,1.0
-Dunkerque,2026-12-17,1.0
-Dunkerque,2026-12-18,0.95
-Dunkerque,2026-12-19,0.95
-Dunkerque,2026-12-20,0.95
-Dunkerque,2026-12-21,1.0
-Dunkerque,2026-12-22,0.95
-Dunkerque,2026-12-23,1.0
-Dunkerque,2026-12-24,1.0
+Boulogne,2026-12-09,1.0
+Boulogne,2026-12-10,1.0
+Boulogne,2026-12-11,1.0
+Boulogne,2026-12-12,1.0
+Boulogne,2026-12-13,1.0
+Boulogne,2026-12-14,1.0
+Boulogne,2026-12-15,1.0
+Boulogne,2026-12-16,0.95
+Boulogne,2026-12-17,0.95
+Boulogne,2026-12-18,0.9
+Boulogne,2026-12-19,0.95
+Boulogne,2026-12-20,0.95
+Boulogne,2026-12-21,1.0
+Boulogne,2026-12-22,0.95
+Boulogne,2026-12-23,1.0
+Boulogne,2026-12-24,1.0
 Pau,2026-12-09,1.0
 Pau,2026-12-10,1.0
 Pau,2026-12-11,0.95
@@ -2640,7 +2688,7 @@ Amsterdam,2026-12-22,0.95
 Amsterdam,2026-12-23,1.0
 Amsterdam,2026-12-24,1.0
 Alkmaar,2026-12-09,0.95
-Alkmaar,2026-12-10,0.9
+Alkmaar,2026-12-10,0.95
 Alkmaar,2026-12-11,1.0
 Alkmaar,2026-12-12,1.0
 Alkmaar,2026-12-13,0.95
@@ -2673,8 +2721,8 @@ Rotterdam,2026-12-23,1.0
 Rotterdam,2026-12-24,1.0
 Sittard,2026-12-09,0.95
 Sittard,2026-12-10,0.95
-Sittard,2026-12-11,1.0
-Sittard,2026-12-12,1.0
+Sittard,2026-12-11,0.95
+Sittard,2026-12-12,0.95
 Sittard,2026-12-13,1.0
 Sittard,2026-12-14,0.95
 Sittard,2026-12-15,0.95
@@ -2704,11 +2752,11 @@ Groningen,2026-12-22,0.95
 Groningen,2026-12-23,1.0
 Groningen,2026-12-24,1.0
 Heerenveen,2026-12-09,0.95
-Heerenveen,2026-12-10,0.9
-Heerenveen,2026-12-11,0.95
+Heerenveen,2026-12-10,0.95
+Heerenveen,2026-12-11,1.0
 Heerenveen,2026-12-12,1.0
 Heerenveen,2026-12-13,0.95
-Heerenveen,2026-12-14,1.0
+Heerenveen,2026-12-14,0.95
 Heerenveen,2026-12-15,1.0
 Heerenveen,2026-12-16,1.0
 Heerenveen,2026-12-17,1.0
@@ -2720,8 +2768,8 @@ Heerenveen,2026-12-22,0.95
 Heerenveen,2026-12-23,1.0
 Heerenveen,2026-12-24,1.0
 Nijmegen,2026-12-09,0.95
-Nijmegen,2026-12-10,0.9
-Nijmegen,2026-12-11,0.95
+Nijmegen,2026-12-10,0.95
+Nijmegen,2026-12-11,1.0
 Nijmegen,2026-12-12,1.0
 Nijmegen,2026-12-13,0.95
 Nijmegen,2026-12-14,0.95
@@ -2735,7 +2783,7 @@ Nijmegen,2026-12-21,0.95
 Nijmegen,2026-12-22,0.95
 Nijmegen,2026-12-23,1.0
 Nijmegen,2026-12-24,1.0
-Eindhoven,2026-12-09,1.0
+Eindhoven,2026-12-09,0.95
 Eindhoven,2026-12-10,0.9
 Eindhoven,2026-12-11,1.0
 Eindhoven,2026-12-12,1.0
@@ -2752,8 +2800,8 @@ Eindhoven,2026-12-22,0.95
 Eindhoven,2026-12-23,1.0
 Eindhoven,2026-12-24,1.0
 Enschede,2026-12-09,0.95
-Enschede,2026-12-10,0.9
-Enschede,2026-12-11,1.0
+Enschede,2026-12-10,0.95
+Enschede,2026-12-11,0.95
 Enschede,2026-12-12,1.0
 Enschede,2026-12-13,0.95
 Enschede,2026-12-14,0.95
@@ -2767,7 +2815,7 @@ Enschede,2026-12-21,1.0
 Enschede,2026-12-22,0.95
 Enschede,2026-12-23,1.0
 Enschede,2026-12-24,1.0
-Utrecht,2026-12-09,0.95
+Utrecht,2026-12-09,1.0
 Utrecht,2026-12-10,0.95
 Utrecht,2026-12-11,1.0
 Utrecht,2026-12-12,1.0
@@ -2783,7 +2831,7 @@ Utrecht,2026-12-21,0.95
 Utrecht,2026-12-22,0.95
 Utrecht,2026-12-23,1.0
 Utrecht,2026-12-24,1.0
-Tilburg,2026-12-09,1.0
+Tilburg,2026-12-09,0.95
 Tilburg,2026-12-10,0.95
 Tilburg,2026-12-11,1.0
 Tilburg,2026-12-12,1.0
@@ -2800,11 +2848,11 @@ Tilburg,2026-12-22,0.95
 Tilburg,2026-12-23,1.0
 Tilburg,2026-12-24,1.0
 Zwolle,2026-12-09,0.95
-Zwolle,2026-12-10,0.95
-Zwolle,2026-12-11,1.0
+Zwolle,2026-12-10,0.9
+Zwolle,2026-12-11,0.95
 Zwolle,2026-12-12,1.0
 Zwolle,2026-12-13,0.95
-Zwolle,2026-12-14,1.0
+Zwolle,2026-12-14,0.95
 Zwolle,2026-12-15,1.0
 Zwolle,2026-12-16,1.0
 Zwolle,2026-12-17,1.0
@@ -2817,8 +2865,8 @@ Zwolle,2026-12-23,1.0
 Zwolle,2026-12-24,1.0
 Den Haag,2026-12-09,0.95
 Den Haag,2026-12-10,0.95
-Den Haag,2026-12-11,0.95
-Den Haag,2026-12-12,1.0
+Den Haag,2026-12-11,1.0
+Den Haag,2026-12-12,0.95
 Den Haag,2026-12-13,0.95
 Den Haag,2026-12-14,0.95
 Den Haag,2026-12-15,1.0
@@ -2836,7 +2884,7 @@ Deventer,2026-12-10,0.95
 Deventer,2026-12-11,0.95
 Deventer,2026-12-12,1.0
 Deventer,2026-12-13,0.95
-Deventer,2026-12-14,1.0
+Deventer,2026-12-14,0.95
 Deventer,2026-12-15,1.0
 Deventer,2026-12-16,1.0
 Deventer,2026-12-17,1.0
@@ -2852,7 +2900,7 @@ Velsen-Zuid,2026-12-10,0.95
 Velsen-Zuid,2026-12-11,1.0
 Velsen-Zuid,2026-12-12,1.0
 Velsen-Zuid,2026-12-13,0.95
-Velsen-Zuid,2026-12-14,1.0
+Velsen-Zuid,2026-12-14,0.9
 Velsen-Zuid,2026-12-15,0.95
 Velsen-Zuid,2026-12-16,0.95
 Velsen-Zuid,2026-12-17,1.0
@@ -2865,10 +2913,10 @@ Velsen-Zuid,2026-12-23,1.0
 Velsen-Zuid,2026-12-24,1.0
 Leeuwarden,2026-12-09,0.95
 Leeuwarden,2026-12-10,0.9
-Leeuwarden,2026-12-11,1.0
+Leeuwarden,2026-12-11,0.95
 Leeuwarden,2026-12-12,1.0
 Leeuwarden,2026-12-13,0.95
-Leeuwarden,2026-12-14,1.0
+Leeuwarden,2026-12-14,0.95
 Leeuwarden,2026-12-15,1.0
 Leeuwarden,2026-12-16,1.0
 Leeuwarden,2026-12-17,1.0
@@ -2927,6 +2975,22 @@ Lisbon,2026-12-21,1.0
 Lisbon,2026-12-22,1.0
 Lisbon,2026-12-23,1.0
 Lisbon,2026-12-24,1.0
+Braga,2026-12-09,1.0
+Braga,2026-12-10,1.0
+Braga,2026-12-11,1.0
+Braga,2026-12-12,1.0
+Braga,2026-12-13,1.0
+Braga,2026-12-14,1.0
+Braga,2026-12-15,1.0
+Braga,2026-12-16,1.0
+Braga,2026-12-17,1.0
+Braga,2026-12-18,0.95
+Braga,2026-12-19,0.95
+Braga,2026-12-20,1.0
+Braga,2026-12-21,1.0
+Braga,2026-12-22,1.0
+Braga,2026-12-23,1.0
+Braga,2026-12-24,1.0
 Moreira de Conegos,2026-12-09,1.0
 Moreira de Conegos,2026-12-10,1.0
 Moreira de Conegos,2026-12-11,1.0
@@ -2995,7 +3059,7 @@ Ponta Delgada,2026-12-09,1.0
 Ponta Delgada,2026-12-10,1.0
 Ponta Delgada,2026-12-11,1.0
 Ponta Delgada,2026-12-12,0.9
-Ponta Delgada,2026-12-13,1.0
+Ponta Delgada,2026-12-13,0.95
 Ponta Delgada,2026-12-14,1.0
 Ponta Delgada,2026-12-15,1.0
 Ponta Delgada,2026-12-16,0.95
@@ -3103,22 +3167,6 @@ Amadora,2026-12-21,1.0
 Amadora,2026-12-22,1.0
 Amadora,2026-12-23,1.0
 Amadora,2026-12-24,1.0
-Alverca do Ribatejo,2026-12-09,1.0
-Alverca do Ribatejo,2026-12-10,1.0
-Alverca do Ribatejo,2026-12-11,1.0
-Alverca do Ribatejo,2026-12-12,1.0
-Alverca do Ribatejo,2026-12-13,1.0
-Alverca do Ribatejo,2026-12-14,1.0
-Alverca do Ribatejo,2026-12-15,1.0
-Alverca do Ribatejo,2026-12-16,1.0
-Alverca do Ribatejo,2026-12-17,1.0
-Alverca do Ribatejo,2026-12-18,1.0
-Alverca do Ribatejo,2026-12-19,1.0
-Alverca do Ribatejo,2026-12-20,1.0
-Alverca do Ribatejo,2026-12-21,1.0
-Alverca do Ribatejo,2026-12-22,1.0
-Alverca do Ribatejo,2026-12-23,1.0
-Alverca do Ribatejo,2026-12-24,1.0
 Istanbul,2026-12-09,1.0
 Istanbul,2026-12-10,0.95
 Istanbul,2026-12-11,0.95
@@ -3247,6 +3295,22 @@ Antalya,2026-12-21,1.0
 Antalya,2026-12-22,0.95
 Antalya,2026-12-23,1.0
 Antalya,2026-12-24,1.0
+Samsun,2026-12-09,0.97
+Samsun,2026-12-10,0.97
+Samsun,2026-12-11,1.0
+Samsun,2026-12-12,1.0
+Samsun,2026-12-13,0.9
+Samsun,2026-12-14,1.0
+Samsun,2026-12-15,0.97
+Samsun,2026-12-16,1.0
+Samsun,2026-12-17,0.95
+Samsun,2026-12-18,0.97
+Samsun,2026-12-19,0.97
+Samsun,2026-12-20,1.0
+Samsun,2026-12-21,0.95
+Samsun,2026-12-22,0.9
+Samsun,2026-12-23,0.9215
+Samsun,2026-12-24,1.0
 Erzurum,2026-12-09,0.97
 Erzurum,2026-12-10,0.97
 Erzurum,2026-12-11,0.97
@@ -3328,7 +3392,7 @@ Shakhtar Donetsk,2026-12-22,0.9215
 Shakhtar Donetsk,2026-12-23,0.873
 Shakhtar Donetsk,2026-12-24,1.0
 Slavia Prague,2026-12-09,0.95
-Slavia Prague,2026-12-10,0.95
+Slavia Prague,2026-12-10,1.0
 Slavia Prague,2026-12-11,1.0
 Slavia Prague,2026-12-12,1.0
 Slavia Prague,2026-12-13,0.95
@@ -3377,8 +3441,8 @@ Slovan Bratislava,2026-12-23,1.0
 Slovan Bratislava,2026-12-24,1.0
 Brugge,2026-12-09,0.95
 Brugge,2026-12-10,0.95
-Brugge,2026-12-11,0.95
-Brugge,2026-12-12,0.95
+Brugge,2026-12-11,1.0
+Brugge,2026-12-12,1.0
 Brugge,2026-12-13,1.0
 Brugge,2026-12-14,0.95
 Brugge,2026-12-15,1.0
@@ -3456,7 +3520,7 @@ Glasgow,2026-12-22,0.9
 Glasgow,2026-12-23,1.0
 Glasgow,2026-12-24,1.0
 Praha,2026-12-09,0.95
-Praha,2026-12-10,0.95
+Praha,2026-12-10,1.0
 Praha,2026-12-11,1.0
 Praha,2026-12-12,1.0
 Praha,2026-12-13,0.95
@@ -3556,7 +3620,7 @@ Budapest,2026-12-10,1.0
 Budapest,2026-12-11,0.95
 Budapest,2026-12-12,1.0
 Budapest,2026-12-13,1.0
-Budapest,2026-12-14,0.95
+Budapest,2026-12-14,1.0
 Budapest,2026-12-15,0.97
 Budapest,2026-12-16,0.97
 Budapest,2026-12-17,0.97
@@ -3567,7 +3631,7 @@ Budapest,2026-12-21,1.0
 Budapest,2026-12-22,1.0
 Budapest,2026-12-23,1.0
 Budapest,2026-12-24,1.0
-Lillestrøm,2026-12-09,0.97
+Lillestrøm,2026-12-09,0.9215
 Lillestrøm,2026-12-10,0.97
 Lillestrøm,2026-12-11,0.97
 Lillestrøm,2026-12-12,0.97
@@ -3599,6 +3663,22 @@ Crete,2026-12-21,1.0
 Crete,2026-12-22,0.9
 Crete,2026-12-23,1.0
 Crete,2026-12-24,1.0
+Salzburg,2026-12-09,0.95
+Salzburg,2026-12-10,0.95
+Salzburg,2026-12-11,0.9
+Salzburg,2026-12-12,0.95
+Salzburg,2026-12-13,0.95
+Salzburg,2026-12-14,0.9
+Salzburg,2026-12-15,0.9
+Salzburg,2026-12-16,1.0
+Salzburg,2026-12-17,0.95
+Salzburg,2026-12-18,0.95
+Salzburg,2026-12-19,0.95
+Salzburg,2026-12-20,0.95
+Salzburg,2026-12-21,0.95
+Salzburg,2026-12-22,0.95
+Salzburg,2026-12-23,0.9
+Salzburg,2026-12-24,1.0
 Poznan,2026-12-09,0.9215
 Poznan,2026-12-10,0.95
 Poznan,2026-12-11,0.9
@@ -3615,22 +3695,6 @@ Poznan,2026-12-21,1.0
 Poznan,2026-12-22,0.95
 Poznan,2026-12-23,0.95
 Poznan,2026-12-24,1.0
-Ljubljana,2026-12-09,0.97
-Ljubljana,2026-12-10,1.0
-Ljubljana,2026-12-11,1.0
-Ljubljana,2026-12-12,0.97
-Ljubljana,2026-12-13,1.0
-Ljubljana,2026-12-14,1.0
-Ljubljana,2026-12-15,1.0
-Ljubljana,2026-12-16,0.97
-Ljubljana,2026-12-17,0.95
-Ljubljana,2026-12-18,0.9215
-Ljubljana,2026-12-19,0.95
-Ljubljana,2026-12-20,0.95
-Ljubljana,2026-12-21,0.97
-Ljubljana,2026-12-22,0.97
-Ljubljana,2026-12-23,1.0
-Ljubljana,2026-12-24,1.0
 Graz,2026-12-09,0.97
 Graz,2026-12-10,1.0
 Graz,2026-12-11,1.0
@@ -3668,7 +3732,7 @@ Jagiellonia Bialystok,2026-12-10,0.97
 Jagiellonia Bialystok,2026-12-11,0.9
 Jagiellonia Bialystok,2026-12-12,0.9215
 Jagiellonia Bialystok,2026-12-13,0.9215
-Jagiellonia Bialystok,2026-12-14,0.9215
+Jagiellonia Bialystok,2026-12-14,0.97
 Jagiellonia Bialystok,2026-12-15,0.97
 Jagiellonia Bialystok,2026-12-16,0.97
 Jagiellonia Bialystok,2026-12-17,0.97
@@ -3680,7 +3744,7 @@ Jagiellonia Bialystok,2026-12-22,0.97
 Jagiellonia Bialystok,2026-12-23,0.97
 Jagiellonia Bialystok,2026-12-24,1.0
 Viktoria Plzen,2026-12-09,0.95
-Viktoria Plzen,2026-12-10,0.95
+Viktoria Plzen,2026-12-10,1.0
 Viktoria Plzen,2026-12-11,1.0
 Viktoria Plzen,2026-12-12,1.0
 Viktoria Plzen,2026-12-13,0.95
@@ -3777,7 +3841,7 @@ Hajduk Split,2026-12-23,1.0
 Hajduk Split,2026-12-24,1.0
 Herning,2026-12-09,0.9
 Herning,2026-12-10,1.0
-Herning,2026-12-11,1.0
+Herning,2026-12-11,0.95
 Herning,2026-12-12,0.97
 Herning,2026-12-13,0.97
 Herning,2026-12-14,0.97
@@ -3796,7 +3860,7 @@ Bergen,2026-12-10,0.95
 Bergen,2026-12-11,0.97
 Bergen,2026-12-12,0.97
 Bergen,2026-12-13,0.9215
-Bergen,2026-12-14,0.97
+Bergen,2026-12-14,1.0
 Bergen,2026-12-15,0.9
 Bergen,2026-12-16,0.9
 Bergen,2026-12-17,0.9
@@ -3824,7 +3888,7 @@ Copenhagen,2026-12-22,0.95
 Copenhagen,2026-12-23,1.0
 Copenhagen,2026-12-24,1.0
 Sint-Truiden,2026-12-09,0.95
-Sint-Truiden,2026-12-10,0.95
+Sint-Truiden,2026-12-10,0.9
 Sint-Truiden,2026-12-11,1.0
 Sint-Truiden,2026-12-12,1.0
 Sint-Truiden,2026-12-13,1.0
@@ -3840,11 +3904,11 @@ Sint-Truiden,2026-12-22,0.95
 Sint-Truiden,2026-12-23,1.0
 Sint-Truiden,2026-12-24,1.0
 Red Star Belgrade,2026-12-09,1.0
-Red Star Belgrade,2026-12-10,0.95
+Red Star Belgrade,2026-12-10,1.0
 Red Star Belgrade,2026-12-11,0.95
 Red Star Belgrade,2026-12-12,1.0
 Red Star Belgrade,2026-12-13,1.0
-Red Star Belgrade,2026-12-14,0.95
+Red Star Belgrade,2026-12-14,1.0
 Red Star Belgrade,2026-12-15,0.97
 Red Star Belgrade,2026-12-16,0.97
 Red Star Belgrade,2026-12-17,0.97
@@ -3859,7 +3923,7 @@ Kairat Almaty,2026-12-09,0.97
 Kairat Almaty,2026-12-10,0.97
 Kairat Almaty,2026-12-11,0.97
 Kairat Almaty,2026-12-12,0.97
-Kairat Almaty,2026-12-13,0.97
+Kairat Almaty,2026-12-13,0.9215
 Kairat Almaty,2026-12-14,0.97
 Kairat Almaty,2026-12-15,0.97
 Kairat Almaty,2026-12-16,0.97
@@ -3872,7 +3936,7 @@ Kairat Almaty,2026-12-22,0.97
 Kairat Almaty,2026-12-23,0.9215
 Kairat Almaty,2026-12-24,1.0
 Thun,2026-12-09,0.95
-Thun,2026-12-10,0.9
+Thun,2026-12-10,0.95
 Thun,2026-12-11,0.95
 Thun,2026-12-12,1.0
 Thun,2026-12-13,0.95
@@ -3904,9 +3968,9 @@ Farum,2026-12-22,0.95
 Farum,2026-12-23,1.0
 Farum,2026-12-24,1.0
 Ghent,2026-12-09,0.95
-Ghent,2026-12-10,0.9
+Ghent,2026-12-10,0.95
 Ghent,2026-12-11,1.0
-Ghent,2026-12-12,0.95
+Ghent,2026-12-12,1.0
 Ghent,2026-12-13,1.0
 Ghent,2026-12-14,0.95
 Ghent,2026-12-15,1.0
@@ -3935,6 +3999,22 @@ Lugano,2026-12-21,1.0
 Lugano,2026-12-22,1.0
 Lugano,2026-12-23,0.95
 Lugano,2026-12-24,1.0
+Risskov,2026-12-09,0.95
+Risskov,2026-12-10,1.0
+Risskov,2026-12-11,1.0
+Risskov,2026-12-12,0.97
+Risskov,2026-12-13,0.97
+Risskov,2026-12-14,0.97
+Risskov,2026-12-15,0.97
+Risskov,2026-12-16,0.95
+Risskov,2026-12-17,1.0
+Risskov,2026-12-18,1.0
+Risskov,2026-12-19,0.95
+Risskov,2026-12-20,0.95
+Risskov,2026-12-21,1.0
+Risskov,2026-12-22,0.9
+Risskov,2026-12-23,1.0
+Risskov,2026-12-24,1.0
 Jablonec,2026-12-09,0.95
 Jablonec,2026-12-10,0.9
 Jablonec,2026-12-11,0.95
@@ -3985,8 +4065,8 @@ CSKA Sofia,2026-12-23,1.0
 CSKA Sofia,2026-12-24,1.0
 Riga FC,2026-12-09,1.0
 Riga FC,2026-12-10,0.9215
-Riga FC,2026-12-11,0.97
-Riga FC,2026-12-12,0.97
+Riga FC,2026-12-11,1.0
+Riga FC,2026-12-12,0.9215
 Riga FC,2026-12-13,0.97
 Riga FC,2026-12-14,0.97
 Riga FC,2026-12-15,0.97
@@ -4017,8 +4097,8 @@ Iberia 1999,2026-12-23,0.9
 Iberia 1999,2026-12-24,1.0
 Kauno Zalgiris,2026-12-09,1.0
 Kauno Zalgiris,2026-12-10,0.97
-Kauno Zalgiris,2026-12-11,0.95
-Kauno Zalgiris,2026-12-12,0.9215
+Kauno Zalgiris,2026-12-11,0.9
+Kauno Zalgiris,2026-12-12,0.97
 Kauno Zalgiris,2026-12-13,0.97
 Kauno Zalgiris,2026-12-14,0.97
 Kauno Zalgiris,2026-12-15,0.97
