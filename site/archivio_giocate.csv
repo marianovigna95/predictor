@@ -1,6 +1,6 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-11,SINGOLA,Ligue 2,Boulogne - Rodez,U2.5,Under 2.5,61.8,1.91,18.04,1.35,,
-giocata,2026-12-11,RADDOPPIO,Bundesliga + Ligue 2,Hamburg - Schalke 04 [GG GG] + Boulogne - Rodez [U2.5 Under 2.5],GG/U2.5,GG/Under 2.5,33.4,3.09,3.27,0.0,,
+giocata,2026-12-11,SINGOLA,Ligue 2,Guingamp - Dijon,O2.5,Over 2.5,55.6,2.15,19.54,0.96,,
+giocata,2026-12-11,RADDOPPIO,Bundesliga + Ligue 1,Hamburg - Schalke 04 [GG GG] + Auxerre - Toulouse [GG GG],GG/GG,GG/GG,36.7,2.74,0.58,0.0,,
 giocata,2026-12-12,SINGOLA,Serie B,Cesena - Palermo,O2.5,Over 2.5,56.6,2.14,21.12,1.63,,
 giocata,2026-12-12,RADDOPPIO,Championship + Ligue 1,Nice - Lens [GG GG] + QPR - Watford [1X2 1],GG/1X2,GG/1,42.2,2.4,1.39,0.0,,
 giocata,2026-12-13,SINGOLA,Serie B,Modena - Catanzaro,1X2,1,75.6,1.51,14.16,2.84,,
