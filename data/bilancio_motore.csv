@@ -173,7 +173,20 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-05,Friendlies,England - Ukraine,O/U 2.5,Under 2.5,52.7,2.6,,,n.d.,,0
 2026-12-06,LaLiga,Villarreal - Sociedad,GG/NG,GG,57.4,3.2,,,n.d.,,0
 2026-12-08,Championship,QPR - Wolves,GG/NG,GG,59.1,0.7,,,n.d.,,0
-2026-12-10,Conference League,Egnatia - FK Kauno Žalgiris,1X2,1,51.7,0.7,,,n.d.,,0
-2026-12-10,Conference League,Heart of Midlothian - Borac Banja Luka,GG/NG,GG,54.3,0.5,,,n.d.,,0
-2026-12-10,Europa League,Levski Sofia - Lillestrøm,O/U 2.5,Under 2.5,54.4,2.2,,,n.d.,,0
+2026-12-10,Conference League,Egnatia - FK Kauno Žalgiris,1X2,1,51.7,0.7,3,1,3-1,1,1
+2026-12-10,Conference League,Heart of Midlothian - Borac Banja Luka,GG/NG,GG,54.3,0.5,1,0,1-0,0,1
+2026-12-10,Europa League,Levski Sofia - Lillestrøm,O/U 2.5,Under 2.5,54.4,2.2,3,3,3-3,0,1
 2026-12-10,Friendlies,Peru - Panama,1X2,1,56.4,0.5,,,n.d.,,0
+2026-12-11,Primeira Liga,Academico Viseu - Arouca,GG/NG,GG,56.6,5.1,,,n.d.,,0
+2026-12-11,Ligue 1,Auxerre - Toulouse,O/U 2.5,Over 2.5,68.6,2.9,,,n.d.,,0
+2026-12-11,Bundesliga 2,Bielefeld - Kaiserslautern,O/U 2.5,Under 2.5,52.5,0.2,,,n.d.,,0
+2026-12-11,Championship,Bolton Wanderers - Wrexham,GG/NG,GG,55.9,4.1,,,n.d.,,0
+2026-12-11,Ligue 2,Boulogne - Rodez,O/U 2.5,Under 2.5,61.8,8.0,,,n.d.,,0
+2026-12-11,Süper Lig,Corum - Amedspor,O/U 2.5,Over 2.5,55.5,0.1,,,n.d.,,0
+2026-12-11,Ligue 2,Guingamp - Dijon,GG/NG,GG,59.4,3.8,,,n.d.,,0
+2026-12-11,Bundesliga,Hamburg - Schalke 04,GG/NG,GG,63.9,2.7,,,n.d.,,0
+2026-12-11,Ligue 2,Laval - Dunkerque,GG/NG,GG,52.8,0.8,,,n.d.,,0
+2026-12-11,Bundesliga 2,Magdeburg - Nurnberg,GG/NG,GG,58.2,4.5,,,n.d.,,0
+2026-12-11,Ligue 2,Nancy - Clermont,O/U 2.5,Under 2.5,60.7,5.4,,,n.d.,,0
+2026-12-11,Ligue 2,Nantes - Annecy,O/U 2.5,Under 2.5,59.9,7.1,,,n.d.,,0
+2026-12-11,Serie A,Udinese - Frosinone,GG/NG,GG,65.0,0.7,,,n.d.,,0
