@@ -1,13 +1,14 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-11,SINGOLA,Ligue 2,Nantes - Annecy,U2.5,Under 2.5,59.9,2.0,19.8,1.48,,
-giocata,2026-12-11,RADDOPPIO,Bundesliga + Ligue 1,Hamburg - Schalke 04 [GG GG] + Auxerre - Toulouse [GG GG],GG/GG,GG/GG,36.7,2.81,3.07,0.0,,
-giocata,2026-12-12,SINGOLA,Championship,Preston North End - Middlesbrough,GG,GG,67.5,1.73,16.78,2.16,,
-giocata,2026-12-12,RADDOPPIO,Championship,Preston North End - Middlesbrough [1X2 2] + QPR - Watford [1X2 1],1X2/1X2,2/1,43.9,2.31,1.44,0.0,,
+giocata,2026-12-12,SINGOLA,Serie B,Cesena - Palermo,O2.5,Over 2.5,56.6,2.14,21.12,1.63,,
+giocata,2026-12-12,RADDOPPIO,Championship,Preston North End - Middlesbrough [1X2 2] + QPR - Watford [1X2 1],1X2/1X2,2/1,43.8,2.34,2.62,0.0,,
 giocata,2026-12-13,SINGOLA,LaLiga 2,Córdoba - Castellón,NG,NG,45.5,2.8,27.4,1.31,,
-giocata,2026-12-13,RADDOPPIO,Eredivisie + Serie B,Modena - Catanzaro [1X2 1] + Groningen - Feyenoord [GG GG],1X2/GG,1/GG,53.8,2.1,13.05,0.92,,
-giocata,2026-12-14,SINGOLA,Serie A,Juventus - Monza,NG,NG,54.8,2.0,9.6,0.0,,
-giocata,2026-12-17,SINGOLA,Conference League,Ajax - Getafe,1X2,1,60.9,1.7,3.53,0.0,,
+giocata,2026-12-13,RADDOPPIO,Eredivisie + Serie B,Modena - Catanzaro [1X2 1] + Groningen - Feyenoord [GG GG],1X2/GG,1/GG,53.8,2.09,12.24,0.77,,
+giocata,2026-12-14,SINGOLA,Ligue 2,Sochaux - Montpellier,GG,GG,57.1,1.8,2.78,0.0,,
+giocata,2026-12-17,SINGOLA,Conference League,Lugano - St.Truiden,1X2,1,53.3,2.25,19.92,0.81,,
+giocata,2026-12-17,RADDOPPIO,Conference League,Pafos FC - Heart of Midlothian [GG GG] + Lugano - St.Truiden [1X2 1],GG/1X2,GG/1,28.4,3.53,0.16,0.0,,
 giocata,2026-12-18,SINGOLA,Eredivisie,Telstar - Willem II,GG,GG,68.8,1.55,6.64,0.0,,
+giocata,2026-12-19,SINGOLA,Serie A,Roma - Juventus,O2.5,Over 2.5,54.9,2.21,21.33,1.19,,
+giocata,2026-12-19,RADDOPPIO,Bundesliga + Serie A,Roma - Juventus [O2.5 Over 2.5] + Elversberg - Hamburg [GG GG],O2.5/GG,Over 2.5/GG,30.4,3.47,5.32,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
