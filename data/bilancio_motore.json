@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T07:14:45",
+ "aggiornato": "2026-12-13T09:26:43",
  "pronostici_totali": 243,
  "partite_distinte": 243,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
@@ -341,13 +341,13 @@
  "clv": {
   "disponibile": true,
   "casi": 259,
-  "clv_medio_pp": -0.3,
+  "clv_medio_pp": -0.29,
   "clv_ic95": [
    -0.59,
    0.03
   ],
   "quota_scesa_pct": 20.1,
-  "n_rilevazioni_medie": 14.88,
+  "n_rilevazioni_medie": 15.17,
   "dal": "2026-12-05",
   "al": "2026-12-20",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
