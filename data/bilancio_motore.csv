@@ -183,62 +183,6 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-06,LaLiga,Villarreal - Sociedad,GG/NG,GG,57.4,3.2,,,n.d.,,0
 2026-12-08,Championship,QPR - Wolves,GG/NG,GG,59.1,0.7,,,n.d.,,0
 2026-12-10,Friendlies,Peru - Panama,1X2,1,56.4,0.5,,,n.d.,,0
-2026-12-13,Eredivisie,AZ Alkmaar - Nijmegen,GG/NG,GG,60.4,3.5,,,n.d.,,0
-2026-12-13,Eredivisie,Ajax - Cambuur,GG/NG,GG,62.1,3.0,,,n.d.,,0
-2026-12-13,LaLiga 2,Almería - Albacete,1X2,1,55.4,2.3,,,n.d.,,0
-2026-12-13,Premier League,Arsenal - Bournemouth,O/U 2.5,Under 2.5,55.0,0.4,,,n.d.,,0
-2026-12-13,LaLiga,Ath Madrid - Valencia,1X2,1,60.6,7.9,,,n.d.,,0
-2026-12-13,Serie B,Avellino - Empoli,1X2,1,76.3,21.9,,,n.d.,,0
-2026-12-13,LaLiga,Betis - Santander,GG/NG,GG,60.8,2.1,,,n.d.,,0
-2026-12-13,Bundesliga 2,Bochum - Heidenheim,GG/NG,GG,58.0,4.0,,,n.d.,,0
-2026-12-13,Premier League,Brighton - Everton,GG/NG,GG,61.6,0.6,,,n.d.,,0
-2026-12-13,Primeira Liga,Casa Pia - Nacional,O/U 2.5,Under 2.5,59.3,7.5,,,n.d.,,0
-2026-12-13,Premier League,Coventry - Aston Villa,GG/NG,GG,55.4,5.1,,,n.d.,,0
-2026-12-13,Serie B,Cremonese - Carrarese,GG/NG,GG,51.6,0.6,,,n.d.,,0
-2026-12-13,Premier League,Crystal Palace - Man United,GG/NG,GG,66.1,1.0,,,n.d.,,0
-2026-12-13,LaLiga 2,Cádiz - Sabadell,GG/NG,GG,54.0,3.2,,,n.d.,,0
-2026-12-13,LaLiga 2,Córdoba - Castellón,GG/NG,GG,54.5,4.3,,,n.d.,,0
-2026-12-13,LaLiga 2,Eibar - Sp Gijon,1X2,1,55.9,0.5,,,n.d.,,0
-2026-12-13,LaLiga,Elche - Sevilla,GG/NG,GG,57.6,4.4,,,n.d.,,0
-2026-12-13,LaLiga 2,Eldense - FC Andorra,GG/NG,GG,53.4,2.4,,,n.d.,,0
-2026-12-13,LaLiga,Espanol - Celta,O/U 2.5,Under 2.5,57.3,6.3,,,n.d.,,0
-2026-12-13,Süper Lig,Fenerbahce - Trabzonspor,O/U 2.5,Over 2.5,65.6,2.3,,,n.d.,,0
-2026-12-13,Süper Lig,Goztep - Konyaspor,1X2,1,68.7,0.2,,,n.d.,,0
-2026-12-13,LaLiga 2,Granada - Girona,1X2,1,60.9,1.2,,,n.d.,,0
-2026-12-13,Bundesliga 2,Greuther Furth - Wolfsburg,GG/NG,GG,63.8,2.8,,,n.d.,,0
-2026-12-13,Eredivisie,Groningen - Feyenoord,O/U 2.5,Over 2.5,78.8,1.4,,,n.d.,,0
-2026-12-13,Primeira Liga,Guimaraes - Alverca,O/U 2.5,Over 2.5,50.8,0.0,,,n.d.,,0
-2026-12-13,Bundesliga,Hoffenheim - Bayern Munich,O/U 2.5,Over 2.5,72.7,0.0,,,n.d.,,0
-2026-12-13,Serie A,Inter - Torino,1X2,1,63.3,11.8,,,n.d.,,0
-2026-12-13,Süper Lig,Kocaelispor - Genclerbirligi,O/U 2.5,Under 2.5,58.0,2.0,,,n.d.,,0
-2026-12-13,LaLiga,La Coruna - Ath Bilbao,O/U 2.5,Under 2.5,54.7,3.1,,,n.d.,,0
-2026-12-13,LaLiga 2,Las Palmas - Celta B,O/U 2.5,Under 2.5,54.2,2.3,,,n.d.,,0
-2026-12-13,Serie A,Lazio - Roma,O/U 2.5,Under 2.5,62.2,8.0,,,n.d.,,0
-2026-12-13,LaLiga 2,Leganés - AD Ceuta FC,GG/NG,GG,54.5,4.3,,,n.d.,,0
-2026-12-13,LaLiga,Levante - Alaves,O/U 2.5,Over 2.5,68.0,1.5,,,n.d.,,0
-2026-12-13,Championship,Lincoln City - Norwich City,GG/NG,GG,56.5,4.5,,,n.d.,,0
-2026-12-13,Ligue 1,Lorient - Lille,O/U 2.5,Under 2.5,55.3,4.0,,,n.d.,,0
-2026-12-13,Ligue 1,Lyon - Marseille,GG/NG,GG,61.7,0.5,,,n.d.,,0
-2026-12-13,Bundesliga,Mainz - Freiburg,GG/NG,GG,64.2,2.6,,,n.d.,,0
-2026-12-13,LaLiga,Malaga - Barcelona,O/U 2.5,Over 2.5,74.7,2.6,,,n.d.,,0
-2026-12-13,LaLiga 2,Mallorca - Burgos CF,1X2,1,70.6,17.8,,,n.d.,,0
-2026-12-13,Serie B,Modena - Catanzaro,1X2,1,75.6,15.9,,,n.d.,,0
-2026-12-13,Primeira Liga,Moreirense - Famalicao,GG/NG,GG,54.2,2.5,,,n.d.,,0
-2026-12-13,Serie A,Napoli - Milan,O/U 2.5,Under 2.5,57.1,7.0,,,n.d.,,0
-2026-12-13,Bundesliga 2,Osnabruck - St Pauli,GG/NG,GG,63.0,0.8,,,n.d.,,0
-2026-12-13,Eredivisie,PSV Eindhoven - Telstar,1X2,1,58.7,0.2,,,n.d.,,0
-2026-12-13,Serie A,Parma - Fiorentina,GG/NG,GG,55.2,3.4,,,n.d.,,0
-2026-12-13,Primeira Liga,Porto - Estrela,1X2,1,61.7,8.1,,,n.d.,,0
-2026-12-13,LaLiga,Real Madrid - Osasuna,1X2,1,62.4,5.8,,,n.d.,,0
-2026-12-13,LaLiga 2,Real Oviedo - Real Sociedad B,GG/NG,GG,54.5,4.3,,,n.d.,,0
-2026-12-13,LaLiga 2,Real Valladolid - Tenerife,O/U 2.5,Under 2.5,57.9,3.9,,,n.d.,,0
-2026-12-13,Ligue 1,Rennes - Monaco,O/U 2.5,Over 2.5,71.1,8.7,,,n.d.,,0
-2026-12-13,Süper Lig,Rizespor - Buyuksehyr,GG/NG,GG,53.5,3.3,,,n.d.,,0
-2026-12-13,LaLiga,Sociedad - Getafe,1X2,1,60.7,9.1,,,n.d.,,0
-2026-12-13,Serie B,Sudtirol - Verona,GG/NG,GG,56.1,3.8,,,n.d.,,0
-2026-12-13,Premier League,Sunderland - Nott'm Forest,GG/NG,GG,67.6,1.4,,,n.d.,,0
-2026-12-13,Friendlies,United States - Jamaica,GG/NG,GG,52.7,2.0,,,n.d.,,0
-2026-12-13,LaLiga,Villarreal - Vallecano,GG/NG,GG,57.2,3.2,,,n.d.,,0
-2026-12-13,Serie B,Virtus Entella - Arezzo,O/U 2.5,Under 2.5,67.1,8.5,,,n.d.,,0
-2026-12-13,Bundesliga,Werder Bremen - Leverkusen,GG/NG,GG,61.4,0.3,,,n.d.,,0
-2026-12-13,Eredivisie,Willem II - Den Haag,GG/NG,GG,59.5,1.3,,,n.d.,,0
+2026-12-13,Süper Lig,Kocaelispor - Genclerbirligi,1X2,1,56.5,1.9,2,1,2-1,1,1
+2026-12-13,Eredivisie,PSV Eindhoven - Telstar,O/U 2.5,Over 2.5,62.0,1.1,4,1,4-1,1,1
+2026-12-13,Bundesliga,Werder Bremen - Leverkusen,GG/NG,GG,61.4,0.3,0,3,0-3,0,1
