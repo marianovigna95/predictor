@@ -177,12 +177,18 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-12,Championship,Portsmouth - Birmingham City,O/U 2.5,Under 2.5,53.8,1.9,0.0,1.0,0-1,1.0,1
 2026-12-12,Championship,Sheffield United - Burnley,O/U 2.5,Under 2.5,54.7,2.8,3.0,0.0,3-0,0.0,1
 2026-12-12,Ligue 1,Brest - Troyes,O/U 2.5,Over 2.5,60.4,1.4,0.0,1.0,0-1,0.0,1
+2026-12-13,Süper Lig,Kocaelispor - Genclerbirligi,1X2,1,56.5,1.9,2.0,1.0,2-1,1.0,1
+2026-12-13,Eredivisie,PSV Eindhoven - Telstar,O/U 2.5,Over 2.5,62.0,1.1,4.0,1.0,4-1,1.0,1
+2026-12-13,Bundesliga,Werder Bremen - Leverkusen,GG/NG,GG,61.4,0.3,0.0,3.0,0-3,0.0,1
 2026-11-29,LaLiga 2,Real Valladolid - Real Sociedad B,O/U 2.5,Under 2.5,53.6,1.6,,,n.d.,,0
 2026-12-02,Premier League,Newcastle - Man United,GG/NG,GG,58.9,4.6,,,n.d.,,0
 2026-12-05,Friendlies,England - Ukraine,O/U 2.5,Under 2.5,52.7,2.6,,,n.d.,,0
 2026-12-06,LaLiga,Villarreal - Sociedad,GG/NG,GG,57.4,3.2,,,n.d.,,0
 2026-12-08,Championship,QPR - Wolves,GG/NG,GG,59.1,0.7,,,n.d.,,0
 2026-12-10,Friendlies,Peru - Panama,1X2,1,56.4,0.5,,,n.d.,,0
-2026-12-13,Süper Lig,Kocaelispor - Genclerbirligi,1X2,1,56.5,1.9,2,1,2-1,1,1
-2026-12-13,Eredivisie,PSV Eindhoven - Telstar,O/U 2.5,Over 2.5,62.0,1.1,4,1,4-1,1,1
-2026-12-13,Bundesliga,Werder Bremen - Leverkusen,GG/NG,GG,61.4,0.3,0,3,0-3,0,1
+2026-12-14,Serie A,Atalanta - Genoa,GG/NG,GG,56.6,5.3,,,n.d.,,0
+2026-12-14,Primeira Liga,Benfica - Sp Braga,1X2,1,58.2,4.2,,,n.d.,,0
+2026-12-14,Süper Lig,Gaziantep - Besiktas,GG/NG,GG,57.9,3.5,,,n.d.,,0
+2026-12-14,Premier League,Hull - Tottenham,O/U 2.5,Under 2.5,53.2,0.1,,,n.d.,,0
+2026-12-14,Serie A,Juventus - Monza,O/U 2.5,Under 2.5,63.0,8.2,,,n.d.,,0
+2026-12-14,Ligue 2,Sochaux - Montpellier,GG/NG,GG,57.1,5.1,,,n.d.,,0
