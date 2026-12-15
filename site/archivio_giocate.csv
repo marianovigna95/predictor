@@ -1,12 +1,12 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-17,SINGOLA,Conference League,Lugano - St.Truiden,1X2,1,53.3,2.22,18.33,0.55,,
-giocata,2026-12-17,RADDOPPIO,Conference League,Pafos FC - Heart of Midlothian [GG GG] + FC Midtjylland - Hajduk Split [GG GG],GG/GG,GG/GG,36.5,2.75,0.2,0.0,,
+giocata,2026-12-17,SINGOLA,Conference League,Panathinaikos - Brighton,O2.5,Over 2.5,57.3,2.05,17.46,0.74,,
+giocata,2026-12-17,RADDOPPIO,Conference League,FC Midtjylland - Hajduk Split [GG GG] + Borac Banja Luka - Riga FC [GG GG],GG/GG,GG/GG,35.7,2.87,2.6,0.0,,
 giocata,2026-12-18,SINGOLA,Eredivisie,Telstar - Willem II,GG,GG,68.8,1.58,8.7,0.0,,
 giocata,2026-12-18,RADDOPPIO,Eredivisie + Serie B,Verona - Cremonese [NG NG] + Telstar - Willem II [GG GG],NG/GG,NG/GG,30.3,3.3,0.1,0.0,,
 giocata,2026-12-19,SINGOLA,Serie B,Vicenza - Sudtirol,U2.5,Under 2.5,59.1,2.02,19.38,1.61,,
 giocata,2026-12-19,RADDOPPIO,Bundesliga + Serie B,Augsburg - Paderborn [GG GG] + Vicenza - Sudtirol [U2.5 Under 2.5],GG/U2.5,GG/Under 2.5,35.4,2.91,2.98,0.0,,
 giocata,2026-12-20,SINGOLA,Bundesliga,Freiburg - Stuttgart,1X2,1,54.4,2.2,19.68,0.87,,
-giocata,2026-12-20,RADDOPPIO,Serie A + Süper Lig,Venezia - Monza [GG GG] + Genclerbirligi - Corum [GG GG],GG/GG,GG/GG,36.3,2.77,0.74,0.0,,
+giocata,2026-12-20,RADDOPPIO,Serie A + Serie B,Venezia - Monza [GG GG] + Palermo - Virtus Entella [GG GG],GG/GG,GG/GG,32.0,3.17,1.61,0.0,,
 giocata,2026-12-21,SINGOLA,Süper Lig,Trabzonspor - Kocaelispor,1X2,1,66.7,1.54,2.72,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
