@@ -1,12 +1,12 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-17,SINGOLA,Conference League,Lugano - St.Truiden,1X2,1,53.3,2.28,21.52,1.06,,
-giocata,2026-12-17,RADDOPPIO,Conference League,Ajax - Getafe [GG GG] + FC Midtjylland - Hajduk Split [GG GG],GG/GG,GG/GG,32.4,3.11,0.92,0.0,,
-giocata,2026-12-18,SINGOLA,Eredivisie,Telstar - Willem II,GG,GG,68.8,1.65,13.52,1.04,,
+giocata,2026-12-17,SINGOLA,Conference League,CSKA Sofia - Thun,NG,NG,44.5,2.75,22.37,0.44,,
+giocata,2026-12-17,RADDOPPIO,Conference League,FC Midtjylland - Hajduk Split [GG GG] + Panathinaikos - Brighton [NG NG],GG/NG,GG/NG,23.3,4.36,1.47,0.0,,
+giocata,2026-12-18,SINGOLA,Süper Lig,Kasimpasa - Fenerbahce,O2.5,Over 2.5,49.4,2.53,24.98,1.16,,
 giocata,2026-12-18,RADDOPPIO,Bundesliga 2 + Eredivisie,Telstar - Willem II [GG GG] + Cottbus - Holstein Kiel [GG GG],GG/GG,GG/GG,42.4,2.47,4.93,0.0,,
 giocata,2026-12-19,SINGOLA,Serie B,Juve Stabia - Mantova,NG,NG,52.5,2.35,23.38,1.52,,
-giocata,2026-12-19,RADDOPPIO,Bundesliga + Serie B,Augsburg - Paderborn [GG GG] + Carrarese - Avellino [U2.5 Under 2.5],GG/U2.5,GG/Under 2.5,35.6,2.91,3.61,0.0,,
-giocata,2026-12-20,SINGOLA,Serie B,Palermo - Virtus Entella,GG,GG,60.2,1.91,14.98,0.8,,
-giocata,2026-12-20,RADDOPPIO,Eredivisie + Serie B,Catanzaro - Arezzo [GG GG] + Go Ahead Eagles - Ajax [GG GG],GG/GG,GG/GG,37.7,2.7,1.69,0.0,,
+giocata,2026-12-19,RADDOPPIO,Championship + Premier League,Liverpool - Tottenham [U2.5 Under 2.5] + Middlesbrough - Portsmouth [1X2 1],U2.5/1X2,Under 2.5/1,40.3,2.56,3.3,0.0,,
+giocata,2026-12-20,SINGOLA,Serie B,Catanzaro - Arezzo,O2.5,Over 2.5,62.3,1.91,18.99,1.93,,
+giocata,2026-12-20,RADDOPPIO,Eredivisie + Serie B,Catanzaro - Arezzo [GG GG] + Go Ahead Eagles - Ajax [GG GG],GG/GG,GG/GG,37.7,2.71,1.93,0.0,,
 giocata,2026-12-21,SINGOLA,Süper Lig,Trabzonspor - Kocaelispor,1X2,1,66.7,1.5,0.05,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
