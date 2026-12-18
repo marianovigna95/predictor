@@ -1,6 +1,6 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-12-18,SINGOLA,Eredivisie,Telstar - Willem II,GG,GG,68.8,1.7,16.96,2.08,,
-giocata,2026-12-18,RADDOPPIO,Bundesliga 2 + Eredivisie,Telstar - Willem II [GG GG] + Cottbus - Holstein Kiel [GG GG],GG/GG,GG/GG,42.4,2.55,8.11,0.07,,
+giocata,2026-12-18,SINGOLA,Süper Lig,Kasimpasa - Fenerbahce,O2.5,Over 2.5,49.4,2.53,24.98,1.16,,
+giocata,2026-12-18,RADDOPPIO,Bundesliga 2 + Eredivisie,Telstar - Willem II [GG GG] + Cottbus - Holstein Kiel [GG GG],GG/GG,GG/GG,42.4,2.47,4.93,0.0,,
 giocata,2026-12-19,SINGOLA,Serie B,Carrarese - Avellino,U2.5,Under 2.5,59.4,2.02,19.99,1.76,,
 giocata,2026-12-19,RADDOPPIO,Bundesliga + Süper Lig,Augsburg - Paderborn [GG GG] + Konyaspor - Eyupspor [U2.5 Under 2.5],GG/U2.5,GG/Under 2.5,35.5,2.9,3.09,0.0,,
 giocata,2026-12-20,SINGOLA,Serie B,Catanzaro - Arezzo,O2.5,Over 2.5,62.3,1.91,18.99,1.93,,
