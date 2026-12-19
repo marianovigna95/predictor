@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T17:49:07",
+ "aggiornato": "2026-12-19T20:47:21",
  "stato": "nessuna_corrispondenza",
  "giocate_non_coperte": 4,
  "diagnosi": {
@@ -19,6 +19,7 @@
   "date_in_comune": [],
   "mercati_giocate": [
    "1x2",
+   "ng",
    "o2.5"
   ],
   "mercati_adm": [
