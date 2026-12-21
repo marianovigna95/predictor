@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T00:28:55",
+ "aggiornato": "2026-12-21T14:03:03",
  "pronostici_totali": 210,
  "partite_distinte": 210,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
@@ -263,7 +263,7 @@
  "al": "2026-12-20",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
- "esiti_riportati": 200,
+ "esiti_riportati": 202,
  "curva": {
   "disponibile": true,
   "voci": 1407,
@@ -375,14 +375,14 @@
  ],
  "clv": {
   "disponibile": true,
-  "casi": 293,
-  "clv_medio_pp": -0.47,
+  "casi": 292,
+  "clv_medio_pp": -0.48,
   "clv_ic95": [
-   -0.92,
-   -0.04
+   -0.94,
+   -0.05
   ],
-  "quota_scesa_pct": 28.3,
-  "n_rilevazioni_medie": 20.04,
+  "quota_scesa_pct": 28.1,
+  "n_rilevazioni_medie": 20.15,
   "dal": "2026-12-05",
   "al": "2026-12-27",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
