@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T22:31:51",
+ "aggiornato": "2026-12-23T01:41:45",
  "pronostici_totali": 208,
  "partite_distinte": 208,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
@@ -382,7 +382,7 @@
    -0.03
   ],
   "quota_scesa_pct": 29.0,
-  "n_rilevazioni_medie": 20.32,
+  "n_rilevazioni_medie": 20.4,
   "dal": "2026-12-05",
   "al": "2026-12-29",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
