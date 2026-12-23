@@ -11421,6 +11421,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,13:30,2026-12-26T12:30:00,Premier League,Aston Villa - Leeds,GG/NG,GG,56.3,4.7,1.7,43.2,26.2,30.6,51.6,56.3,2026-12-22T22:31:36
 2026-12-26,13:30,2026-12-26T12:30:00,Premier League,Aston Villa - Leeds,GG/NG,GG,53.7,2.0,1.7,42.9,26.7,30.5,48.3,53.7,2026-12-23T01:41:29
 2026-12-26,13:30,2026-12-26T12:30:00,Premier League,Aston Villa - Leeds,GG/NG,GG,53.7,2.0,1.7,42.9,26.7,30.5,48.3,53.7,2026-12-23T13:09:58
+2026-12-26,13:30,2026-12-26T12:30:00,Premier League,Aston Villa - Leeds,GG/NG,GG,53.7,2.0,1.72,42.9,26.7,30.5,48.3,53.7,2026-12-23T19:49:02
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,,47.1,28.6,24.2,49.3,51.5,2026-12-18T00:52:13
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,,47.1,28.6,24.2,49.3,51.5,2026-12-18T12:01:21
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,,47.1,28.6,24.2,49.3,51.5,2026-12-18T18:19:23
@@ -11443,6 +11444,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,1.71,47.1,28.6,24.2,49.3,51.5,2026-12-22T22:31:36
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,1.71,47.1,28.6,24.2,49.3,51.5,2026-12-23T01:41:29
 2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,1.71,47.1,28.6,24.2,49.3,51.5,2026-12-23T13:09:58
+2026-12-26,17:15,2026-12-26T16:15:00,Serie B,Avellino - Juve Stabia,GG/NG,GG,51.5,0.8,1.71,47.1,28.6,24.2,49.3,51.5,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,56.3,4.8,,38.3,23.2,38.4,51.5,56.3,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T18:19:23
@@ -11465,6 +11467,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,53.5,1.5,,37.5,25.0,37.5,48.0,53.5,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,53.5,1.5,,37.5,25.0,37.5,48.0,53.5,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,53.5,1.5,,37.5,25.0,37.5,48.0,53.5,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Blackburn Rovers - Birmingham City,GG/NG,GG,53.5,1.5,,37.5,25.0,37.5,48.0,53.5,2026-12-23T19:49:02
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,59.6,4.3,,42.1,22.0,35.9,55.3,59.6,2026-12-18T00:52:13
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,62.2,3.5,,42.2,21.8,36.0,58.7,62.2,2026-12-18T12:01:21
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,62.2,3.5,,42.2,21.8,36.0,58.7,62.2,2026-12-18T18:19:23
@@ -11487,6 +11490,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,56.8,5.1,,42.0,22.3,35.8,51.7,56.8,2026-12-22T22:31:36
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,56.8,5.1,,42.0,22.3,35.8,51.7,56.8,2026-12-23T01:41:29
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,62.2,3.5,,42.2,21.8,36.0,58.7,62.2,2026-12-23T13:09:58
+2026-12-26,13:30,2026-12-26T12:30:00,Championship,Bolton Wanderers - Burnley,GG/NG,GG,56.8,5.1,,42.0,22.3,35.8,51.7,56.8,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,61.4,3.6,,38.2,22.8,39.1,57.8,61.4,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,61.4,3.6,,38.2,22.8,39.1,57.8,61.4,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,61.4,3.6,,38.2,22.8,39.1,57.8,61.4,2026-12-18T18:19:23
@@ -11509,6 +11513,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,56.0,5.3,,37.9,23.2,38.9,50.7,56.0,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,56.0,5.3,,37.9,23.2,38.9,50.7,56.0,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,58.8,4.5,,38.0,23.0,39.0,54.3,58.8,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Cardiff City - Millwall,GG/NG,GG,58.8,4.5,,38.0,23.0,39.0,54.3,58.8,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,,18.0,23.0,59.0,57.9,61.5,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,,18.0,23.0,59.0,57.9,61.5,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,,18.0,23.0,59.0,57.9,61.5,2026-12-18T18:19:23
@@ -11531,6 +11536,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,1.65,18.0,23.0,59.0,57.9,61.5,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,1.65,18.0,23.0,59.0,57.9,61.5,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,1.65,18.0,23.0,59.0,57.9,61.5,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Charlton Athletic - Southampton,GG/NG,GG,61.5,2.5,1.62,18.0,23.0,59.0,57.9,61.5,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,56.4,5.3,,45.8,24.8,29.4,51.1,56.4,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,59.0,4.5,,46.1,24.3,29.6,54.5,59.0,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,59.0,4.5,,46.1,24.3,29.6,54.5,59.0,2026-12-18T18:19:23
@@ -11553,6 +11559,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,53.6,1.1,1.95,45.5,25.2,29.2,47.5,53.6,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,53.6,1.1,1.95,45.5,25.2,29.2,47.5,53.6,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,53.6,1.1,1.95,45.5,25.2,29.2,47.5,53.6,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Everton - Sunderland,GG/NG,GG,53.6,1.1,1.93,45.5,25.2,29.2,47.5,53.6,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,,38.8,26.3,34.9,57.6,60.9,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,,38.8,26.3,34.9,57.6,60.9,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,,38.8,26.3,34.9,57.6,60.9,2026-12-18T18:19:23
@@ -11575,6 +11582,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,1.7,38.8,26.3,34.9,57.6,60.9,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,1.7,38.8,26.3,34.9,57.6,60.9,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,1.7,38.8,26.3,34.9,57.6,60.9,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Fulham - Brighton,GG/NG,GG,60.9,3.3,1.73,38.8,26.3,34.9,57.6,60.9,2026-12-23T19:49:02
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,,37.3,28.9,33.8,44.8,51.4,2026-12-18T00:52:13
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,,37.3,28.9,33.8,44.8,51.4,2026-12-18T12:01:21
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,,37.3,28.9,33.8,44.8,51.4,2026-12-18T18:19:23
@@ -11597,6 +11605,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,1.65,37.3,28.9,33.8,44.8,51.4,2026-12-22T22:31:36
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,1.65,37.3,28.9,33.8,44.8,51.4,2026-12-23T01:41:29
 2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,1.65,37.3,28.9,33.8,44.8,51.4,2026-12-23T13:09:58
+2026-12-26,18:30,2026-12-26T17:30:00,Premier League,Hull - Liverpool,O/U 2.5,Under 2.5,55.2,3.8,1.65,37.3,28.9,33.8,44.8,51.4,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,,40.5,25.7,33.7,57.9,60.3,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,,40.5,25.7,33.7,57.9,60.3,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,,40.5,25.7,33.7,57.9,60.3,2026-12-18T18:19:23
@@ -11619,6 +11628,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,1.62,40.5,25.7,33.7,57.9,60.3,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,1.62,40.5,25.7,33.7,57.9,60.3,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,1.62,40.5,25.7,33.7,57.9,60.3,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Ipswich - Brentford,GG/NG,GG,60.3,2.4,1.62,40.5,25.7,33.7,57.9,60.3,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,56.5,4.5,,41.0,22.4,36.6,52.0,56.5,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,58.0,4.0,,41.0,22.3,36.7,54.0,58.0,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,56.5,4.5,,41.0,22.4,36.6,52.0,56.5,2026-12-18T18:19:23
@@ -11641,6 +11651,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,58.0,4.0,,41.0,22.3,36.7,54.0,58.0,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,58.0,4.0,,41.0,22.3,36.7,54.0,58.0,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,58.0,4.0,,41.0,22.3,36.7,54.0,58.0,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Lincoln City - West Bromwich Albion,GG/NG,GG,58.0,4.0,,41.0,22.3,36.7,54.0,58.0,2026-12-23T19:49:02
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-18T00:52:13
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-18T12:01:21
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-18T18:19:23
@@ -11663,6 +11674,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-22T22:31:36
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-23T01:41:29
 2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-23T13:09:58
+2026-12-26,21:00,2026-12-26T20:00:00,Premier League,Newcastle - Man City,GG/NG,GG,60.9,4.0,,30.0,23.8,46.2,56.9,60.9,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,69.5,14.2,,69.5,19.0,11.4,44.7,49.4,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,69.5,14.2,,69.5,19.0,11.4,44.7,49.4,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,69.5,14.2,,69.5,19.0,11.4,44.7,49.4,2026-12-18T18:19:23
@@ -11685,6 +11697,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,65.9,7.4,1.96,65.9,22.8,11.3,41.5,46.9,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,65.9,7.4,1.96,65.9,22.8,11.3,41.5,46.9,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,65.9,7.4,1.96,65.9,22.8,11.3,41.5,46.9,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Portsmouth - Watford,1X2,1,65.9,7.4,1.96,65.9,22.8,11.3,41.5,46.9,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,56.3,4.8,,38.3,23.2,38.4,51.5,56.3,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T18:19:23
@@ -11707,6 +11720,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,53.5,1.5,1.81,37.5,25.0,37.5,48.0,53.5,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,53.5,1.5,1.81,37.5,25.0,37.5,48.0,53.5,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,53.5,1.5,1.81,37.5,25.0,37.5,48.0,53.5,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Preston North End - Derby County,GG/NG,GG,53.5,1.5,1.8,37.5,25.0,37.5,48.0,53.5,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,,51.2,19.7,29.1,60.4,61.6,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,,51.2,19.7,29.1,60.4,61.6,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,,51.2,19.7,29.1,60.4,61.6,2026-12-18T18:19:23
@@ -11729,6 +11743,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,1.73,51.2,19.7,29.1,60.4,61.6,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,1.73,51.2,19.7,29.1,60.4,61.6,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,1.73,51.2,19.7,29.1,60.4,61.6,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,QPR - Bristol City,GG/NG,GG,61.6,1.2,1.73,51.2,19.7,29.1,60.4,61.6,2026-12-23T19:49:02
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.9,4.1,,15.0,17.1,67.9,61.6,63.8,2026-12-18T00:52:13
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.9,4.1,,15.0,17.1,67.9,61.6,63.8,2026-12-18T12:01:21
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.9,4.1,,15.0,17.1,67.9,61.6,63.8,2026-12-18T18:19:23
@@ -11751,6 +11766,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.8,6.5,2.19,14.9,17.3,67.8,58.1,61.3,2026-12-22T22:31:36
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.8,6.5,2.19,14.9,17.3,67.8,58.1,61.3,2026-12-23T01:41:29
 2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.8,6.5,2.19,14.9,17.3,67.8,58.1,61.3,2026-12-23T13:09:58
+2026-12-26,13:30,2026-12-26T12:30:00,Championship,Sheffield United - Middlesbrough,1X2,2,67.8,6.5,2.2,14.9,17.3,67.8,58.1,61.3,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,GG/NG,GG,56.0,4.1,,47.7,24.6,27.7,51.9,56.0,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,GG/NG,GG,56.0,4.1,,47.7,24.6,27.7,51.9,56.0,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,GG/NG,GG,56.0,4.1,,47.7,24.6,27.7,51.9,56.0,2026-12-18T18:19:23
@@ -11773,6 +11789,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,O/U 2.5,Under 2.5,54.9,4.2,,46.2,26.8,27.0,45.1,50.7,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,O/U 2.5,Under 2.5,54.9,4.2,,46.2,26.8,27.0,45.1,50.7,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,GG/NG,GG,53.4,1.9,,47.4,25.0,27.6,48.5,53.4,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Stoke City - Wrexham,GG/NG,GG,53.4,1.9,,47.4,25.0,27.6,48.5,53.4,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,,41.3,27.2,31.5,49.9,53.8,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,,41.3,27.2,31.5,49.9,53.8,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,,41.3,27.2,31.5,49.9,53.8,2026-12-18T18:19:23
@@ -11795,6 +11812,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,1.62,41.3,27.2,31.5,49.9,53.8,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,1.62,41.3,27.2,31.5,49.9,53.8,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,1.62,41.3,27.2,31.5,49.9,53.8,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Premier League,Tottenham - Bournemouth,GG/NG,GG,53.8,3.7,1.63,41.3,27.2,31.5,49.9,53.8,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-18T18:19:23
@@ -11817,6 +11835,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,West Ham United - Norwich City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T19:49:02
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-18T00:52:13
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-18T12:01:21
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-18T18:19:23
@@ -11839,6 +11858,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-22T22:31:36
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-23T01:41:29
 2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-23T13:09:58
+2026-12-26,16:00,2026-12-26T15:00:00,Championship,Wolves - Swansea City,1X2,1,57.4,4.7,,57.4,19.4,23.2,47.3,50.6,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,,32.6,27.3,40.1,53.3,57.2,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,,32.6,27.3,40.1,53.3,57.2,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,,32.6,27.3,40.1,53.3,57.2,2026-12-19T17:48:42
@@ -11857,6 +11877,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,1.95,32.6,27.3,40.1,53.3,57.2,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,1.95,32.6,27.3,40.1,53.3,57.2,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,1.95,32.6,27.3,40.1,53.3,57.2,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,1.95,32.6,27.3,40.1,53.3,57.2,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-19T17:48:42
@@ -11875,6 +11896,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,47.3,22.5,30.3,51.9,56.5,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-19T17:48:42
@@ -11893,6 +11915,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,34.5,24.4,41.1,48.1,53.9,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,,57.0,14.1,28.9,59.7,58.2,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,,57.0,14.1,28.9,59.7,58.2,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,,57.0,14.1,28.9,59.7,58.2,2026-12-19T17:48:42
@@ -11911,6 +11934,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,2.11,57.0,14.1,28.9,59.7,58.2,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,2.11,57.0,14.1,28.9,59.7,58.2,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,2.11,57.0,14.1,28.9,59.7,58.2,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,2.11,57.0,14.1,28.9,59.7,58.2,2026-12-23T19:49:02
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,,23.0,31.1,45.9,54.8,58.7,2026-12-19T00:45:59
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,,23.0,31.1,45.9,54.8,58.7,2026-12-19T11:33:18
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,,23.0,31.1,45.9,54.8,58.7,2026-12-19T17:48:42
@@ -11929,6 +11953,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,1.68,23.0,31.1,45.9,54.8,58.7,2026-12-22T22:31:36
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,1.68,23.0,31.1,45.9,54.8,58.7,2026-12-23T01:41:29
 2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,1.68,23.0,31.1,45.9,54.8,58.7,2026-12-23T13:09:58
+2026-12-27,17:15,2026-12-27T16:15:00,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,1.67,23.0,31.1,45.9,54.8,58.7,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,,42.7,29.0,28.3,35.4,40.6,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,,42.7,29.0,28.3,35.4,40.6,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,,42.7,29.0,28.3,35.4,40.6,2026-12-19T17:48:42
@@ -11947,6 +11972,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,1.55,42.7,29.0,28.3,35.4,40.6,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,1.55,42.7,29.0,28.3,35.4,40.6,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,1.55,42.7,29.0,28.3,35.4,40.6,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,1.55,42.7,29.0,28.3,35.4,40.6,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,,23.7,27.5,48.8,54.9,57.7,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,,23.7,27.5,48.8,54.9,57.7,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,,23.7,27.5,48.8,54.9,57.7,2026-12-19T17:48:42
@@ -11965,6 +11991,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,1.62,23.7,27.5,48.8,54.9,57.7,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,55.1,3.6,1.62,23.5,27.7,48.8,51.5,55.1,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,1.62,23.7,27.5,48.8,54.9,57.7,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,1.62,23.7,27.5,48.8,54.9,57.7,2026-12-23T19:49:02
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,,33.2,22.5,44.3,63.0,64.0,2026-12-19T00:45:59
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,,33.2,22.5,44.3,63.0,64.0,2026-12-19T11:33:18
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,,33.2,22.5,44.3,63.0,64.0,2026-12-19T17:48:42
@@ -11983,6 +12010,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,1.75,33.2,22.5,44.3,63.0,64.0,2026-12-22T22:31:36
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,1.75,33.2,22.5,44.3,63.0,64.0,2026-12-23T01:41:29
 2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,1.75,33.2,22.5,44.3,63.0,64.0,2026-12-23T13:09:58
+2026-12-27,20:00,2026-12-27T19:00:00,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,1.75,33.2,22.5,44.3,63.0,64.0,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-19T17:48:42
@@ -12001,6 +12029,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,35.9,22.4,41.7,55.9,59.2,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-19T17:48:42
@@ -12019,6 +12048,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,38.8,25.7,35.5,40.0,46.4,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-19T17:48:42
@@ -12037,6 +12067,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,56.1,21.2,22.7,44.9,42.4,2026-12-23T19:49:02
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-19T00:45:59
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-19T11:33:18
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-19T17:48:42
@@ -12055,6 +12086,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-22T22:31:36
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-23T01:41:29
 2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-23T13:09:58
+2026-12-27,17:30,2026-12-27T16:30:00,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,40.1,24.7,35.2,69.1,70.1,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,,46.8,28.9,24.3,48.7,53.3,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,,46.8,28.9,24.3,48.7,53.3,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,,46.8,28.9,24.3,48.7,53.3,2026-12-19T17:48:42
@@ -12073,6 +12105,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,1.8,46.8,28.9,24.3,48.7,53.3,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,1.8,46.8,28.9,24.3,48.7,53.3,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,1.8,46.8,28.9,24.3,48.7,53.3,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,1.8,46.8,28.9,24.3,48.7,53.3,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-19T17:48:42
@@ -12091,6 +12124,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,34.0,23.2,42.7,47.1,53.4,2026-12-23T19:49:02
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,,19.5,27.7,52.8,49.9,55.4,2026-12-19T00:45:59
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,,19.5,27.7,52.8,49.9,55.4,2026-12-19T11:33:18
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,,19.5,27.7,52.8,49.9,55.4,2026-12-19T17:48:42
@@ -12109,6 +12143,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,1.62,19.5,27.7,52.8,49.9,55.4,2026-12-22T22:31:36
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,1.62,19.5,27.7,52.8,49.9,55.4,2026-12-23T01:41:29
 2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,1.62,19.5,27.7,52.8,49.9,55.4,2026-12-23T13:09:58
+2026-12-27,12:30,2026-12-27T11:30:00,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,1.62,19.5,27.7,52.8,49.9,55.4,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-19T17:48:42
@@ -12127,6 +12162,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,33.1,22.6,44.2,49.0,54.8,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-19T17:48:42
@@ -12145,6 +12181,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,65.9,20.2,13.9,41.7,45.4,2026-12-23T19:49:02
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,,24.1,25.5,50.4,57.0,59.1,2026-12-19T00:45:59
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,,24.1,25.5,50.4,57.0,59.1,2026-12-19T11:33:18
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,,24.1,25.5,50.4,57.0,59.1,2026-12-19T17:48:42
@@ -12163,6 +12200,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,53.8,3.7,1.8,23.5,27.8,48.7,49.9,53.8,2026-12-22T22:31:36
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,53.8,3.7,1.8,23.5,27.8,48.7,49.9,53.8,2026-12-23T01:41:29
 2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,1.8,24.1,25.5,50.4,57.0,59.1,2026-12-23T13:09:58
+2026-12-27,19:30,2026-12-27T18:30:00,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,1.8,24.1,25.5,50.4,57.0,59.1,2026-12-23T19:49:02
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,,52.6,22.2,25.2,42.4,49.5,2026-12-19T00:45:59
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,,52.6,22.2,25.2,42.4,49.5,2026-12-19T11:33:18
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,,52.6,22.2,25.2,42.4,49.5,2026-12-19T17:48:42
@@ -12181,6 +12219,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,2.07,52.6,22.2,25.2,42.4,49.5,2026-12-22T22:31:36
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,2.07,52.6,22.2,25.2,42.4,49.5,2026-12-23T01:41:29
 2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,2.07,52.6,22.2,25.2,42.4,49.5,2026-12-23T13:09:58
+2026-12-27,18:00,2026-12-27T17:00:00,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,2.07,52.6,22.2,25.2,42.4,49.5,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,52.4,1.3,,35.8,37.6,26.6,48.9,52.4,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,52.4,1.3,,35.8,37.6,26.6,48.9,52.4,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,52.4,1.3,,35.8,37.6,26.6,48.9,52.4,2026-12-19T17:48:42
@@ -12199,6 +12238,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,53.9,3.0,1.91,38.1,33.3,28.6,50.9,53.9,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,53.9,3.0,1.91,38.1,33.3,28.6,50.9,53.9,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,53.9,3.0,1.91,38.1,33.3,28.6,50.9,53.9,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Sudtirol - Carrarese,GG/NG,GG,53.9,3.0,1.91,38.1,33.3,28.6,50.9,53.9,2026-12-23T19:49:02
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,,17.8,37.9,44.3,37.2,45.4,2026-12-19T00:45:59
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,,17.8,37.9,44.3,37.2,45.4,2026-12-19T11:33:18
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,,17.8,37.9,44.3,37.2,45.4,2026-12-19T17:48:42
@@ -12217,6 +12257,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,65.7,8.6,2.11,17.5,44.1,38.4,34.3,42.9,2026-12-22T22:31:36
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,65.7,8.6,2.11,17.5,44.1,38.4,34.3,42.9,2026-12-23T01:41:29
 2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,2.11,17.8,37.9,44.3,37.2,45.4,2026-12-23T13:09:58
+2026-12-27,15:00,2026-12-27T14:00:00,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,2.11,17.8,37.9,44.3,37.2,45.4,2026-12-23T19:49:02
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T00:28:43
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T14:02:49
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T21:46:25
@@ -12227,6 +12268,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-22T22:31:36
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,56.3,4.8,,38.3,23.2,38.4,51.5,56.3,2026-12-23T01:41:29
 2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T13:09:58
+2026-12-29,21:00,2026-12-29T20:00:00,Championship,Birmingham City - Cardiff City,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,GG/NG,GG,53.6,1.9,,37.8,25.0,37.2,48.3,53.6,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,GG/NG,GG,53.6,1.9,,37.8,25.0,37.2,48.3,53.6,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,GG/NG,GG,53.6,1.9,,37.8,25.0,37.2,48.3,53.6,2026-12-21T21:46:25
@@ -12237,6 +12279,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,O/U 2.5,Under 2.5,55.0,4.0,,37.6,25.2,37.2,45.0,51.0,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,O/U 2.5,Under 2.5,55.0,4.0,,37.6,25.2,37.2,45.0,51.0,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,O/U 2.5,Under 2.5,55.0,4.0,,37.6,25.2,37.2,45.0,51.0,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Bristol City - Stoke City,GG/NG,GG,53.6,1.9,,37.8,25.0,37.2,48.3,53.6,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,GG/NG,GG,52.8,0.2,,32.6,23.0,44.3,47.4,52.8,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,O/U 2.5,Under 2.5,56.0,5.9,,29.8,24.0,46.2,44.0,50.1,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,O/U 2.5,Under 2.5,56.0,5.9,,29.8,24.0,46.2,44.0,50.1,2026-12-21T21:46:25
@@ -12247,6 +12290,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,GG/NG,GG,52.8,0.2,,32.6,23.0,44.3,47.4,52.8,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,GG/NG,GG,52.8,0.2,,32.6,23.0,44.3,47.4,52.8,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,GG/NG,GG,52.8,0.2,,32.6,23.0,44.3,47.4,52.8,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Burnley - Lincoln City,GG/NG,GG,52.8,0.2,,32.6,23.0,44.3,47.4,52.8,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,56.0,4.7,,36.8,25.7,37.5,51.3,56.0,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-21T21:46:25
@@ -12257,6 +12301,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Derby County - Sheffield United,GG/NG,GG,58.6,3.9,,37.0,25.5,37.5,54.7,58.6,2026-12-23T19:49:02
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,53.2,0.2,,33.4,26.0,40.6,47.0,53.2,2026-12-21T00:28:43
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,53.2,0.2,,33.4,26.0,40.6,47.0,53.2,2026-12-21T14:02:49
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,55.9,5.4,,33.7,25.6,40.8,50.5,55.9,2026-12-21T21:46:25
@@ -12267,6 +12312,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,55.9,5.4,,33.7,25.6,40.8,50.5,55.9,2026-12-22T22:31:36
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,55.9,5.4,,33.7,25.6,40.8,50.5,55.9,2026-12-23T01:41:29
 2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,58.5,4.6,,33.9,25.1,40.9,53.9,58.5,2026-12-23T13:09:58
+2026-12-29,21:15,2026-12-29T20:15:00,Premier League,Everton - Man City,GG/NG,GG,58.5,4.6,,33.9,25.1,40.9,53.9,58.5,2026-12-23T19:49:02
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,,38.9,27.7,33.4,46.3,52.6,2026-12-21T00:28:43
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,,38.9,27.7,33.4,46.3,52.6,2026-12-21T14:02:49
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,,38.9,27.7,33.4,46.3,52.6,2026-12-21T21:46:25
@@ -12277,6 +12323,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,2.1,38.9,27.7,33.4,46.3,52.6,2026-12-22T22:31:36
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,2.1,38.9,27.7,33.4,46.3,52.6,2026-12-23T01:41:29
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,2.1,38.9,27.7,33.4,46.3,52.6,2026-12-23T13:09:58
+2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Hull - Leeds,O/U 2.5,Under 2.5,53.7,1.1,2.1,38.9,27.7,33.4,46.3,52.6,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-21T21:46:25
@@ -12287,6 +12334,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Middlesbrough - Bolton Wanderers,1X2,1,62.4,9.9,,62.4,17.5,20.0,47.5,52.3,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-21T21:46:25
@@ -12297,6 +12345,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Millwall - Portsmouth,O/U 2.5,Over 2.5,55.0,0.1,,42.4,22.4,35.2,55.0,54.9,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T21:46:25
@@ -12307,6 +12356,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Norwich City - Charlton Athletic,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T19:49:02
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-21T00:28:43
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-21T14:02:49
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-21T21:46:25
@@ -12317,6 +12367,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-22T22:31:36
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-23T01:41:29
 2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-23T13:09:58
+2026-12-29,21:15,2026-12-29T20:15:00,Championship,Southampton - West Ham United,1X2,1,62.2,5.0,,62.2,17.3,20.6,54.1,57.2,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,57.4,4.1,,36.6,25.3,38.1,53.3,57.4,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,57.4,4.1,,36.6,25.3,38.1,53.3,57.4,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,54.8,4.7,,36.4,25.5,38.0,49.9,54.8,2026-12-21T21:46:25
@@ -12327,6 +12378,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,54.8,4.7,,36.4,25.5,38.0,49.9,54.8,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,54.8,4.7,,36.4,25.5,38.0,49.9,54.8,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,57.4,4.1,,36.6,25.3,38.1,53.3,57.4,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Swansea City - QPR,GG/NG,GG,57.4,4.1,,36.6,25.3,38.1,53.3,57.4,2026-12-23T19:49:02
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,,38.6,25.6,35.8,51.1,55.1,2026-12-21T00:28:43
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,,38.6,25.6,35.8,51.1,55.1,2026-12-21T14:02:49
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,,38.6,25.6,35.8,51.1,55.1,2026-12-21T21:46:25
@@ -12337,6 +12389,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,1.62,38.6,25.6,35.8,51.1,55.1,2026-12-22T22:31:36
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,1.62,38.6,25.6,35.8,51.1,55.1,2026-12-23T01:41:29
 2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,1.62,38.6,25.6,35.8,51.1,55.1,2026-12-23T13:09:58
+2026-12-29,20:30,2026-12-29T19:30:00,Premier League,Tottenham - Brighton,GG/NG,GG,55.1,4.0,1.62,38.6,25.6,35.8,51.1,55.1,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-21T21:46:25
@@ -12347,6 +12400,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,Watford - Wolves,GG/NG,GG,64.8,1.3,,18.0,18.4,63.5,63.2,64.8,2026-12-23T19:49:02
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T00:28:43
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T14:02:49
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-21T21:46:25
@@ -12357,6 +12411,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,56.3,4.8,,38.3,23.2,38.4,51.5,56.3,2026-12-22T22:31:36
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,56.3,4.8,,38.3,23.2,38.4,51.5,56.3,2026-12-23T01:41:29
 2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T13:09:58
+2026-12-29,20:45,2026-12-29T19:45:00,Championship,West Bromwich Albion - Preston North End,GG/NG,GG,58.9,4.0,,38.5,23.0,38.5,54.9,58.9,2026-12-23T19:49:02
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,57.2,4.1,,19.3,27.6,53.1,42.8,49.8,2026-12-21T00:28:43
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,57.2,4.1,,19.3,27.6,53.1,42.8,49.8,2026-12-21T14:02:49
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,57.2,4.1,,19.3,27.6,53.1,42.8,49.8,2026-12-21T21:46:25
@@ -12367,6 +12422,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,54.0,0.8,,19.5,27.4,53.2,46.0,52.4,2026-12-22T22:31:36
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,54.0,0.8,,19.5,27.4,53.2,46.0,52.4,2026-12-23T01:41:29
 2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,54.0,0.8,,19.5,27.4,53.2,46.0,52.4,2026-12-23T13:09:58
+2026-12-29,19:00,2026-12-29T18:00:00,Championship,Wrexham - Blackburn Rovers,O/U 2.5,Under 2.5,54.0,0.8,,19.5,27.4,53.2,46.0,52.4,2026-12-23T19:49:02
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,,41.6,27.2,31.2,50.3,55.0,2026-12-21T23:56:51
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,O/U 2.5,Under 2.5,53.0,0.5,,41.3,27.7,31.1,47.0,52.5,2026-12-22T02:57:51
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,,41.6,27.2,31.2,50.3,55.0,2026-12-22T13:28:10
@@ -12374,6 +12430,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,,41.6,27.2,31.2,50.3,55.0,2026-12-22T22:31:36
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,1.4,41.6,27.2,31.2,50.3,55.0,2026-12-23T01:41:29
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,1.4,41.6,27.2,31.2,50.3,55.0,2026-12-23T13:09:58
+2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Aston Villa - Liverpool,GG/NG,GG,55.0,4.7,1.4,41.6,27.2,31.2,50.3,55.0,2026-12-23T19:49:02
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,,34.7,26.7,38.5,49.6,55.3,2026-12-21T23:56:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,,34.7,26.7,38.5,49.6,55.3,2026-12-22T02:57:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,,34.7,26.7,38.5,49.6,55.3,2026-12-22T13:28:10
@@ -12381,6 +12438,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,,34.7,26.7,38.5,49.6,55.3,2026-12-22T22:31:36
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,1.57,34.7,26.7,38.5,49.6,55.3,2026-12-23T01:41:29
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,1.57,34.7,26.7,38.5,49.6,55.3,2026-12-23T13:09:58
+2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Coventry - Brentford,GG/NG,GG,55.3,4.9,1.57,34.7,26.7,38.5,49.6,55.3,2026-12-23T19:49:02
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,,38.9,24.6,36.5,66.3,67.3,2026-12-21T23:56:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,64.8,1.9,,38.6,25.0,36.4,62.9,64.8,2026-12-22T02:57:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,,38.9,24.6,36.5,66.3,67.3,2026-12-22T13:28:10
@@ -12388,6 +12446,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,,38.9,24.6,36.5,66.3,67.3,2026-12-22T22:31:36
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,1.62,38.9,24.6,36.5,66.3,67.3,2026-12-23T01:41:29
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,1.62,38.9,24.6,36.5,66.3,67.3,2026-12-23T13:09:58
+2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Crystal Palace - Bournemouth,GG/NG,GG,67.3,1.0,1.62,38.9,24.6,36.5,66.3,67.3,2026-12-23T19:49:02
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,,36.1,23.8,40.1,52.5,55.8,2026-12-21T23:56:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,53.2,2.3,,35.4,25.4,39.2,49.1,53.2,2026-12-22T02:57:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,,35.8,24.9,39.3,52.5,55.8,2026-12-22T13:28:10
@@ -12395,6 +12454,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,,35.8,24.9,39.3,52.5,55.8,2026-12-22T22:31:36
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,1.8,35.8,24.9,39.3,52.5,55.8,2026-12-23T01:41:29
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,1.8,35.8,24.9,39.3,52.5,55.8,2026-12-23T13:09:58
+2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Fulham - Arsenal,GG/NG,GG,55.8,3.3,1.8,35.8,24.9,39.3,52.5,55.8,2026-12-23T19:49:02
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,,48.9,26.4,24.7,44.8,43.5,2026-12-21T23:56:51
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,,48.9,26.4,24.7,44.8,43.5,2026-12-22T02:57:51
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,,48.9,26.4,24.7,44.8,43.5,2026-12-22T13:28:10
@@ -12402,6 +12462,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,,48.9,26.4,24.7,44.8,43.5,2026-12-22T22:31:36
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,2.5,48.9,26.4,24.7,44.8,43.5,2026-12-23T01:41:29
 2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,2.5,48.9,26.4,24.7,44.8,43.5,2026-12-23T13:09:58
+2026-12-30,21:15,2026-12-30T20:15:00,Premier League,Ipswich - Chelsea,GG/NG,NG,56.5,1.3,2.5,48.9,26.4,24.7,44.8,43.5,2026-12-23T19:49:02
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-21T23:56:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-22T02:57:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-22T13:28:10
@@ -12409,6 +12470,7 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-22T22:31:36
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-23T01:41:29
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-23T13:09:58
+2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Man United - Sunderland,GG/NG,GG,65.5,1.8,,44.9,24.4,30.8,63.7,65.5,2026-12-23T19:49:02
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-21T23:56:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-22T02:57:51
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-22T13:28:10
@@ -12416,3 +12478,4 @@ data,ora,kickoff_utc,lega,partita,mercato,esito,prob_pct,margine_pp,quota,p1,pX,
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-22T22:31:36
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-23T01:41:29
 2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-23T13:09:58
+2026-12-30,20:30,2026-12-30T19:30:00,Premier League,Newcastle - Nott'm Forest,GG/NG,GG,65.4,1.8,,36.4,25.0,38.6,63.6,65.4,2026-12-23T19:49:02
