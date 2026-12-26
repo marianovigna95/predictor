@@ -1,9 +1,10 @@
 {
- "aggiornato": "2026-12-25T22:22:15",
+ "aggiornato": "2026-12-26T01:32:43",
  "stato": "nessuna_corrispondenza",
- "giocate_non_coperte": 4,
+ "giocate_non_coperte": 5,
  "diagnosi": {
   "date_giocate": [
+   "2026-01-02",
    "2026-12-26",
    "2026-12-27",
    "2026-12-29",
@@ -18,7 +19,6 @@
   ],
   "date_in_comune": [],
   "mercati_giocate": [
-   "1x2",
    "o2.5",
    "u2.5"
   ],
@@ -32,6 +32,6 @@
    "Premier League"
   ],
   "giocate_su_date_coperte": 0,
-  "causa_probabile": "COPERTURA TROPPO STRETTA: le quote ADM coprono solo 0 data/e (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, 2026-12-06) su 4 date di giocate. Il confronto puo' avvenire solo nei giorni in cui l'API restituisce quote delle nostre leghe. Aumentare le richieste non serve: serve che le leghe ruotate abbiano partite nelle date coperte."
+  "causa_probabile": "COPERTURA TROPPO STRETTA: le quote ADM coprono solo 0 data/e (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, 2026-12-06) su 5 date di giocate. Il confronto puo' avvenire solo nei giorni in cui l'API restituisce quote delle nostre leghe. Aumentare le richieste non serve: serve che le leghe ruotate abbiano partite nelle date coperte."
  }
 }

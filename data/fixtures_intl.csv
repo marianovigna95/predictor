@@ -73,8 +73,8 @@ Friendlies,FRD,0,2023-03-28 17:00,Armenia,Cyprus,True,2,2
 Friendlies,FRD,0,2023-03-28 19:00,Iran,Kenya,True,2,1
 Friendlies,FRD,0,2023-03-28 20:00,United Arab Emirates,Thailand,True,2,0
 Friendlies,FRD,0,2023-03-28 20:00,Uzbekistan,Venezuela,True,1,1
-Friendlies,FRD,0,2023-03-28 20:30,Jordan,Philippines,True,4,0
 Friendlies,FRD,0,2023-03-28 20:30,Bahrain,Syria,True,1,0
+Friendlies,FRD,0,2023-03-28 20:30,Jordan,Philippines,True,4,0
 Friendlies,FRD,0,2023-03-28 20:45,Germany,Belgium,True,2,3
 Friendlies,FRD,0,2023-03-28 21:00,Kuwait,Tajikistan,True,2,1
 Friendlies,FRD,0,2023-03-28 21:00,Saudi Arabia,Bolivia,True,1,2
@@ -226,8 +226,8 @@ Friendlies,FRD,0,2023-10-13 12:35,Japan,Canada,True,4,1
 Friendlies,FRD,0,2023-10-13 13:00,South Korea,Tunisia,True,4,0
 Friendlies,FRD,0,2023-10-13 13:35,Vietnam,Uzbekistan,True,0,2
 Friendlies,FRD,0,2023-10-13 15:00,Malaysia,India,True,4,2
-Friendlies,FRD,0,2023-10-13 16:00,Angola,Mozambique,True,1,1
 Friendlies,FRD,0,2023-10-13 16:00,Equatorial Guinea,Burkina Faso,True,0,0
+Friendlies,FRD,0,2023-10-13 16:00,Angola,Mozambique,True,1,1
 Friendlies,FRD,0,2023-10-13 17:00,Iraq,Qatar,True,0,0
 Friendlies,FRD,0,2023-10-13 17:59,Guinea,Guinea Bissau,True,1,0
 Friendlies,FRD,0,2023-10-13 17:59,New Zealand,Democratic Rep Congo,True,1,1
@@ -271,8 +271,8 @@ Friendlies,FRD,0,2023-10-17 17:59,Albania,Bulgaria,True,2,0
 Friendlies,FRD,0,2023-10-17 17:59,Bahrain,Philippines,True,1,0
 Friendlies,FRD,0,2023-10-17 20:00,Qatar,Iran,True,0,4
 Friendlies,FRD,0,2023-10-17 20:00,Guinea,Gabon,True,1,1
-Friendlies,FRD,0,2023-10-17 20:30,Somalia,Sierra Leone,True,0,2
 Friendlies,FRD,0,2023-10-17 20:30,Mauritania,Burkina Faso,True,1,2
+Friendlies,FRD,0,2023-10-17 20:30,Somalia,Sierra Leone,True,0,2
 Friendlies,FRD,0,2023-10-17 20:45,Australia,New Zealand,True,2,0
 Friendlies,FRD,0,2023-10-17 21:00,Ivory Coast,South Africa,True,1,1
 Friendlies,FRD,0,2023-10-17 21:10,France,Scotland,True,4,1
@@ -326,8 +326,8 @@ Friendlies,FRD,0,2024-01-08 18:30,Syria,Malaysia,True,2,2
 Friendlies,FRD,0,2024-01-08 19:00,Senegal,Niger,True,1,0
 Friendlies,FRD,0,2024-01-08 21:00,Ghana,Namibia,True,0,0
 Friendlies,FRD,0,2024-01-09 12:30,Japan,Jordan,True,6,1
-Friendlies,FRD,0,2024-01-09 14:00,Vietnam,Kyrgyzstan,True,1,2
 Friendlies,FRD,0,2024-01-09 14:00,Zambia,Cameroon,True,1,1
+Friendlies,FRD,0,2024-01-09 14:00,Vietnam,Kyrgyzstan,True,1,2
 Friendlies,FRD,0,2024-01-09 15:00,Equatorial Guinea,Djibouti,True,1,1
 Friendlies,FRD,0,2024-01-09 16:00,Burundi,Algeria,True,0,4
 Friendlies,FRD,0,2024-01-09 16:00,Indonesia,Iran,True,0,5
@@ -374,8 +374,8 @@ Friendlies,FRD,0,2024-03-22 14:00,Bulgaria,Tanzania,True,1,0
 Friendlies,FRD,0,2024-03-22 15:30,North Macedonia,Moldova,True,1,1
 Friendlies,FRD,0,2024-03-22 16:15,Sri Lanka,Papua New Guinea,True,0,0
 Friendlies,FRD,0,2024-03-22 16:59,Armenia,Kosovo,True,0,1
-Friendlies,FRD,0,2024-03-22 16:59,Azerbaijan,Mongolia,True,1,0
 Friendlies,FRD,0,2024-03-22 16:59,Nigeria,Ghana,True,2,1
+Friendlies,FRD,0,2024-03-22 16:59,Azerbaijan,Mongolia,True,1,0
 Friendlies,FRD,0,2024-03-22 18:00,Faroe Islands,Liechtenstein,True,4,0
 Friendlies,FRD,0,2024-03-22 18:00,Norway,Czech Republic,True,1,2
 Friendlies,FRD,0,2024-03-22 20:00,Bermuda,Brunei Darussalam,True,2,0
@@ -402,9 +402,9 @@ Friendlies,FRD,0,2024-03-23 16:20,Malawi,Kenya,True,0,4
 Friendlies,FRD,0,2024-03-23 16:59,Benin,Ivory Coast,True,2,2
 Friendlies,FRD,0,2024-03-23 18:00,Ireland,Belgium,True,0,0
 Friendlies,FRD,0,2024-03-23 18:00,Slovakia,Austria,True,0,2
-Friendlies,FRD,0,2024-03-23 20:00,Denmark,Switzerland,True,0,0
 Friendlies,FRD,0,2024-03-23 20:00,Basque,Uruguay,True,1,1
 Friendlies,FRD,0,2024-03-23 20:00,England,Brazil,True,0,1
+Friendlies,FRD,0,2024-03-23 20:00,Denmark,Switzerland,True,0,0
 Friendlies,FRD,0,2024-03-23 21:00,French Guiana,Haiti,True,1,1
 Friendlies,FRD,0,2024-03-23 21:00,Tunisia,Croatia,True,0,0
 Friendlies,FRD,0,2024-03-23 21:00,France,Germany,True,0,2
@@ -422,8 +422,8 @@ Friendlies,FRD,0,2024-03-25 14:00,Madagascar,Rwanda,True,0,2
 Friendlies,FRD,0,2024-03-25 14:00,Tanzania,Mongolia,True,3,0
 Friendlies,FRD,0,2024-03-25 16:15,Sri Lanka,Bhutan,True,2,0
 Friendlies,FRD,0,2024-03-25 16:59,Azerbaijan,Bulgaria,True,1,1
-Friendlies,FRD,0,2024-03-25 18:00,Montenegro,North Macedonia,True,1,0
 Friendlies,FRD,0,2024-03-25 18:00,Cyprus,Serbia,True,0,1
+Friendlies,FRD,0,2024-03-25 18:00,Montenegro,North Macedonia,True,1,0
 Friendlies,FRD,0,2024-03-25 19:00,Sweden,Albania,True,1,0
 Friendlies,FRD,0,2024-03-25 20:00,Cape Verde,Equatorial Guinea,True,1,0
 Friendlies,FRD,0,2024-03-25 20:00,Guinea,Bermuda,True,5,1
@@ -438,8 +438,8 @@ Friendlies,FRD,0,2024-03-26 16:59,Uganda,Ghana,True,2,2
 Friendlies,FRD,0,2024-03-26 18:00,Finland,Estonia,True,2,1
 Friendlies,FRD,0,2024-03-26 18:00,Latvia,Liechtenstein,True,1,1
 Friendlies,FRD,0,2024-03-26 19:00,Malta,Belarus,True,0,0
-Friendlies,FRD,0,2024-03-26 19:00,Norway,Slovakia,True,1,1
 Friendlies,FRD,0,2024-03-26 19:00,Hungary,Kosovo,True,2,0
+Friendlies,FRD,0,2024-03-26 19:00,Norway,Slovakia,True,1,1
 Friendlies,FRD,0,2024-03-26 20:00,Vanuatu,Brunei Darussalam,True,2,3
 Friendlies,FRD,0,2024-03-26 20:00,Guyana,Cambodia,True,4,1
 Friendlies,FRD,0,2024-03-26 20:00,Czech Republic,Armenia,True,2,1
@@ -452,8 +452,8 @@ Friendlies,FRD,0,2024-03-26 20:45,Scotland,Northern Ireland,True,0,1
 Friendlies,FRD,0,2024-03-26 20:45,Ireland,Switzerland,True,0,1
 Friendlies,FRD,0,2024-03-26 20:45,England,Belgium,True,2,2
 Friendlies,FRD,0,2024-03-26 20:45,Slovenia,Portugal,True,2,0
-Friendlies,FRD,0,2024-03-26 20:45,Germany,Netherlands,True,2,1
 Friendlies,FRD,0,2024-03-26 20:45,Austria,Turkey,True,6,1
+Friendlies,FRD,0,2024-03-26 20:45,Germany,Netherlands,True,2,1
 Friendlies,FRD,0,2024-03-26 21:00,New Zealand,Tunisia,True,0,0
 Friendlies,FRD,0,2024-03-26 21:00,Egypt,Croatia,True,2,4
 Friendlies,FRD,0,2024-03-26 21:00,France,Chile,True,3,2
@@ -526,9 +526,9 @@ Friendlies,FRD,0,2024-06-08 20:00,Belgium,Luxembourg,True,3,0
 Friendlies,FRD,0,2024-06-08 21:30,Spain,Northern Ireland,True,5,1
 Friendlies,FRD,0,2024-06-08 23:30,USA,Colombia,True,1,5
 Friendlies,FRD,0,2024-06-09 03:00,Mexico,Brazil,True,2,3
-Friendlies,FRD,0,2024-06-09 20:45,Italy,Bosnia and Herzegovina,True,1,0
-Friendlies,FRD,0,2024-06-09 20:45,Slovakia,Wales,True,4,0
 Friendlies,FRD,0,2024-06-09 20:45,Montenegro,Georgia,True,1,3
+Friendlies,FRD,0,2024-06-09 20:45,Slovakia,Wales,True,4,0
+Friendlies,FRD,0,2024-06-09 20:45,Italy,Bosnia and Herzegovina,True,1,0
 Friendlies,FRD,0,2024-06-09 21:15,France,Canada,True,0,0
 Friendlies,FRD,0,2024-06-10 01:00,Argentina,Ecuador,True,1,0
 Friendlies,FRD,0,2024-06-10 17:59,Czech Republic,North Macedonia,True,2,1
@@ -538,9 +538,9 @@ Friendlies,FRD,0,2024-06-11 11:00,Mongolia,Cambodia,True,2,1
 Friendlies,FRD,0,2024-06-11 14:15,Brunei Darussalam,Sri Lanka,True,1,0
 Friendlies,FRD,0,2024-06-11 16:00,Azerbaijan,Kazakhstan,True,3,2
 Friendlies,FRD,0,2024-06-11 17:59,Malta,Greece,True,0,2
+Friendlies,FRD,0,2024-06-11 17:59,Belarus,Israel,True,0,4
 Friendlies,FRD,0,2024-06-11 17:59,Moldova,Ukraine,True,0,4
 Friendlies,FRD,0,2024-06-11 17:59,San Marino,Cyprus,True,1,4
-Friendlies,FRD,0,2024-06-11 17:59,Belarus,Israel,True,0,4
 Friendlies,FRD,0,2024-06-11 20:45,Northern Ireland,Andorra,True,2,0
 Friendlies,FRD,0,2024-06-11 20:45,Portugal,Ireland,True,3,0
 Friendlies,FRD,0,2024-06-12 02:00,Chile,Paraguay,True,3,0
@@ -577,11 +577,11 @@ Friendlies,FRD,0,2024-09-06 16:00,Syria,Mauritius,True,2,0
 Nations League,UNL,0,2024-09-06 16:00,Kazakhstan,Norway,True,0,0
 Nations League,UNL,0,2024-09-06 18:00,Lithuania,Cyprus,True,0,1
 Nations League,UNL,0,2024-09-06 20:45,Kosovo,Romania,True,0,3
-Nations League,UNL,0,2024-09-06 20:45,Belgium,Israel,True,3,1
-Nations League,UNL,0,2024-09-06 20:45,Slovenia,Austria,True,1,1
 Nations League,UNL,0,2024-09-06 20:45,Wales,Turkey,True,0,0
 Nations League,UNL,0,2024-09-06 20:45,Iceland,Montenegro,True,2,0
+Nations League,UNL,0,2024-09-06 20:45,Slovenia,Austria,True,1,1
 Nations League,UNL,0,2024-09-06 20:45,France,Italy,True,1,3
+Nations League,UNL,0,2024-09-06 20:45,Belgium,Israel,True,3,1
 Nations League,UNL,0,2024-09-07 15:00,Faroe Islands,North Macedonia,True,1,1
 Nations League,UNL,0,2024-09-07 18:00,Georgia,Czech Republic,True,4,1
 Nations League,UNL,0,2024-09-07 18:00,Moldova,Malta,True,2,0
@@ -600,8 +600,8 @@ Friendlies,FRD,0,2024-09-08 15:00,Malaysia,Lebanon,True,1,0
 Nations League,UNL,0,2024-09-08 15:00,Luxembourg,Belarus,True,0,1
 Nations League,UNL,0,2024-09-08 18:00,Denmark,Serbia,True,2,0
 Nations League,UNL,0,2024-09-08 18:00,Slovakia,Azerbaijan,True,2,0
-Nations League,UNL,0,2024-09-08 18:00,Gibraltar,Liechtenstein,True,2,2
 Nations League,UNL,0,2024-09-08 18:00,Bulgaria,Northern Ireland,True,1,0
+Nations League,UNL,0,2024-09-08 18:00,Gibraltar,Liechtenstein,True,2,2
 Nations League,UNL,0,2024-09-08 20:45,Switzerland,Spain,True,1,4
 Nations League,UNL,0,2024-09-08 20:45,Sweden,Estonia,True,3,0
 Nations League,UNL,0,2024-09-08 20:45,Croatia,Poland,True,1,0
@@ -618,19 +618,19 @@ Nations League,UNL,0,2024-09-09 20:45,Romania,Lithuania,True,3,1
 Friendlies,FRD,0,2024-09-10 15:00,Vietnam,Thailand,True,1,2
 Friendlies,FRD,0,2024-09-10 18:00,Moldova,San Marino,True,1,0
 Nations League,UNL,0,2024-09-10 18:00,Latvia,Faroe Islands,True,1,0
-Nations League,UNL,0,2024-09-10 20:45,Albania,Georgia,True,0,1
-Nations League,UNL,0,2024-09-10 20:45,Czech Republic,Ukraine,True,3,2
-Nations League,UNL,0,2024-09-10 20:45,Netherlands,Germany,True,2,2
 Nations League,UNL,0,2024-09-10 20:45,Hungary,Bosnia and Herzegovina,True,0,0
 Nations League,UNL,0,2024-09-10 20:45,Andorra,Malta,True,0,1
 Nations League,UNL,0,2024-09-10 20:45,North Macedonia,Armenia,True,2,0
 Nations League,UNL,0,2024-09-10 20:45,Ireland,Greece,True,0,2
 Nations League,UNL,0,2024-09-10 20:45,England,Finland,True,2,0
+Nations League,UNL,0,2024-09-10 20:45,Netherlands,Germany,True,2,2
+Nations League,UNL,0,2024-09-10 20:45,Czech Republic,Ukraine,True,3,2
+Nations League,UNL,0,2024-09-10 20:45,Albania,Georgia,True,0,1
 Friendlies,FRD,0,2024-09-11 01:00,USA,New Zealand,True,1,1
 Friendlies,FRD,0,2024-09-11 03:00,Mexico,Canada,True,0,0
 Friendlies,FRD,0,2024-10-10 11:30,Myanmar,Sri Lanka,True,2,0
-Nations League,UNL,0,2024-10-10 18:00,Latvia,North Macedonia,True,0,3
 Nations League,UNL,0,2024-10-10 18:00,Moldova,Andorra,True,2,0
+Nations League,UNL,0,2024-10-10 18:00,Latvia,North Macedonia,True,0,3
 Friendlies,FRD,0,2024-10-10 19:30,Liechtenstein,Hong Kong,True,1,0
 Nations League,UNL,0,2024-10-10 20:45,Norway,Slovenia,True,3,0
 Nations League,UNL,0,2024-10-10 20:45,Austria,Kazakhstan,True,4,0
@@ -643,8 +643,8 @@ Nations League,UNL,0,2024-10-10 20:45,England,Greece,True,1,2
 Friendlies,FRD,0,2024-10-11 04:00,Tokyo Verdy,Singapore,True,1,2
 Friendlies,FRD,0,2024-10-11 14:00,Cambodia,Chinese Taipei,True,3,2
 Nations League,UNL,0,2024-10-11 18:00,Estonia,Azerbaijan,True,3,1
-Nations League,UNL,0,2024-10-11 20:45,Turkey,Montenegro,True,1,0
 Nations League,UNL,0,2024-10-11 20:45,Iceland,Wales,True,2,2
+Nations League,UNL,0,2024-10-11 20:45,Turkey,Montenegro,True,1,0
 Nations League,UNL,0,2024-10-11 20:45,Czech Republic,Albania,True,2,0
 Nations League,UNL,0,2024-10-11 20:45,Ukraine,Georgia,True,1,0
 Nations League,UNL,0,2024-10-11 20:45,Bosnia and Herzegovina,Germany,True,1,2
@@ -672,16 +672,16 @@ Nations League,UNL,0,2024-10-13 20:45,Austria,Norway,True,5,1
 Nations League,UNL,0,2024-10-13 20:45,Faroe Islands,Latvia,True,1,1
 Nations League,UNL,0,2024-10-13 20:45,Greece,Ireland,True,2,0
 Friendlies,FRD,0,2024-10-14 08:00,New Zealand,Malaysia,True,4,0
-Nations League,UNL,0,2024-10-14 18:00,Georgia,Albania,True,0,1
 Nations League,UNL,0,2024-10-14 18:00,Azerbaijan,Slovakia,True,1,3
-Nations League,UNL,0,2024-10-14 20:45,Italy,Israel,True,4,1
-Nations League,UNL,0,2024-10-14 20:45,Belgium,France,True,1,2
+Nations League,UNL,0,2024-10-14 18:00,Georgia,Albania,True,0,1
 Nations League,UNL,0,2024-10-14 20:45,Estonia,Sweden,True,0,3
-Nations League,UNL,0,2024-10-14 20:45,Germany,Netherlands,True,1,0
-Nations League,UNL,0,2024-10-14 20:45,Bosnia and Herzegovina,Hungary,True,0,2
-Nations League,UNL,0,2024-10-14 20:45,Iceland,Turkey,True,2,4
+Nations League,UNL,0,2024-10-14 20:45,Italy,Israel,True,4,1
 Nations League,UNL,0,2024-10-14 20:45,Wales,Montenegro,True,1,0
+Nations League,UNL,0,2024-10-14 20:45,Iceland,Turkey,True,2,4
 Nations League,UNL,0,2024-10-14 20:45,Ukraine,Czech Republic,True,1,1
+Nations League,UNL,0,2024-10-14 20:45,Bosnia and Herzegovina,Hungary,True,0,2
+Nations League,UNL,0,2024-10-14 20:45,Germany,Netherlands,True,1,0
+Nations League,UNL,0,2024-10-14 20:45,Belgium,France,True,1,2
 Friendlies,FRD,0,2024-10-15 14:00,Hong Kong,Cambodia,True,3,0
 Nations League,UNL,0,2024-10-15 20:45,Switzerland,Denmark,True,2,2
 Nations League,UNL,0,2024-10-15 20:45,Spain,Serbia,True,3,0
@@ -697,17 +697,17 @@ Friendlies,FRD,0,2024-11-13 13:00,Bangladesh,Maldives,True,0,1
 Friendlies,FRD,0,2024-11-13 14:00,Tajikistan,Nepal,True,4,0
 Friendlies,FRD,0,2024-11-14 13:00,Hong Kong,Philippines,True,3,1
 Friendlies,FRD,0,2024-11-14 13:00,Singapore,Myanmar,True,3,2
-Friendlies,FRD,0,2024-11-14 13:30,Malaysia,Laos,True,3,1
 Friendlies,FRD,0,2024-11-14 13:30,Thailand,Lebanon,True,0,0
+Friendlies,FRD,0,2024-11-14 13:30,Malaysia,Laos,True,3,1
 Nations League,UNL,0,2024-11-14 16:00,Kazakhstan,Austria,True,0,2
 Nations League,UNL,0,2024-11-14 18:00,Armenia,Faroe Islands,True,0,1
 Friendlies,FRD,0,2024-11-14 19:00,Malta,Liechtenstein,True,2,0
-Nations League,UNL,0,2024-11-14 20:45,Greece,England,True,0,3
-Nations League,UNL,0,2024-11-14 20:45,Ireland,Finland,True,1,0
-Nations League,UNL,0,2024-11-14 20:45,Belgium,Italy,True,0,1
 Nations League,UNL,0,2024-11-14 20:45,Slovenia,Norway,True,1,4
 Nations League,UNL,0,2024-11-14 20:45,France,Israel,True,0,0
+Nations League,UNL,0,2024-11-14 20:45,Belgium,Italy,True,0,1
 Nations League,UNL,0,2024-11-14 20:45,North Macedonia,Latvia,True,1,0
+Nations League,UNL,0,2024-11-14 20:45,Ireland,Finland,True,1,0
+Nations League,UNL,0,2024-11-14 20:45,Greece,England,True,0,3
 Friendlies,FRD,0,2024-11-15 17:00,Russia,Brunei Darussalam,True,11,0
 Nations League,UNL,0,2024-11-15 18:00,Cyprus,Lithuania,True,2,1
 Nations League,UNL,0,2024-11-15 20:45,Denmark,Spain,True,1,2
@@ -722,14 +722,14 @@ Friendlies,FRD,0,2024-11-16 13:00,Bangladesh,Maldives,True,2,1
 Friendlies,FRD,0,2024-11-16 14:00,Nepal,Afghanistan,True,2,0
 Nations League,UNL,0,2024-11-16 15:00,Azerbaijan,Estonia,True,0,0
 Friendlies,FRD,0,2024-11-16 17:15,Sri Lanka,Yemen,True,1,0
-Nations League,UNL,0,2024-11-16 18:00,Montenegro,Iceland,True,0,2
-Nations League,UNL,0,2024-11-16 18:00,Turkey,Wales,True,0,0
-Nations League,UNL,0,2024-11-16 18:00,Georgia,Ukraine,True,1,1
 Nations League,UNL,0,2024-11-16 18:00,Andorra,Moldova,True,0,1
+Nations League,UNL,0,2024-11-16 18:00,Georgia,Ukraine,True,1,1
+Nations League,UNL,0,2024-11-16 18:00,Turkey,Wales,True,0,0
+Nations League,UNL,0,2024-11-16 18:00,Montenegro,Iceland,True,0,2
 Nations League,UNL,0,2024-11-16 20:45,Sweden,Slovakia,True,2,1
-Nations League,UNL,0,2024-11-16 20:45,Netherlands,Hungary,True,4,0
-Nations League,UNL,0,2024-11-16 20:45,Germany,Bosnia and Herzegovina,True,7,0
 Nations League,UNL,0,2024-11-16 20:45,Albania,Czech Republic,True,0,0
+Nations League,UNL,0,2024-11-16 20:45,Germany,Bosnia and Herzegovina,True,7,0
+Nations League,UNL,0,2024-11-16 20:45,Netherlands,Hungary,True,4,0
 Friendlies,FRD,0,2024-11-17 13:30,Thailand,Laos,True,1,1
 Nations League,UNL,0,2024-11-17 15:00,North Macedonia,Faroe Islands,True,1,0
 Nations League,UNL,0,2024-11-17 15:00,Latvia,Armenia,True,1,2
@@ -821,25 +821,25 @@ Friendlies,FRD,0,2025-03-20 13:45,Laos,Sri Lanka,True,1,2
 Nations League,UNL,0,2025-03-20 18:00,Armenia,Georgia,True,0,3
 Nations League,UNL,0,2025-03-20 18:00,Turkey,Hungary,True,3,1
 Friendlies,FRD,0,2025-03-20 19:00,Lebanon,Timor Leste,True,4,0
-Nations League,UNL,0,2025-03-20 20:45,Greece,Scotland,True,0,1
-Nations League,UNL,0,2025-03-20 20:45,Austria,Serbia,True,1,1
-Nations League,UNL,0,2025-03-20 20:45,Netherlands,Spain,True,2,2
-Nations League,UNL,0,2025-03-20 20:45,Italy,Germany,True,1,2
 Nations League,UNL,0,2025-03-20 20:45,Denmark,Portugal,True,1,0
 Nations League,UNL,0,2025-03-20 20:45,Croatia,France,True,2,0
-Nations League,UNL,0,2025-03-20 20:45,Ukraine,Belgium,True,3,1
-Nations League,UNL,0,2025-03-20 20:45,Bulgaria,Ireland,True,1,2
+Nations League,UNL,0,2025-03-20 20:45,Italy,Germany,True,1,2
+Nations League,UNL,0,2025-03-20 20:45,Netherlands,Spain,True,2,2
+Nations League,UNL,0,2025-03-20 20:45,Greece,Scotland,True,0,1
+Nations League,UNL,0,2025-03-20 20:45,Austria,Serbia,True,1,1
 Nations League,UNL,0,2025-03-20 20:45,Slovakia,Slovenia,True,0,0
 Nations League,UNL,0,2025-03-20 20:45,Kosovo,Iceland,True,2,1
+Nations League,UNL,0,2025-03-20 20:45,Bulgaria,Ireland,True,1,2
+Nations League,UNL,0,2025-03-20 20:45,Ukraine,Belgium,True,3,1
 Friendlies,FRD,0,2025-03-21 13:30,Singapore,Nepal,True,0,1
 Friendlies,FRD,0,2025-03-21 14:00,Thailand,Afghanistan,True,2,0
 WC Qual. UEFA,WCQ,0,2025-03-21 18:00,Cyprus,San Marino,True,2,0
 Friendlies,FRD,0,2025-03-21 20:45,Northern Ireland,Switzerland,True,1,1
 WC Qual. UEFA,WCQ,0,2025-03-21 20:45,England,Albania,True,2,0
 WC Qual. UEFA,WCQ,0,2025-03-21 20:45,Andorra,Latvia,True,0,1
-WC Qual. UEFA,WCQ,0,2025-03-21 20:45,Romania,Bosnia and Herzegovina,True,0,1
 WC Qual. UEFA,WCQ,0,2025-03-21 20:45,Poland,Lithuania,True,1,0
 WC Qual. UEFA,WCQ,0,2025-03-21 20:45,Malta,Finland,True,0,1
+WC Qual. UEFA,WCQ,0,2025-03-21 20:45,Romania,Bosnia and Herzegovina,True,0,1
 Friendlies,FRD,0,2025-03-22 01:00,Puerto Rico,Dominican Republic,True,2,2
 WC Qual. UEFA,WCQ,0,2025-03-22 15:00,Liechtenstein,North Macedonia,True,0,3
 Friendlies,FRD,0,2025-03-22 18:00,Luxembourg,Sweden,True,1,0
@@ -875,10 +875,10 @@ Friendlies,FRD,0,2025-03-25 18:45,Azerbaijan,Belarus,True,0,2
 Friendlies,FRD,0,2025-03-25 19:00,Sweden,Northern Ireland,True,5,1
 Friendlies,FRD,0,2025-03-25 20:45,Switzerland,Luxembourg,True,3,1
 WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Israel,Norway,True,2,4
-WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Liechtenstein,Kazakhstan,True,0,2
-WC Qual. UEFA,WCQ,0,2025-03-25 20:45,North Macedonia,Wales,True,1,1
-WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Montenegro,Faroe Islands,True,1,0
 WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Gibraltar,Czech Republic,True,0,4
+WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Montenegro,Faroe Islands,True,1,0
+WC Qual. UEFA,WCQ,0,2025-03-25 20:45,North Macedonia,Wales,True,1,1
+WC Qual. UEFA,WCQ,0,2025-03-25 20:45,Liechtenstein,Kazakhstan,True,0,2
 Friendlies,FRD,0,2025-03-25 22:30,Niger,Bonaire,True,6,0
 Friendlies,FRD,0,2025-03-26 01:00,Dominican Republic,Puerto Rico,True,2,0
 Friendlies,FRD,0,2025-04-18 01:00,Anguilla,British Virgin Islands,True,0,0
@@ -922,11 +922,11 @@ Nations League,UNL,0,2025-06-05 21:00,Spain,France,True,5,4
 Friendlies,FRD,0,2025-06-06 17:00,Equatorial Guinea,Gambia,True,1,2
 Friendlies,FRD,0,2025-06-06 18:00,Central African Republic,Mauritania,True,2,1
 Friendlies,FRD,0,2025-06-06 18:00,Bulgaria,Cyprus,True,2,2
-Friendlies,FRD,0,2025-06-06 18:00,Guinea Bissau,Burundi,True,0,1
 Friendlies,FRD,0,2025-06-06 18:00,Burkina Faso,Zimbabwe,True,2,0
+Friendlies,FRD,0,2025-06-06 18:00,Guinea Bissau,Burundi,True,0,1
+Friendlies,FRD,0,2025-06-06 19:00,Kosovo,Armenia,True,5,2
 Friendlies,FRD,0,2025-06-06 19:00,Russia,Nigeria,True,1,1
 Friendlies,FRD,0,2025-06-06 19:00,Luxembourg,Slovenia,True,0,1
-Friendlies,FRD,0,2025-06-06 19:00,Kosovo,Armenia,True,5,2
 Friendlies,FRD,0,2025-06-06 19:30,South Africa,Tanzania,True,0,0
 Friendlies,FRD,0,2025-06-06 19:30,Hungary,Sweden,True,0,2
 Friendlies,FRD,0,2025-06-06 20:45,Scotland,Iceland,True,1,3
@@ -935,9 +935,9 @@ Friendlies,FRD,0,2025-06-06 20:45,Poland,Moldova,True,2,0
 WC Qual. UEFA,WCQ,0,2025-06-06 20:45,Gibraltar,Croatia,True,0,7
 WC Qual. UEFA,WCQ,0,2025-06-06 20:45,Norway,Italy,True,3,0
 WC Qual. UEFA,WCQ,0,2025-06-06 20:45,Czech Republic,Montenegro,True,2,0
-WC Qual. UEFA,WCQ,0,2025-06-06 20:45,North Macedonia,Belgium,True,1,1
 WC Qual. UEFA,WCQ,0,2025-06-06 20:45,Wales,Liechtenstein,True,3,0
 WC Qual. UEFA,WCQ,0,2025-06-06 20:45,Estonia,Israel,True,1,3
+WC Qual. UEFA,WCQ,0,2025-06-06 20:45,North Macedonia,Belgium,True,1,1
 Friendlies,FRD,0,2025-06-06 21:00,Gabon,Niger,True,3,4
 Friendlies,FRD,0,2025-06-06 21:00,Cameroon,Uganda,True,3,0
 Friendlies,FRD,0,2025-06-06 22:00,Morocco,Tunisia,True,2,0
@@ -964,34 +964,34 @@ Friendlies,FRD,0,2025-06-09 17:00,Uganda,Gambia,True,1,1
 Friendlies,FRD,0,2025-06-09 18:00,Liechtenstein,Scotland,True,0,4
 Friendlies,FRD,0,2025-06-09 19:00,Kosovo,Comoros,True,4,2
 Friendlies,FRD,0,2025-06-09 20:00,Montenegro,Armenia,True,2,2
-WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Croatia,Czech Republic,True,5,1
-WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Italy,Moldova,True,2,0
-WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Faroe Islands,Gibraltar,True,2,1
 WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Belgium,Wales,True,4,3
 WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Estonia,Norway,True,0,1
+WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Faroe Islands,Gibraltar,True,2,1
+WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Italy,Moldova,True,2,0
+WC Qual. UEFA,WCQ,0,2025-06-09 20:45,Croatia,Czech Republic,True,5,1
 Friendlies,FRD,0,2025-06-09 21:00,Gabon,Guinea Bissau,True,2,0
 Friendlies,FRD,0,2025-06-09 21:00,Algeria,Rwanda,True,2,0
-Friendlies,FRD,0,2025-06-09 22:00,Morocco,Benin,True,1,0
 Friendlies,FRD,0,2025-06-09 22:00,Equatorial Guinea,Cameroon,True,1,1
+Friendlies,FRD,0,2025-06-09 22:00,Morocco,Benin,True,1,0
 Friendlies,FRD,0,2025-06-10 17:00,Kenya,Chad,True,2,1
 Friendlies,FRD,0,2025-06-10 18:00,Niger,Zimbabwe,True,1,1
 Friendlies,FRD,0,2025-06-10 18:00,Burundi,Mauritania,True,0,0
 Friendlies,FRD,0,2025-06-10 18:00,Slovenia,Bosnia and Herzegovina,True,2,1
 Friendlies,FRD,0,2025-06-10 18:00,Azerbaijan,Hungary,True,1,2
 Friendlies,FRD,0,2025-06-10 19:00,Denmark,Lithuania,True,5,0
-Friendlies,FRD,0,2025-06-10 19:00,Sweden,Algeria,True,4,3
 Friendlies,FRD,0,2025-06-10 19:00,Belarus,Russia,True,1,4
+Friendlies,FRD,0,2025-06-10 19:00,Sweden,Algeria,True,4,3
 Friendlies,FRD,0,2025-06-10 19:30,South Africa,Mozambique,True,2,0
 Friendlies,FRD,0,2025-06-10 20:45,Slovakia,Israel,True,0,1
-Friendlies,FRD,0,2025-06-10 20:45,Luxembourg,Ireland,True,0,0
 Friendlies,FRD,0,2025-06-10 20:45,Northern Ireland,Iceland,True,1,0
 Friendlies,FRD,0,2025-06-10 20:45,England,Senegal,True,1,3
 Friendlies,FRD,0,2025-06-10 20:45,Greece,Bulgaria,True,4,0
-WC Qual. UEFA,WCQ,0,2025-06-10 20:45,San Marino,Austria,True,0,4
+Friendlies,FRD,0,2025-06-10 20:45,Luxembourg,Ireland,True,0,0
+WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Romania,Cyprus,True,2,0
 WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Netherlands,Malta,True,8,0
 WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Serbia,Andorra,True,3,0
 WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Latvia,Albania,True,1,1
-WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Romania,Cyprus,True,2,0
+WC Qual. UEFA,WCQ,0,2025-06-10 20:45,San Marino,Austria,True,0,4
 WC Qual. UEFA,WCQ,0,2025-06-10 20:45,Finland,Poland,True,2,1
 Friendlies,FRD,0,2025-06-10 23:00,New Zealand,Ukraine,True,1,2
 Friendlies,FRD,0,2025-06-11 02:00,USA,Switzerland,True,0,4
@@ -1039,47 +1039,47 @@ WC Qual. UEFA,WCQ,0,2025-09-04 20:45,Luxembourg,Northern Ireland,True,1,3
 Friendlies,FRD,0,2025-09-05 11:45,Australia,New Zealand,True,1,0
 Friendlies,FRD,0,2025-09-05 15:30,Indonesia,Chinese Taipei,True,6,0
 Friendlies,FRD,0,2025-09-05 20:00,Romania,Canada,True,0,3
+WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Moldova,Israel,True,0,4
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Faroe Islands,Croatia,True,0,1
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Italy,Estonia,True,5,0
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Denmark,Scotland,True,0,0
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Ukraine,France,True,0,2
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Montenegro,Czech Republic,True,0,2
-WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Moldova,Israel,True,0,4
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Iceland,Azerbaijan,True,5,0
+WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Greece,Belarus,True,5,1
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Switzerland,Kosovo,True,4,0
 WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Slovenia,Sweden,True,2,2
-WC Qual. UEFA,WCQ,0,2025-09-05 20:45,Greece,Belarus,True,5,1
 Friendlies,FRD,0,2025-09-06 13:30,Sri Lanka,Maldives,True,0,3
 Friendlies,FRD,0,2025-09-06 13:45,Nepal,Bangladesh,True,0,0
 WC Qual. UEFA,WCQ,0,2025-09-06 15:00,Latvia,Serbia,True,0,1
-WC Qual. UEFA,WCQ,0,2025-09-06 18:00,England,Andorra,True,2,0
 WC Qual. UEFA,WCQ,0,2025-09-06 18:00,Armenia,Portugal,True,0,5
+WC Qual. UEFA,WCQ,0,2025-09-06 18:00,England,Andorra,True,2,0
 Friendlies,FRD,0,2025-09-06 19:00,Egypt B,Tunisia,True,1,0
-WC Qual. UEFA,WCQ,0,2025-09-06 20:45,San Marino,Bosnia and Herzegovina,True,0,6
-WC Qual. UEFA,WCQ,0,2025-09-06 20:45,Austria,Cyprus,True,1,0
 WC Qual. UEFA,WCQ,0,2025-09-06 20:45,Ireland,Hungary,True,2,2
+WC Qual. UEFA,WCQ,0,2025-09-06 20:45,Austria,Cyprus,True,1,0
+WC Qual. UEFA,WCQ,0,2025-09-06 20:45,San Marino,Bosnia and Herzegovina,True,0,6
 Friendlies,FRD,0,2025-09-06 23:00,USA,South Korea,True,0,2
 Friendlies,FRD,0,2025-09-07 04:00,Mexico,Japan,True,0,0
 WC Qual. UEFA,WCQ,0,2025-09-07 15:00,Georgia,Bulgaria,True,3,0
 WC Qual. UEFA,WCQ,0,2025-09-07 18:00,North Macedonia,Liechtenstein,True,5,0
 WC Qual. UEFA,WCQ,0,2025-09-07 18:00,Lithuania,Netherlands,True,2,3
-WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Luxembourg,Slovakia,True,0,1
 WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Poland,Finland,True,3,1
+WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Luxembourg,Slovakia,True,0,1
+WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Turkey,Spain,True,0,6
 WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Germany,Northern Ireland,True,3,1
 WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Belgium,Kazakhstan,True,6,0
-WC Qual. UEFA,WCQ,0,2025-09-07 20:45,Turkey,Spain,True,0,6
 Friendlies,FRD,0,2025-09-08 15:00,Malaysia,Palestine,True,0,3
 Friendlies,FRD,0,2025-09-08 15:30,Indonesia,Lebanon,True,0,0
 Friendlies,FRD,0,2025-09-08 18:00,Kuwait,Syria,True,2,2
 Friendlies,FRD,0,2025-09-08 18:30,United Arab Emirates,Bahrain,True,1,0
 Friendlies,FRD,0,2025-09-08 19:15,Czech Republic,Saudi Arabia,True,1,1
-WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Gibraltar,Faroe Islands,True,0,1
 WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Croatia,Montenegro,True,4,0
 WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Israel,Italy,True,4,5
 WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Greece,Denmark,True,0,3
+WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Gibraltar,Faroe Islands,True,0,1
 WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Belarus,Scotland,True,0,2
-WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Switzerland,Slovenia,True,3,0
 WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Kosovo,Sweden,True,2,0
+WC Qual. UEFA,WCQ,0,2025-09-08 20:45,Switzerland,Slovenia,True,3,0
 Friendlies,FRD,0,2025-09-09 09:00,New Zealand,Australia,True,1,3
 Friendlies,FRD,0,2025-09-09 13:30,Singapore,Myanmar,True,1,1
 Friendlies,FRD,0,2025-09-09 14:15,Sri Lanka,Maldives,True,1,1
@@ -1088,13 +1088,13 @@ WC Qual. UEFA,WCQ,0,2025-09-09 18:00,Armenia,Ireland,True,2,1
 WC Qual. UEFA,WCQ,0,2025-09-09 18:00,Azerbaijan,Ukraine,True,1,1
 Friendlies,FRD,0,2025-09-09 19:00,Jordan,Dominican Republic,True,3,0
 Friendlies,FRD,0,2025-09-09 20:45,Wales,Canada,True,0,1
-WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Bosnia and Herzegovina,Austria,True,1,2
 WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Cyprus,Romania,True,2,2
-WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Albania,Latvia,True,1,0
 WC Qual. UEFA,WCQ,0,2025-09-09 20:45,France,Iceland,True,2,1
 WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Hungary,Portugal,True,2,3
 WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Serbia,England,True,0,5
+WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Albania,Latvia,True,1,0
 WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Norway,Moldova,True,11,1
+WC Qual. UEFA,WCQ,0,2025-09-09 20:45,Bosnia and Herzegovina,Austria,True,1,2
 Friendlies,FRD,0,2025-09-09 21:00,Egypt B,Tunisia,True,3,0
 Friendlies,FRD,0,2025-09-09 21:00,Malta,San Marino,True,3,1
 Friendlies,FRD,0,2025-09-10 01:30,USA,Japan,True,2,0
@@ -1113,12 +1113,12 @@ Friendlies,FRD,0,2025-10-09 20:00,Romania,Moldova,True,2,1
 Friendlies,FRD,0,2025-10-09 20:45,Poland,New Zealand,True,1,0
 Friendlies,FRD,0,2025-10-09 20:45,England,Wales,True,3,0
 WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Scotland,Greece,True,3,1
-WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Cyprus,Bosnia and Herzegovina,True,2,2
 WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Austria,San Marino,True,10,0
-WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Belarus,Denmark,True,0,6
-WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Faroe Islands,Montenegro,True,4,0
+WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Cyprus,Bosnia and Herzegovina,True,2,2
 WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Czech Republic,Croatia,True,0,0
 WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Malta,Netherlands,True,0,4
+WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Belarus,Denmark,True,0,6
+WC Qual. UEFA,WCQ,0,2025-10-09 20:45,Faroe Islands,Montenegro,True,4,0
 Friendlies,FRD,0,2025-10-09 21:00,Morocco,Bahrain,True,1,0
 Friendlies,FRD,0,2025-10-09 21:30,Algeria,Palestine,True,3,0
 Friendlies,FRD,0,2025-10-10 13:00,South Korea,Brazil,True,0,5
@@ -1160,14 +1160,14 @@ Friendlies,FRD,0,2025-10-12 21:00,Bahrain,Egypt B,True,0,4
 Friendlies,FRD,0,2025-10-13 14:45,Uruguay,Uzbekistan,True,2,1
 Friendlies,FRD,0,2025-10-13 18:00,Montenegro,Liechtenstein,True,2,1
 Friendlies,FRD,0,2025-10-13 19:00,Algeria,Palestine,True,0,1
-WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Slovakia,Luxembourg,True,2,0
-WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Slovenia,Switzerland,True,0,0
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Iceland,France,True,2,2
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Northern Ireland,Germany,True,0,1
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Wales,Belgium,True,2,4
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,North Macedonia,Kazakhstan,True,1,1
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Ukraine,Azerbaijan,True,2,1
 WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Sweden,Kosovo,True,0,1
+WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Slovenia,Switzerland,True,0,0
+WC Qual. UEFA,WCQ,0,2025-10-13 20:45,Slovakia,Luxembourg,True,2,0
 Friendlies,FRD,0,2025-10-14 13:00,South Korea,Paraguay,True,2,0
 Friendlies,FRD,0,2025-10-14 17:00,Kuwait,Morocco B,True,0,1
 Friendlies,FRD,0,2025-10-14 17:00,Iran,Tanzania,True,2,0
@@ -1175,13 +1175,13 @@ Friendlies,FRD,0,2025-10-14 18:00,Norway,New Zealand,True,1,1
 WC Qual. UEFA,WCQ,0,2025-10-14 18:00,Estonia,Moldova,True,1,1
 Friendlies,FRD,0,2025-10-14 19:00,Russia,Bolivia,True,3,0
 Friendlies,FRD,0,2025-10-14 19:00,Albania,Jordan,True,4,2
-WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Italy,Israel,True,3,0
-WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Spain,Bulgaria,True,4,0
 WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Portugal,Hungary,True,2,2
 WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Latvia,England,True,0,5
 WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Andorra,Serbia,True,1,3
 WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Ireland,Armenia,True,1,0
 WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Turkey,Georgia,True,4,1
+WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Spain,Bulgaria,True,4,0
+WC Qual. UEFA,WCQ,0,2025-10-14 20:45,Italy,Israel,True,3,0
 Friendlies,FRD,0,2025-10-15 02:00,Puerto Rico,Argentina,True,0,6
 Friendlies,FRD,0,2025-10-15 02:30,Canada,Colombia,True,0,0
 Friendlies,FRD,0,2025-10-15 03:00,USA,Australia,True,2,1
@@ -1202,17 +1202,17 @@ Friendlies,FRD,0,2025-11-13 18:00,Czech Republic,San Marino,True,1,0
 WC Qual. UEFA,WCQ,0,2025-11-13 18:00,Norway,Estonia,True,4,1
 WC Qual. UEFA,WCQ,0,2025-11-13 18:00,Armenia,Hungary,True,0,1
 WC Qual. UEFA,WCQ,0,2025-11-13 18:00,Azerbaijan,Iceland,True,0,2
-WC Qual. UEFA,WCQ,0,2025-11-13 20:45,Moldova,Italy,True,0,2
-WC Qual. UEFA,WCQ,0,2025-11-13 20:45,France,Ukraine,True,4,0
 WC Qual. UEFA,WCQ,0,2025-11-13 20:45,Ireland,Portugal,True,2,0
 WC Qual. UEFA,WCQ,0,2025-11-13 20:45,England,Serbia,True,2,0
+WC Qual. UEFA,WCQ,0,2025-11-13 20:45,France,Ukraine,True,4,0
+WC Qual. UEFA,WCQ,0,2025-11-13 20:45,Moldova,Italy,True,0,2
 WC Qual. UEFA,WCQ,0,2025-11-13 20:45,Andorra,Albania,True,0,1
 Friendlies,FRD,0,2025-11-14 01:30,Canada,Ecuador,True,0,0
 Friendlies,FRD,0,2025-11-14 12:00,South Korea,Bolivia,True,2,0
 Friendlies,FRD,0,2025-11-14 15:00,Egypt B,Algeria B,True,3,2
-Friendlies,FRD,0,2025-11-14 16:00,Uganda,Chad,True,2,1
 Friendlies,FRD,0,2025-11-14 16:00,Oman,Sudan,True,2,0
 Friendlies,FRD,0,2025-11-14 16:00,Kenya,Equatorial Guinea,True,0,1
+Friendlies,FRD,0,2025-11-14 16:00,Uganda,Chad,True,2,1
 Friendlies,FRD,0,2025-11-14 17:00,Uzbekistan,Egypt,True,2,0
 Friendlies,FRD,0,2025-11-14 17:00,Angola,Argentina,True,0,2
 Friendlies,FRD,0,2025-11-14 17:30,Saudi Arabia,Ivory Coast,True,1,0
@@ -1250,14 +1250,14 @@ Friendlies,FRD,0,2025-11-16 01:30,Colombia,New Zealand,True,2,1
 Friendlies,FRD,0,2025-11-16 02:00,Mexico,Uruguay,True,0,0
 WC Qual. UEFA,WCQ,0,2025-11-16 15:00,Portugal,Armenia,True,9,1
 WC Qual. UEFA,WCQ,0,2025-11-16 15:00,Hungary,Ireland,True,2,3
-WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Azerbaijan,France,True,1,3
-WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Serbia,Latvia,True,2,1
 WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Albania,England,True,0,2
 WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Ukraine,Iceland,True,2,0
+WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Serbia,Latvia,True,2,1
+WC Qual. UEFA,WCQ,0,2025-11-16 18:00,Azerbaijan,France,True,1,3
 WC Qual. UEFA,WCQ,0,2025-11-16 20:45,Israel,Moldova,True,4,1
 WC Qual. UEFA,WCQ,0,2025-11-16 20:45,Italy,Norway,True,1,4
-Friendlies,FRD,0,2025-11-17 15:00,Equatorial Guinea,Madagascar,True,0,2
 Friendlies,FRD,0,2025-11-17 15:00,Egypt B,Algeria B,True,0,0
+Friendlies,FRD,0,2025-11-17 15:00,Equatorial Guinea,Madagascar,True,0,2
 Friendlies,FRD,0,2025-11-17 16:00,Chad,Mozambique,True,2,2
 Friendlies,FRD,0,2025-11-17 16:30,Bahrain,Somalia,True,1,2
 Friendlies,FRD,0,2025-11-17 17:00,Egypt,Cape Verde,True,1,1
@@ -1268,22 +1268,22 @@ Friendlies,FRD,0,2025-11-17 18:00,Finland,Andorra,True,4,0
 WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Montenegro,Croatia,True,2,3
 WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Netherlands,Lithuania,True,4,0
 WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Germany,Slovakia,True,6,0
+WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Czech Republic,Gibraltar,True,6,0
 WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Malta,Poland,True,2,3
 WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Northern Ireland,Luxembourg,True,1,0
-WC Qual. UEFA,WCQ,0,2025-11-17 20:45,Czech Republic,Gibraltar,True,6,0
 Friendlies,FRD,0,2025-11-18 12:00,South Korea,Ghana,True,1,0
 Friendlies,FRD,0,2025-11-18 15:40,Lesotho,Malawi,True,0,1
 Friendlies,FRD,0,2025-11-18 16:00,Oman,Ivory Coast,True,0,2
 Friendlies,FRD,0,2025-11-18 16:00,Senegal,Kenya,True,8,0
 Friendlies,FRD,0,2025-11-18 16:30,Guinea,Niger,True,1,1
-Friendlies,FRD,0,2025-11-18 17:00,Burkina Faso,Benin,True,3,0
 Friendlies,FRD,0,2025-11-18 17:00,Kuwait,Gambia,True,2,2
+Friendlies,FRD,0,2025-11-18 17:00,Burkina Faso,Benin,True,3,0
 Friendlies,FRD,0,2025-11-18 17:00,Angola,Zambia,True,3,2
 Friendlies,FRD,0,2025-11-18 17:00,Uzbekistan,Iran,True,0,0
 Friendlies,FRD,0,2025-11-18 17:30,Saudi Arabia,Algeria,True,0,2
-Friendlies,FRD,0,2025-11-18 18:00,Cyprus,Estonia,True,2,4
 Friendlies,FRD,0,2025-11-18 18:00,Faroe Islands,Kazakhstan,True,1,0
 Friendlies,FRD,0,2025-11-18 18:00,Chile,Peru,True,2,1
+Friendlies,FRD,0,2025-11-18 18:00,Cyprus,Estonia,True,2,4
 Friendlies,FRD,0,2025-11-18 19:00,Jordan,Mali,True,0,0
 Friendlies,FRD,0,2025-11-18 20:00,Morocco,Uganda,True,4,0
 Friendlies,FRD,0,2025-11-18 20:30,Brazil,Tunisia,True,1,1
@@ -1292,16 +1292,16 @@ WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Belgium,Liechtenstein,True,7,0
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Scotland,Denmark,True,4,2
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Spain,Turkey,True,2,2
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Romania,San Marino,True,7,1
+WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Austria,Bosnia and Herzegovina,True,1,1
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Bulgaria,Georgia,True,2,1
-WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Belarus,Greece,True,0,0
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Sweden,Slovenia,True,1,1
 WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Kosovo,Switzerland,True,1,1
-WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Austria,Bosnia and Herzegovina,True,1,1
+WC Qual. UEFA,WCQ,0,2025-11-18 20:45,Belarus,Greece,True,0,0
 Friendlies,FRD,0,2025-11-19 01:00,USA,Uruguay,True,5,1
-Friendlies,FRD,0,2025-11-19 02:30,Venezuela,Canada,True,0,2
-Friendlies,FRD,0,2025-11-19 02:30,Ecuador,New Zealand,True,2,0
 Friendlies,FRD,0,2025-11-19 02:30,Mexico,Paraguay,True,1,2
 Friendlies,FRD,0,2025-11-19 02:30,Colombia,Australia,True,3,0
+Friendlies,FRD,0,2025-11-19 02:30,Ecuador,New Zealand,True,2,0
+Friendlies,FRD,0,2025-11-19 02:30,Venezuela,Canada,True,0,2
 Friendlies,FRD,0,2025-12-13 17:00,FAR Forces Armee Royales,Uganda,True,2,2
 Friendlies,FRD,0,2025-12-14 15:00,Union Touarga Sport Rabat,Benin,True,0,1
 Friendlies,FRD,0,2025-12-16 15:00,South Africa,Ghana,True,1,0
@@ -1333,12 +1333,12 @@ Nations League,UNL,0,2026-03-26 18:00,Malta,Luxembourg,True,0,2
 Nations League,UNL,0,2026-03-26 18:00,Gibraltar,Latvia,True,0,1
 WC Qual. UEFA,WCQ,0,2026-03-26 18:00,Turkey,Romania,True,1,0
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Denmark,North Macedonia,True,4,0
-WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Czech Republic,Ireland,True,2,2
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Slovakia,Kosovo,True,3,4
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Ukraine,Sweden,True,1,3
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Poland,Albania,True,2,1
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Italy,Northern Ireland,True,2,0
 WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Wales,Bosnia and Herzegovina,True,1,1
+WC Qual. UEFA,WCQ,0,2026-03-26 20:45,Czech Republic,Ireland,True,2,2
 Friendlies,FRD,0,2026-03-26 21:00,Brazil,France,True,1,2
 Friendlies,FRD,0,2026-03-27 00:30,Colombia,Croatia,True,1,2
 Friendlies,FRD,0,2026-03-27 13:30,Iran,Nigeria,True,1,2
@@ -1359,9 +1359,9 @@ Friendlies,FRD,0,2026-03-27 20:45,England,Uruguay,True,1,1
 Friendlies,FRD,0,2026-03-27 21:00,Spain,Serbia,True,3,0
 Friendlies,FRD,0,2026-03-27 21:15,Ecuador,Morocco,True,1,1
 Friendlies,FRD,0,2026-03-28 00:15,Argentina,Mauritania,True,2,1
-Friendlies,FRD,0,2026-03-28 15:00,San Marino,Faroe Islands,True,1,2
 Friendlies,FRD,0,2026-03-28 15:00,Kyrgyzstan,Madagascar,True,2,5
 Friendlies,FRD,0,2026-03-28 15:00,South Korea,Ivory Coast,True,0,4
+Friendlies,FRD,0,2026-03-28 15:00,San Marino,Faroe Islands,True,1,2
 Friendlies,FRD,0,2026-03-28 17:00,Botswana,Zimbabwe,True,0,3
 Friendlies,FRD,0,2026-03-28 17:00,Senegal,Peru,True,2,0
 Friendlies,FRD,0,2026-03-28 18:00,Hungary,Slovenia,True,1,0
@@ -1469,8 +1469,8 @@ Friendlies,FRD,0,2026-06-04 15:00,Lesotho,Kenya,True,1,1
 Friendlies,FRD,0,2026-06-04 18:00,Northern Ireland,Guinea,True,1,0
 Friendlies,FRD,0,2026-06-04 18:00,Slovenia,Cyprus,True,1,1
 Friendlies,FRD,0,2026-06-04 18:30,Iran,Mali,True,2,0
-Friendlies,FRD,0,2026-06-04 19:00,Sweden,Greece,True,2,2
 Friendlies,FRD,0,2026-06-04 19:00,Andorra,Liechtenstein,True,2,0
+Friendlies,FRD,0,2026-06-04 19:00,Sweden,Greece,True,2,2
 Friendlies,FRD,0,2026-06-04 21:00,Spain,Iraq,True,1,1
 Friendlies,FRD,0,2026-06-04 21:10,France,Ivory Coast,True,1,2
 Friendlies,FRD,0,2026-06-05 02:00,Czech Republic,Guatemala,True,3,1
@@ -1562,15 +1562,6 @@ Friendlies,FRD,0,2026-06-10 18:00,Pakistan,Afghanistan,True,2,0
 Friendlies,FRD,0,2026-06-10 21:45,Portugal,Nigeria,True,2,1
 Friendlies,FRD,0,2026-06-10 23:00,England,Costa Rica,True,3,0
 Friendlies,FRD,0,2026-06-11 02:00,Bolivia,Algeria,True,0,4
-Nations League,UNL,0,2026-11-15 15:00,Latvia,Armenia,True,0,0
-Nations League,UNL,0,2026-11-15 15:00,Cyprus,Montenegro,True,1,4
-Friendlies,FRD,0,2026-11-15 18:00,Suriname,Eswatini,True,4,0
-Nations League,UNL,0,2026-11-15 18:00,Finland,San Marino,True,7,2
-Nations League,UNL,0,2026-11-15 18:00,Belarus,Albania,True,0,2
-Nations League,UNL,0,2026-11-15 20:45,Spain,England,True,2,3
-Nations League,UNL,0,2026-11-15 20:45,France,Türkiye,True,2,1
-Nations League,UNL,0,2026-11-15 20:45,Croatia,Czechia,True,2,1
-Nations League,UNL,0,2026-11-15 20:45,Belgium,Italy,True,4,1
 Nations League,UNL,0,2026-11-16 16:00,Kazakhstan,Slovakia,True,2,2
 Nations League,UNL,0,2026-11-16 16:00,Faroe Islands,Moldova,True,1,0
 Nations League,UNL,0,2026-11-16 18:00,Lithuania,Liechtenstein,True,2,1
@@ -1578,10 +1569,10 @@ Nations League,UNL,0,2026-11-16 18:00,Iceland,Luxembourg,True,3,0
 Nations League,UNL,0,2026-11-16 18:00,Estonia,Bulgaria,True,2,1
 Friendlies,FRD,0,2026-11-16 19:00,Andorra,Azerbaijan,True,1,3
 Nations League,UNL,0,2026-11-16 20:45,Switzerland,Scotland,True,4,0
-Nations League,UNL,0,2026-11-16 20:45,North Macedonia,Slovenia,True,0,3
 Nations League,UNL,0,2026-11-16 20:45,Greece,Serbia,True,1,0
 Nations League,UNL,0,2026-11-16 20:45,Gibraltar,Malta,True,1,1
 Nations League,UNL,0,2026-11-16 20:45,Germany,Netherlands,True,5,0
+Nations League,UNL,0,2026-11-16 20:45,North Macedonia,Slovenia,True,0,3
 Friendlies,FRD,0,2026-11-17 06:30,Tahiti,Cook Islands,True,3,3
 Friendlies,FRD,0,2026-11-17 07:00,Malaysia,Yemen,True,2,1
 Friendlies,FRD,0,2026-11-17 11:00,Singapore,Brazil,True,0,7
@@ -1592,18 +1583,18 @@ Friendlies,FRD,0,2026-11-17 14:10,Japan,Paraguay,True,1,2
 Friendlies,FRD,0,2026-11-17 15:00,Qatar,South Korea,True,0,1
 Friendlies,FRD,0,2026-11-17 15:10,United Arab Emirates,Syria,True,4,2
 Friendlies,FRD,0,2026-11-17 16:30,Saudi Arabia,Uzbekistan,True,1,2
-Friendlies,FRD,0,2026-11-17 17:00,Russia,Venezuela,True,2,0
 Friendlies,FRD,0,2026-11-17 17:00,Jordan,Australia,True,2,0
+Friendlies,FRD,0,2026-11-17 17:00,Russia,Venezuela,True,2,0
 Friendlies,FRD,0,2026-11-17 17:15,Iraq,Iran,True,1,1
 Friendlies,FRD,0,2026-11-17 17:30,Kuwait,Honduras,True,0,2
+Nations League,UNL,0,2026-11-17 20:45,Wales,Portugal,True,2,3
+Nations League,UNL,0,2026-11-17 20:45,Ukraine,Georgia,True,1,0
+Nations League,UNL,0,2026-11-17 20:45,Republic of Ireland,Kosovo,True,3,0
+Nations League,UNL,0,2026-11-17 20:45,Poland,Sweden,True,1,1
 Nations League,UNL,0,2026-11-17 20:45,Israel,Austria,True,1,1
 Nations League,UNL,0,2026-11-17 20:45,Hungary,Northern Ireland,True,1,1
 Nations League,UNL,0,2026-11-17 20:45,Denmark,Norway,True,2,3
 Nations League,UNL,0,2026-11-17 20:45,Bosnia-Herzegovina,Romania,True,2,1
-Nations League,UNL,0,2026-11-17 20:45,Poland,Sweden,True,1,1
-Nations League,UNL,0,2026-11-17 20:45,Republic of Ireland,Kosovo,True,3,0
-Nations League,UNL,0,2026-11-17 20:45,Wales,Portugal,True,2,3
-Nations League,UNL,0,2026-11-17 20:45,Ukraine,Georgia,True,1,0
 Friendlies,FRD,0,2026-11-18 00:00,Chile,Colombia,True,0,0
 Friendlies,FRD,0,2026-11-18 00:00,Argentina,Costa Rica,True,7,0
 Friendlies,FRD,0,2026-11-18 00:30,Uruguay,Dominican Republic,True,5,0
@@ -1612,3 +1603,4 @@ Friendlies,FRD,0,2026-12-10 00:00,Peru,Panama,True,4,0
 Friendlies,FRD,0,2026-12-13 21:30,United States,Jamaica,True,4,0
 Friendlies,FRD,0,2026-12-27 16:00,Saudi Arabia,Qatar,True,0,0
 Friendlies,FRD,0,2027-01-02 16:00,Saudi Arabia,Jordan,False,,
+Friendlies,FRD,0,2027-01-09 21:00,Oman,Jordan,False,,
