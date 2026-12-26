@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-26T18:13:45",
- "pronostici_totali": 211,
- "partite_distinte": 211,
+ "aggiornato": "2026-12-26T21:20:14",
+ "pronostici_totali": 210,
+ "partite_distinte": 210,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
  "verificati": 205,
  "colti": 107,
@@ -265,16 +265,16 @@
   }
  ],
  "avvertenze": [],
- "non_verificabili": 6,
+ "non_verificabili": 5,
  "dal": "2026-11-16",
  "al": "2026-12-26",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
- "esiti_riportati": 202,
+ "esiti_riportati": 205,
  "curva": {
   "disponibile": true,
-  "voci": 1428,
-  "partite": 204,
+  "voci": 1414,
+  "partite": 202,
   "prob_media_pct": 42.9,
   "reale_pct": 42.9,
   "scarto_pp": -0.0,
@@ -282,43 +282,43 @@
    -0.0,
    0.0
   ],
-  "pendenza": 0.722,
+  "pendenza": 0.73,
   "pendenza_ic95": [
-   0.51,
+   0.53,
    0.93
   ],
   "pendenza_affidabile": false,
   "pick_dichiarato_pct": 59.9,
-  "pick_curva_pct": 55.5,
-  "selezione_pp": 4.4,
+  "pick_curva_pct": 55.7,
+  "selezione_pp": 4.3,
   "per_fascia": [
    {
     "fascia": "10-25%",
-    "n": 219,
-    "diceva_pct": 20.7,
-    "reale_pct": 23.7,
-    "scarto_pp": 3.0
+    "n": 217,
+    "diceva_pct": 20.8,
+    "reale_pct": 23.5,
+    "scarto_pp": 2.8
    },
    {
     "fascia": "25-40%",
-    "n": 331,
-    "diceva_pct": 32.5,
-    "reale_pct": 33.2,
-    "scarto_pp": 0.7
+    "n": 329,
+    "diceva_pct": 32.6,
+    "reale_pct": 33.1,
+    "scarto_pp": 0.6
    },
    {
     "fascia": "40-50%",
-    "n": 390,
+    "n": 385,
     "diceva_pct": 45.5,
-    "reale_pct": 52.3,
-    "scarto_pp": 6.8
+    "reale_pct": 52.7,
+    "scarto_pp": 7.2
    },
    {
     "fascia": "50-60%",
-    "n": 348,
+    "n": 343,
     "diceva_pct": 54.4,
-    "reale_pct": 46.8,
-    "scarto_pp": -7.6
+    "reale_pct": 46.6,
+    "scarto_pp": -7.8
    },
    {
     "fascia": "60-75%",
@@ -383,13 +383,13 @@
  "clv": {
   "disponibile": true,
   "casi": 301,
-  "clv_medio_pp": -0.43,
+  "clv_medio_pp": -0.44,
   "clv_ic95": [
-   -0.89,
-   -0.02
+   -0.91,
+   -0.04
   ],
   "quota_scesa_pct": 29.6,
-  "n_rilevazioni_medie": 21.42,
+  "n_rilevazioni_medie": 21.48,
   "dal": "2026-12-05",
   "al": "2026-12-30",
   "definizione": "quota di apertura vs ULTIMA quota vista prima del via (non la chiusura ufficiale del mercato)"
