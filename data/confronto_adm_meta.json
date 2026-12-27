@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-26T21:22:21",
+ "aggiornato": "2026-12-27T00:54:29",
  "stato": "nessuna_corrispondenza",
  "giocate_non_coperte": 6,
  "diagnosi": {
   "date_giocate": [
    "2026-01-01",
    "2026-01-02",
-   "2026-12-26",
+   "2026-01-03",
    "2026-12-27",
    "2026-12-29",
    "2026-12-30"
@@ -20,7 +20,6 @@
   ],
   "date_in_comune": [],
   "mercati_giocate": [
-   "1x2",
    "gg",
    "o2.5",
    "u2.5"

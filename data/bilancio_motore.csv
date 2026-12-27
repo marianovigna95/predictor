@@ -204,8 +204,28 @@ data,lega,partita,mercato,esito,prob_pct,margine_pp,gol_casa,gol_ospite,risultat
 2026-12-26,Premier League,Aston Villa - Leeds,O/U 2.5,Under 2.5,55.2,4.2,2.0,0.0,2-0,1.0,1
 2026-12-26,Championship,Charlton Athletic - Southampton,1X2,2,59.0,0.1,2.0,1.0,2-1,0.0,1
 2026-12-26,Championship,Stoke City - Wrexham,O/U 2.5,Under 2.5,54.9,4.2,1.0,2.0,1-2,0.0,1
-2026-12-05,Friendlies,England - Ukraine,O/U 2.5,Under 2.5,52.7,2.6,,,n.d.,,0
 2026-12-06,LaLiga,Villarreal - Sociedad,GG/NG,GG,57.4,3.2,,,n.d.,,0
 2026-12-08,Championship,QPR - Wolves,GG/NG,GG,59.1,0.7,,,n.d.,,0
 2026-12-10,Friendlies,Peru - Panama,1X2,1,56.4,0.5,,,n.d.,,0
 2026-12-20,Primeira Liga,Rio Ave - Benfica,1X2,2,57.4,1.2,,,n.d.,,0
+2026-12-27,Serie B,Arezzo - Vicenza,GG/NG,GG,57.2,3.9,,,n.d.,,0
+2026-12-27,Primeira Liga,Benfica - Sp Lisbon,GG/NG,GG,56.5,4.6,,,n.d.,,0
+2026-12-27,Primeira Liga,Casa Pia - Famalicao,GG/NG,GG,53.9,2.0,,,n.d.,,0
+2026-12-27,Serie B,Catanzaro - Empoli,O/U 2.5,Over 2.5,59.7,1.5,,,n.d.,,0
+2026-12-27,Serie B,Cesena - Pisa,GG/NG,GG,58.7,3.9,,,n.d.,,0
+2026-12-27,Premier League,Coventry - Chelsea,O/U 2.5,Under 2.5,64.6,5.2,,,n.d.,,0
+2026-12-27,Serie B,Cremonese - Ascoli,GG/NG,GG,57.7,2.8,,,n.d.,,0
+2026-12-27,Premier League,Crystal Palace - Arsenal,GG/NG,GG,64.0,1.0,,,n.d.,,0
+2026-12-27,Primeira Liga,Estoril - Alverca,GG/NG,GG,59.2,3.3,,,n.d.,,0
+2026-12-27,Primeira Liga,Gil Vicente - Arouca,O/U 2.5,Under 2.5,60.0,6.4,,,n.d.,,0
+2026-12-27,Primeira Liga,Guimaraes - Rio Ave,GG/NG,NG,57.6,1.5,,,n.d.,,0
+2026-12-27,Premier League,Man United - Nott'm Forest,GG/NG,GG,70.1,1.0,,,n.d.,,0
+2026-12-27,Serie B,Mantova - Padova,GG/NG,GG,53.3,2.0,,,n.d.,,0
+2026-12-27,Primeira Liga,Maritimo - Sp Braga,GG/NG,GG,53.4,0.5,,,n.d.,,0
+2026-12-27,Serie B,Modena - Palermo,GG/NG,GG,55.4,2.6,,,n.d.,,0
+2026-12-27,Primeira Liga,Moreirense - Academico Viseu,GG/NG,GG,54.8,3.8,,,n.d.,,0
+2026-12-27,Primeira Liga,Porto - Nacional,1X2,1,65.9,7.6,,,n.d.,,0
+2026-12-27,Serie B,Sampdoria - Verona,GG/NG,GG,59.1,2.1,,,n.d.,,0
+2026-12-27,Primeira Liga,Santa Clara - Estrela,O/U 2.5,Under 2.5,57.6,5.0,,,n.d.,,0
+2026-12-27,Serie B,Sudtirol - Carrarese,GG/NG,GG,53.9,3.0,,,n.d.,,0
+2026-12-27,Serie B,Virtus Entella - Benevento,O/U 2.5,Under 2.5,62.8,8.2,,,n.d.,,0
