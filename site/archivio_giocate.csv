@@ -1,16 +1,15 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,O2.5,Over 2.5,58.0,2.02,17.16,1.05,,
-giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Millwall - Wolves [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,26.2,3.94,3.12,0.0,,
+giocata,2026-01-01,SINGOLA,Championship,Watford - QPR,GG,GG,60.8,1.67,1.54,0.0,,
 giocata,2026-01-02,SINGOLA,Serie A,Fiorentina - Lazio,NG,NG,50.8,2.45,24.46,1.23,,
 giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Brest - Marseille [GG GG],GG/GG,GG/GG,30.7,3.3,1.1,0.0,,
-giocata,2026-01-03,SINGOLA,Premier League,Chelsea - Newcastle,NG,NG,51.2,2.42,23.9,1.2,,
-giocata,2026-01-03,RADDOPPIO,Serie A,Inter - Sassuolo [GG GG] + Como - Lecce [NG NG],GG/NG,GG/NG,30.4,3.41,3.68,0.0,,
+giocata,2026-01-03,SINGOLA,Serie A,Udinese - Atalanta,NG,NG,50.0,2.5,25.0,1.22,,
+giocata,2026-01-03,RADDOPPIO,Ligue 1 + Serie A,Inter - Sassuolo [GG GG] + Lille - Strasbourg [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.8,3.5,4.33,0.0,,
 giocata,2026-12-27,SINGOLA,Serie B,Cremonese - Ascoli,O2.5,Over 2.5,54.9,2.19,20.23,1.29,,
-giocata,2026-12-27,RADDOPPIO,Premier League,Coventry - Chelsea [U2.5 Under 2.5] + Crystal Palace - Arsenal [GG GG],U2.5/GG,Under 2.5/GG,35.3,2.98,5.45,0.0,,
+giocata,2026-12-27,RADDOPPIO,Premier League + Primeira Liga,Coventry - Chelsea [U2.5 Under 2.5] + Santa Clara - Estrela [U2.5 Under 2.5],U2.5/U2.5,Under 2.5/Under 2.5,30.6,3.39,3.94,0.0,,
 giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.82,17.94,2.05,,
-giocata,2026-12-29,RADDOPPIO,Championship,Derby County - Sheffield United [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,32.6,3.28,6.67,0.0,,
+giocata,2026-12-29,RADDOPPIO,Championship,Derby County - Sheffield United [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,30.8,3.28,1.02,0.0,,
 giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.47,22.51,0.86,,
-giocata,2026-12-30,RADDOPPIO,Premier League,Coventry - Brentford [O2.5 Over 2.5] + Crystal Palace - Bournemouth [GG GG],O2.5/GG,Over 2.5/GG,25.9,4.0,3.57,0.0,,
+giocata,2026-12-30,RADDOPPIO,Premier League,Crystal Palace - Bournemouth [GG GG] + Fulham - Arsenal [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.2,3.55,3.58,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
