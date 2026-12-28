@@ -1,11 +1,10 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-01-01,SINGOLA,Championship,Watford - QPR,GG,GG,60.8,1.67,1.54,0.0,,
+giocata,2026-01-01,SINGOLA,Championship,Watford - QPR,1X2,2,57.2,2.08,18.98,1.32,,
+giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Watford - QPR [1X2 2],GG/1X2,GG/2,25.7,4.06,4.3,0.0,,
 giocata,2026-01-02,SINGOLA,Serie A,Fiorentina - Lazio,NG,NG,50.8,2.45,24.46,1.23,,
 giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Brest - Marseille [GG GG],GG/GG,GG/GG,30.7,3.3,1.1,0.0,,
 giocata,2026-01-03,SINGOLA,Serie A,Udinese - Atalanta,NG,NG,50.0,2.5,25.0,1.22,,
 giocata,2026-01-03,RADDOPPIO,Ligue 1 + Serie A,Inter - Sassuolo [GG GG] + Lille - Strasbourg [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.8,3.5,4.33,0.0,,
-giocata,2026-12-27,SINGOLA,Serie B,Cremonese - Ascoli,O2.5,Over 2.5,54.9,2.19,20.23,1.29,,
-giocata,2026-12-27,RADDOPPIO,Premier League + Primeira Liga,Coventry - Chelsea [U2.5 Under 2.5] + Santa Clara - Estrela [U2.5 Under 2.5],U2.5/U2.5,Under 2.5/Under 2.5,30.6,3.39,3.94,0.0,,
 giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.82,17.94,2.05,,
 giocata,2026-12-29,RADDOPPIO,Championship,Derby County - Sheffield United [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,30.8,3.28,1.02,0.0,,
 giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.47,22.51,0.86,,
