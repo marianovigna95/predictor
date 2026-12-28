@@ -1,13 +1,14 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,O2.5,Over 2.5,58.0,2.02,17.16,1.05,,
-giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Millwall - Wolves [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,26.2,3.94,3.12,0.0,,
-giocata,2026-01-02,SINGOLA,Serie A,Fiorentina - Lazio,NG,NG,50.8,2.45,24.46,1.23,,
-giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Brest - Marseille [GG GG],GG/GG,GG/GG,30.7,3.3,1.1,0.0,,
-giocata,2026-01-03,SINGOLA,Serie A,Udinese - Atalanta,NG,NG,50.0,2.5,25.0,1.22,,
+giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,GG,GG,62.6,1.75,9.55,0.0,,
+giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Millwall - Wolves [GG GG],GG/GG,GG/GG,29.7,3.41,1.21,0.0,,
+giocata,2026-01-02,SINGOLA,Ligue 2,Grenoble - Sochaux,U2.5,Under 2.5,50.8,2.4,21.92,0.88,,
+giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Troyes - Rennes [GG GG],GG/GG,GG/GG,31.6,3.3,4.25,0.0,,
+giocata,2026-01-03,SINGOLA,LaLiga,Malaga - Elche,O2.5,Over 2.5,56.3,2.14,20.48,1.2,,
 giocata,2026-01-03,RADDOPPIO,Ligue 1 + Serie A,Inter - Sassuolo [GG GG] + Lille - Strasbourg [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.8,3.5,4.33,0.0,,
-giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.8,16.64,1.73,,
-giocata,2026-12-29,RADDOPPIO,Championship,Millwall - Portsmouth [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,30.1,3.33,0.26,0.0,,
+giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.76,14.05,1.05,,
+giocata,2026-12-29,RADDOPPIO,Championship,Derby County - Sheffield United [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,32.6,3.17,3.16,0.0,,
 giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.47,22.51,0.86,,
+giocata,2026-12-30,RADDOPPIO,Premier League,Crystal Palace - Bournemouth [GG GG] + Fulham - Arsenal [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.2,3.44,0.38,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
