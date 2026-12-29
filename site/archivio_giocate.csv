@@ -1,13 +1,11 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,GG,GG,62.6,1.73,8.3,0.0,,
-giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Millwall - Wolves [GG GG],GG/GG,GG/GG,29.7,3.37,0.06,0.0,,
+giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,O2.5,Over 2.5,58.0,2.02,17.16,1.05,,
+giocata,2026-01-01,RADDOPPIO,Championship,Millwall - Wolves [O2.5 Over 2.5] + Watford - QPR [GG GG],O2.5/GG,Over 2.5/GG,29.0,3.47,0.59,0.0,,
 giocata,2026-01-02,SINGOLA,Serie A,Fiorentina - Lazio,NG,NG,50.8,2.45,24.46,1.23,,
-giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Troyes - Rennes [GG GG],GG/GG,GG/GG,31.6,3.3,4.25,0.0,,
-giocata,2026-01-03,SINGOLA,LaLiga,Malaga - Elche,O2.5,Over 2.5,56.3,2.14,20.48,1.2,,
+giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Brest - Marseille [GG GG],GG/GG,GG/GG,30.7,3.3,1.1,0.0,,
+giocata,2026-01-03,SINGOLA,Serie A,Udinese - Atalanta,NG,NG,50.0,2.5,25.0,1.22,,
 giocata,2026-01-03,RADDOPPIO,Ligue 1 + Serie A,Inter - Sassuolo [GG GG] + Lille - Strasbourg [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,29.8,3.5,4.33,0.0,,
 giocata,2026-01-05,SINGOLA,Serie A,Venezia - Roma,GG,GG,64.6,1.7,9.82,0.0,,
-giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.76,14.05,1.05,,
-giocata,2026-12-29,RADDOPPIO,Championship,Derby County - Sheffield United [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,32.6,3.17,3.16,0.0,,
 giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.42,20.03,0.51,,
 giocata,2026-12-30,RADDOPPIO,Premier League,Crystal Palace - Bournemouth [GG GG] + Fulham - Arsenal [GG GG],GG/GG,GG/GG,32.2,3.22,3.59,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
