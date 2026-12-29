@@ -7,7 +7,7 @@ giocata,2026-01-03,SINGOLA,LaLiga,Malaga - Elche,O2.5,Over 2.5,56.3,2.14,20.48,1
 giocata,2026-01-03,RADDOPPIO,Serie A,Inter - Sassuolo [GG GG] + Parma - Napoli [U2.5 Under 2.5],GG/U2.5,GG/Under 2.5,31.6,3.2,1.04,0.0,,
 giocata,2026-01-05,SINGOLA,Serie A,Venezia - Roma,GG,GG,66.1,1.7,12.37,0.35,,
 giocata,2026-12-29,SINGOLA,Championship,Watford - Wolves,GG,GG,64.8,1.76,14.05,1.05,,
-giocata,2026-12-29,RADDOPPIO,Championship,Millwall - Portsmouth [GG GG] + Watford - Wolves [GG GG],GG/GG,GG/GG,30.1,3.36,1.22,0.0,,
+giocata,2026-12-29,RADDOPPIO,Championship,Millwall - Portsmouth [O2.5 Over 2.5] + Watford - Wolves [GG GG],O2.5/GG,Over 2.5/GG,29.4,3.48,2.5,0.0,,
 giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.47,22.51,0.86,,
 giocata,2026-12-30,RADDOPPIO,Premier League,Coventry - Brentford [O2.5 Over 2.5] + Crystal Palace - Bournemouth [GG GG],O2.5/GG,Over 2.5/GG,25.9,3.88,0.38,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅

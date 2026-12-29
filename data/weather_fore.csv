@@ -320,7 +320,7 @@ Brentford,2027-01-11,1.0
 Brentford,2027-01-12,1.0
 Brentford,2027-01-13,1.0
 Bournemouth,2026-12-29,1.0
-Bournemouth,2026-12-30,0.95
+Bournemouth,2026-12-30,0.9
 Bournemouth,2026-12-31,1.0
 Bournemouth,2027-01-01,0.9
 Bournemouth,2027-01-02,1.0
@@ -383,24 +383,8 @@ Manchester,2027-01-10,1.0
 Manchester,2027-01-11,1.0
 Manchester,2027-01-12,1.0
 Manchester,2027-01-13,1.0
-Newcastle-upon-Tyne,2026-12-29,1.0
-Newcastle-upon-Tyne,2026-12-30,1.0
-Newcastle-upon-Tyne,2026-12-31,1.0
-Newcastle-upon-Tyne,2027-01-01,1.0
-Newcastle-upon-Tyne,2027-01-02,1.0
-Newcastle-upon-Tyne,2027-01-03,1.0
-Newcastle-upon-Tyne,2027-01-04,1.0
-Newcastle-upon-Tyne,2027-01-05,1.0
-Newcastle-upon-Tyne,2027-01-06,1.0
-Newcastle-upon-Tyne,2027-01-07,0.97
-Newcastle-upon-Tyne,2027-01-08,1.0
-Newcastle-upon-Tyne,2027-01-09,1.0
-Newcastle-upon-Tyne,2027-01-10,1.0
-Newcastle-upon-Tyne,2027-01-11,1.0
-Newcastle-upon-Tyne,2027-01-12,1.0
-Newcastle-upon-Tyne,2027-01-13,1.0
-Birmingham,2026-12-29,1.0
-Birmingham,2026-12-30,0.95
+Birmingham,2026-12-29,0.95
+Birmingham,2026-12-30,1.0
 Birmingham,2026-12-31,1.0
 Birmingham,2027-01-01,0.9
 Birmingham,2027-01-02,1.0
@@ -464,7 +448,7 @@ Ipswich,2027-01-11,1.0
 Ipswich,2027-01-12,1.0
 Ipswich,2027-01-13,1.0
 Coventry,2026-12-29,1.0
-Coventry,2026-12-30,1.0
+Coventry,2026-12-30,0.95
 Coventry,2026-12-31,1.0
 Coventry,2027-01-01,0.9
 Coventry,2027-01-02,1.0
@@ -560,7 +544,7 @@ Santander,2027-01-11,1.0
 Santander,2027-01-12,1.0
 Santander,2027-01-13,1.0
 San Sebastian,2026-12-29,1.0
-San Sebastian,2026-12-30,1.0
+San Sebastian,2026-12-30,0.95
 San Sebastian,2026-12-31,0.95
 San Sebastian,2027-01-01,1.0
 San Sebastian,2027-01-02,0.9
@@ -594,7 +578,7 @@ La Coruña,2027-01-13,1.0
 Bilbao,2026-12-29,1.0
 Bilbao,2026-12-30,1.0
 Bilbao,2026-12-31,0.95
-Bilbao,2027-01-01,1.0
+Bilbao,2027-01-01,0.95
 Bilbao,2027-01-02,0.9
 Bilbao,2027-01-03,0.9
 Bilbao,2027-01-04,0.9
@@ -641,7 +625,7 @@ Vitoria-Gasteiz,2027-01-12,1.0
 Vitoria-Gasteiz,2027-01-13,1.0
 Pamplona,2026-12-29,1.0
 Pamplona,2026-12-30,1.0
-Pamplona,2026-12-31,0.95
+Pamplona,2026-12-31,1.0
 Pamplona,2027-01-01,1.0
 Pamplona,2027-01-02,0.9
 Pamplona,2027-01-03,0.9
@@ -737,7 +721,7 @@ Elche,2027-01-12,1.0
 Elche,2027-01-13,1.0
 Cologne,2026-12-29,1.0
 Cologne,2026-12-30,0.95
-Cologne,2026-12-31,0.95
+Cologne,2026-12-31,1.0
 Cologne,2027-01-01,0.9
 Cologne,2027-01-02,1.0
 Cologne,2027-01-03,1.0
@@ -767,22 +751,6 @@ Aue,2027-01-10,0.95
 Aue,2027-01-11,1.0
 Aue,2027-01-12,0.9215
 Aue,2027-01-13,1.0
-Frankfurt,2026-12-29,1.0
-Frankfurt,2026-12-30,0.95
-Frankfurt,2026-12-31,0.95
-Frankfurt,2027-01-01,0.9
-Frankfurt,2027-01-02,0.95
-Frankfurt,2027-01-03,0.9
-Frankfurt,2027-01-04,1.0
-Frankfurt,2027-01-05,0.97
-Frankfurt,2027-01-06,0.95
-Frankfurt,2027-01-07,1.0
-Frankfurt,2027-01-08,0.97
-Frankfurt,2027-01-09,0.97
-Frankfurt,2027-01-10,0.9
-Frankfurt,2027-01-11,1.0
-Frankfurt,2027-01-12,1.0
-Frankfurt,2027-01-13,1.0
 Freiburg im Breisgau,2026-12-29,1.0
 Freiburg im Breisgau,2026-12-30,1.0
 Freiburg im Breisgau,2026-12-31,0.95
@@ -817,7 +785,7 @@ Hamburg Norderstedt,2027-01-12,1.0
 Hamburg Norderstedt,2027-01-13,1.0
 Leverkusen,2026-12-29,1.0
 Leverkusen,2026-12-30,0.9
-Leverkusen,2026-12-31,1.0
+Leverkusen,2026-12-31,0.95
 Leverkusen,2027-01-01,0.9
 Leverkusen,2027-01-02,1.0
 Leverkusen,2027-01-03,1.0
@@ -880,7 +848,7 @@ Stuttgart,2027-01-11,1.0
 Stuttgart,2027-01-12,1.0
 Stuttgart,2027-01-13,1.0
 Bremen,2026-12-29,1.0
-Bremen,2026-12-30,0.95
+Bremen,2026-12-30,0.9
 Bremen,2026-12-31,1.0
 Bremen,2027-01-01,0.95
 Bremen,2027-01-02,1.0
@@ -912,7 +880,7 @@ Borussia Mönchengladbach,2027-01-11,1.0
 Borussia Mönchengladbach,2027-01-12,1.0
 Borussia Mönchengladbach,2027-01-13,1.0
 Berlin,2026-12-29,1.0
-Berlin,2026-12-30,0.9
+Berlin,2026-12-30,0.95
 Berlin,2026-12-31,0.95
 Berlin,2027-01-01,1.0
 Berlin,2027-01-02,0.95
@@ -1074,7 +1042,7 @@ Lyon,2027-01-13,1.0
 Rennes,2026-12-29,1.0
 Rennes,2026-12-30,0.95
 Rennes,2026-12-31,1.0
-Rennes,2027-01-01,0.95
+Rennes,2027-01-01,0.9025
 Rennes,2027-01-02,0.95
 Rennes,2027-01-03,1.0
 Rennes,2027-01-04,1.0
@@ -1137,8 +1105,8 @@ Lens,2027-01-12,1.0
 Lens,2027-01-13,1.0
 Marseille,2026-12-29,1.0
 Marseille,2026-12-30,1.0
-Marseille,2026-12-31,0.95
-Marseille,2027-01-01,0.9
+Marseille,2026-12-31,1.0
+Marseille,2027-01-01,0.95
 Marseille,2027-01-02,0.9
 Marseille,2027-01-03,1.0
 Marseille,2027-01-04,1.0
@@ -1167,24 +1135,8 @@ Toulouse,2027-01-10,1.0
 Toulouse,2027-01-11,1.0
 Toulouse,2027-01-12,1.0
 Toulouse,2027-01-13,1.0
-Strasbourg,2026-12-29,1.0
-Strasbourg,2026-12-30,1.0
-Strasbourg,2026-12-31,0.95
-Strasbourg,2027-01-01,0.95
-Strasbourg,2027-01-02,0.95
-Strasbourg,2027-01-03,0.95
-Strasbourg,2027-01-04,1.0
-Strasbourg,2027-01-05,0.97
-Strasbourg,2027-01-06,1.0
-Strasbourg,2027-01-07,1.0
-Strasbourg,2027-01-08,1.0
-Strasbourg,2027-01-09,1.0
-Strasbourg,2027-01-10,1.0
-Strasbourg,2027-01-11,1.0
-Strasbourg,2027-01-12,1.0
-Strasbourg,2027-01-13,1.0
 Lorient,2026-12-29,1.0
-Lorient,2026-12-30,0.95
+Lorient,2026-12-30,0.9
 Lorient,2026-12-31,1.0
 Lorient,2027-01-01,0.855
 Lorient,2027-01-02,1.0
@@ -1247,7 +1199,7 @@ Le Havre,2027-01-10,0.95
 Le Havre,2027-01-11,1.0
 Le Havre,2027-01-12,1.0
 Le Havre,2027-01-13,1.0
-Brest,2026-12-29,0.95
+Brest,2026-12-29,1.0
 Brest,2026-12-30,0.9
 Brest,2026-12-31,1.0
 Brest,2027-01-01,0.855
@@ -1567,22 +1519,6 @@ Chiavari,2027-01-10,1.0
 Chiavari,2027-01-11,1.0
 Chiavari,2027-01-12,1.0
 Chiavari,2027-01-13,1.0
-Bolzano,2026-12-29,1.0
-Bolzano,2026-12-30,0.97
-Bolzano,2026-12-31,0.873
-Bolzano,2027-01-01,0.9215
-Bolzano,2027-01-02,0.97
-Bolzano,2027-01-03,0.873
-Bolzano,2027-01-04,0.97
-Bolzano,2027-01-05,0.97
-Bolzano,2027-01-06,0.97
-Bolzano,2027-01-07,0.97
-Bolzano,2027-01-08,0.97
-Bolzano,2027-01-09,0.97
-Bolzano,2027-01-10,0.97
-Bolzano,2027-01-11,0.97
-Bolzano,2027-01-12,0.97
-Bolzano,2027-01-13,1.0
 Lincoln,2026-12-29,1.0
 Lincoln,2026-12-30,1.0
 Lincoln,2026-12-31,1.0
@@ -1615,7 +1551,7 @@ Swansea,2027-01-10,1.0
 Swansea,2027-01-11,0.95
 Swansea,2027-01-12,1.0
 Swansea,2027-01-13,1.0
-Bristol,2026-12-29,0.95
+Bristol,2026-12-29,1.0
 Bristol,2026-12-30,0.95
 Bristol,2026-12-31,1.0
 Bristol,2027-01-01,0.95
@@ -1631,7 +1567,7 @@ Bristol,2027-01-10,1.0
 Bristol,2027-01-11,1.0
 Bristol,2027-01-12,1.0
 Bristol,2027-01-13,1.0
-Stoke-on-Trent,2026-12-29,0.9
+Stoke-on-Trent,2026-12-29,0.95
 Stoke-on-Trent,2026-12-30,1.0
 Stoke-on-Trent,2026-12-31,0.95
 Stoke-on-Trent,2027-01-01,0.95
@@ -1679,7 +1615,7 @@ Wrexham,2027-01-10,1.0
 Wrexham,2027-01-11,1.0
 Wrexham,2027-01-12,1.0
 Wrexham,2027-01-13,1.0
-Bolton,2026-12-29,0.95
+Bolton,2026-12-29,0.9
 Bolton,2026-12-30,0.95
 Bolton,2026-12-31,0.9
 Bolton,2027-01-01,1.0
@@ -1695,6 +1631,22 @@ Bolton,2027-01-10,1.0
 Bolton,2027-01-11,1.0
 Bolton,2027-01-12,1.0
 Bolton,2027-01-13,1.0
+Blackburn,2026-12-29,0.95
+Blackburn,2026-12-30,1.0
+Blackburn,2026-12-31,0.9
+Blackburn,2027-01-01,1.0
+Blackburn,2027-01-02,0.9215
+Blackburn,2027-01-03,1.0
+Blackburn,2027-01-04,0.9
+Blackburn,2027-01-05,0.9
+Blackburn,2027-01-06,1.0
+Blackburn,2027-01-07,1.0
+Blackburn,2027-01-08,0.9
+Blackburn,2027-01-09,0.95
+Blackburn,2027-01-10,0.95
+Blackburn,2027-01-11,1.0
+Blackburn,2027-01-12,1.0
+Blackburn,2027-01-13,1.0
 Middlesbrough,2026-12-29,1.0
 Middlesbrough,2026-12-30,1.0
 Middlesbrough,2026-12-31,1.0
@@ -1711,7 +1663,7 @@ Middlesbrough,2027-01-10,1.0
 Middlesbrough,2027-01-11,1.0
 Middlesbrough,2027-01-12,1.0
 Middlesbrough,2027-01-13,1.0
-Derby,2026-12-29,0.9
+Derby,2026-12-29,0.95
 Derby,2026-12-30,1.0
 Derby,2026-12-31,1.0
 Derby,2027-01-01,0.9
@@ -1728,7 +1680,7 @@ Derby,2027-01-11,1.0
 Derby,2027-01-12,1.0
 Derby,2027-01-13,1.0
 Southampton,2026-12-29,1.0
-Southampton,2026-12-30,0.95
+Southampton,2026-12-30,0.9
 Southampton,2026-12-31,1.0
 Southampton,2027-01-01,0.9
 Southampton,2027-01-02,1.0
@@ -1791,7 +1743,7 @@ Norwich,2027-01-10,1.0
 Norwich,2027-01-11,1.0
 Norwich,2027-01-12,1.0
 Norwich,2027-01-13,1.0
-West Bromwich,2026-12-29,1.0
+West Bromwich,2026-12-29,0.95
 West Bromwich,2026-12-30,1.0
 West Bromwich,2026-12-31,1.0
 West Bromwich,2027-01-01,0.9
@@ -1808,7 +1760,7 @@ West Bromwich,2027-01-11,1.0
 West Bromwich,2027-01-12,1.0
 West Bromwich,2027-01-13,1.0
 Portsmouth,2026-12-29,1.0
-Portsmouth,2026-12-30,0.95
+Portsmouth,2026-12-30,0.9
 Portsmouth,2026-12-31,1.0
 Portsmouth,2027-01-01,0.9
 Portsmouth,2027-01-02,1.0
@@ -1903,22 +1855,6 @@ Oviedo,2027-01-10,1.0
 Oviedo,2027-01-11,1.0
 Oviedo,2027-01-12,1.0
 Oviedo,2027-01-13,1.0
-Valladolid,2026-12-29,1.0
-Valladolid,2026-12-30,1.0
-Valladolid,2026-12-31,1.0
-Valladolid,2027-01-01,1.0
-Valladolid,2027-01-02,1.0
-Valladolid,2027-01-03,1.0
-Valladolid,2027-01-04,1.0
-Valladolid,2027-01-05,1.0
-Valladolid,2027-01-06,1.0
-Valladolid,2027-01-07,1.0
-Valladolid,2027-01-08,1.0
-Valladolid,2027-01-09,1.0
-Valladolid,2027-01-10,1.0
-Valladolid,2027-01-11,1.0
-Valladolid,2027-01-12,1.0
-Valladolid,2027-01-13,1.0
 Las Palmas de Gran Canaria,2026-12-29,1.0
 Las Palmas de Gran Canaria,2026-12-30,1.0
 Las Palmas de Gran Canaria,2026-12-31,1.0
@@ -1986,7 +1922,7 @@ Granada,2027-01-13,1.0
 Eibar,2026-12-29,1.0
 Eibar,2026-12-30,1.0
 Eibar,2026-12-31,0.95
-Eibar,2027-01-01,1.0
+Eibar,2027-01-01,0.95
 Eibar,2027-01-02,0.9
 Eibar,2027-01-03,0.9
 Eibar,2027-01-04,0.9
@@ -2255,22 +2191,6 @@ Wolfsburg,2027-01-10,0.95
 Wolfsburg,2027-01-11,1.0
 Wolfsburg,2027-01-12,1.0
 Wolfsburg,2027-01-13,1.0
-Nürnberg,2026-12-29,1.0
-Nürnberg,2026-12-30,1.0
-Nürnberg,2026-12-31,0.95
-Nürnberg,2027-01-01,0.95
-Nürnberg,2027-01-02,0.95
-Nürnberg,2027-01-03,0.9
-Nürnberg,2027-01-04,0.97
-Nürnberg,2027-01-05,0.97
-Nürnberg,2027-01-06,1.0
-Nürnberg,2027-01-07,1.0
-Nürnberg,2027-01-08,0.97
-Nürnberg,2027-01-09,0.97
-Nürnberg,2027-01-10,0.95
-Nürnberg,2027-01-11,1.0
-Nürnberg,2027-01-12,0.97
-Nürnberg,2027-01-13,1.0
 Hannover,2026-12-29,1.0
 Hannover,2026-12-30,0.95
 Hannover,2026-12-31,0.95
@@ -2351,6 +2271,22 @@ Darmstadt,2027-01-10,0.9
 Darmstadt,2027-01-11,1.0
 Darmstadt,2027-01-12,1.0
 Darmstadt,2027-01-13,1.0
+Karlsruhe,2026-12-29,1.0
+Karlsruhe,2026-12-30,1.0
+Karlsruhe,2026-12-31,0.95
+Karlsruhe,2027-01-01,0.95
+Karlsruhe,2027-01-02,0.95
+Karlsruhe,2027-01-03,0.9
+Karlsruhe,2027-01-04,1.0
+Karlsruhe,2027-01-05,0.97
+Karlsruhe,2027-01-06,1.0
+Karlsruhe,2027-01-07,0.95
+Karlsruhe,2027-01-08,0.97
+Karlsruhe,2027-01-09,1.0
+Karlsruhe,2027-01-10,1.0
+Karlsruhe,2027-01-11,1.0
+Karlsruhe,2027-01-12,1.0
+Karlsruhe,2027-01-13,1.0
 Heidenheim,2026-12-29,1.0
 Heidenheim,2026-12-30,1.0
 Heidenheim,2026-12-31,0.95
@@ -2433,7 +2369,7 @@ Magdeburg,2027-01-12,1.0
 Magdeburg,2027-01-13,1.0
 Nantes,2026-12-29,1.0
 Nantes,2026-12-30,0.9
-Nantes,2026-12-31,1.0
+Nantes,2026-12-31,0.95
 Nantes,2027-01-01,0.855
 Nantes,2027-01-02,0.95
 Nantes,2027-01-03,1.0
@@ -2449,7 +2385,7 @@ Nantes,2027-01-12,1.0
 Nantes,2027-01-13,1.0
 Guingamp,2026-12-29,1.0
 Guingamp,2026-12-30,0.95
-Guingamp,2026-12-31,1.0
+Guingamp,2026-12-31,0.95
 Guingamp,2027-01-01,0.9025
 Guingamp,2027-01-02,0.95
 Guingamp,2027-01-03,1.0
@@ -2575,22 +2511,6 @@ Reims,2027-01-10,0.95
 Reims,2027-01-11,1.0
 Reims,2027-01-12,1.0
 Reims,2027-01-13,1.0
-Laval,2026-12-29,1.0
-Laval,2026-12-30,0.9
-Laval,2026-12-31,1.0
-Laval,2027-01-01,0.9
-Laval,2027-01-02,1.0
-Laval,2027-01-03,1.0
-Laval,2027-01-04,0.95
-Laval,2027-01-05,0.95
-Laval,2027-01-06,1.0
-Laval,2027-01-07,1.0
-Laval,2027-01-08,1.0
-Laval,2027-01-09,1.0
-Laval,2027-01-10,1.0
-Laval,2027-01-11,1.0
-Laval,2027-01-12,1.0
-Laval,2027-01-13,1.0
 Nancy,2026-12-29,1.0
 Nancy,2026-12-30,0.95
 Nancy,2026-12-31,0.9
@@ -2641,7 +2561,7 @@ Rodez,2027-01-12,1.0
 Rodez,2027-01-13,1.0
 Dunkerque,2026-12-29,1.0
 Dunkerque,2026-12-30,0.9
-Dunkerque,2026-12-31,0.95
+Dunkerque,2026-12-31,0.9
 Dunkerque,2027-01-01,0.9
 Dunkerque,2027-01-02,1.0
 Dunkerque,2027-01-03,0.95
@@ -2657,7 +2577,7 @@ Dunkerque,2027-01-12,1.0
 Dunkerque,2027-01-13,1.0
 Boulogne,2026-12-29,1.0
 Boulogne,2026-12-30,0.9
-Boulogne,2026-12-31,1.0
+Boulogne,2026-12-31,0.95
 Boulogne,2027-01-01,0.855
 Boulogne,2027-01-02,0.95
 Boulogne,2027-01-03,1.0
@@ -2736,7 +2656,7 @@ Amsterdam,2027-01-11,1.0
 Amsterdam,2027-01-12,1.0
 Amsterdam,2027-01-13,1.0
 Alkmaar,2026-12-29,1.0
-Alkmaar,2026-12-30,0.95
+Alkmaar,2026-12-30,0.9
 Alkmaar,2026-12-31,0.95
 Alkmaar,2027-01-01,0.95
 Alkmaar,2027-01-02,0.95
@@ -2816,7 +2736,7 @@ Heerenveen,2027-01-11,1.0
 Heerenveen,2027-01-12,1.0
 Heerenveen,2027-01-13,1.0
 Nijmegen,2026-12-29,1.0
-Nijmegen,2026-12-30,0.95
+Nijmegen,2026-12-30,0.9
 Nijmegen,2026-12-31,0.95
 Nijmegen,2027-01-01,0.95
 Nijmegen,2027-01-02,1.0
@@ -2927,22 +2847,6 @@ Den Haag,2027-01-10,1.0
 Den Haag,2027-01-11,1.0
 Den Haag,2027-01-12,1.0
 Den Haag,2027-01-13,1.0
-Deventer,2026-12-29,1.0
-Deventer,2026-12-30,0.9
-Deventer,2026-12-31,1.0
-Deventer,2027-01-01,0.95
-Deventer,2027-01-02,1.0
-Deventer,2027-01-03,1.0
-Deventer,2027-01-04,1.0
-Deventer,2027-01-05,0.95
-Deventer,2027-01-06,1.0
-Deventer,2027-01-07,1.0
-Deventer,2027-01-08,1.0
-Deventer,2027-01-09,0.95
-Deventer,2027-01-10,1.0
-Deventer,2027-01-11,1.0
-Deventer,2027-01-12,1.0
-Deventer,2027-01-13,1.0
 Velsen-Zuid,2026-12-29,1.0
 Velsen-Zuid,2026-12-30,0.9
 Velsen-Zuid,2026-12-31,0.95
@@ -3343,22 +3247,6 @@ Rize,2027-01-10,0.9
 Rize,2027-01-11,0.9
 Rize,2027-01-12,0.9
 Rize,2027-01-13,1.0
-Antalya,2026-12-29,1.0
-Antalya,2026-12-30,1.0
-Antalya,2026-12-31,1.0
-Antalya,2027-01-01,1.0
-Antalya,2027-01-02,1.0
-Antalya,2027-01-03,1.0
-Antalya,2027-01-04,1.0
-Antalya,2027-01-05,0.9
-Antalya,2027-01-06,0.9
-Antalya,2027-01-07,0.9
-Antalya,2027-01-08,0.9
-Antalya,2027-01-09,0.9
-Antalya,2027-01-10,1.0
-Antalya,2027-01-11,1.0
-Antalya,2027-01-12,0.95
-Antalya,2027-01-13,1.0
 Samsun,2026-12-29,0.9
 Samsun,2026-12-30,1.0
 Samsun,2026-12-31,1.0
@@ -3567,7 +3455,7 @@ Linz,2027-01-10,1.0
 Linz,2027-01-11,1.0
 Linz,2027-01-12,0.9215
 Linz,2027-01-13,1.0
-Glasgow,2026-12-29,0.95
+Glasgow,2026-12-29,0.9
 Glasgow,2026-12-30,0.9
 Glasgow,2026-12-31,1.0
 Glasgow,2027-01-01,1.0
@@ -3617,7 +3505,7 @@ Piraeus,2027-01-12,0.9
 Piraeus,2027-01-13,1.0
 Brussels,2026-12-29,1.0
 Brussels,2026-12-30,0.9
-Brussels,2026-12-31,0.95
+Brussels,2026-12-31,1.0
 Brussels,2027-01-01,0.9
 Brussels,2027-01-02,1.0
 Brussels,2027-01-03,1.0
@@ -3695,22 +3583,6 @@ Budapest,2027-01-10,0.97
 Budapest,2027-01-11,1.0
 Budapest,2027-01-12,1.0
 Budapest,2027-01-13,1.0
-Lillestrøm,2026-12-29,1.0
-Lillestrøm,2026-12-30,0.97
-Lillestrøm,2026-12-31,0.9
-Lillestrøm,2027-01-01,0.9215
-Lillestrøm,2027-01-02,0.97
-Lillestrøm,2027-01-03,0.97
-Lillestrøm,2027-01-04,0.97
-Lillestrøm,2027-01-05,0.97
-Lillestrøm,2027-01-06,0.9215
-Lillestrøm,2027-01-07,0.9215
-Lillestrøm,2027-01-08,0.97
-Lillestrøm,2027-01-09,0.9215
-Lillestrøm,2027-01-10,0.95
-Lillestrøm,2027-01-11,1.0
-Lillestrøm,2027-01-12,1.0
-Lillestrøm,2027-01-13,1.0
 Crete,2026-12-29,1.0
 Crete,2026-12-30,1.0
 Crete,2026-12-31,1.0
@@ -3807,7 +3679,7 @@ Graz,2027-01-13,1.0
 "Saint-Gilles, Brussels",2027-01-11,1.0
 "Saint-Gilles, Brussels",2027-01-12,1.0
 "Saint-Gilles, Brussels",2027-01-13,1.0
-Jagiellonia Bialystok,2026-12-29,0.95
+Jagiellonia Bialystok,2026-12-29,1.0
 Jagiellonia Bialystok,2026-12-30,1.0
 Jagiellonia Bialystok,2026-12-31,0.95
 Jagiellonia Bialystok,2027-01-01,1.0
@@ -3919,7 +3791,7 @@ Hajduk Split,2027-01-10,1.0
 Hajduk Split,2027-01-11,1.0
 Hajduk Split,2027-01-12,1.0
 Hajduk Split,2027-01-13,1.0
-Herning,2026-12-29,1.0
+Herning,2026-12-29,0.95
 Herning,2026-12-30,0.95
 Herning,2026-12-31,0.95
 Herning,2027-01-01,1.0
@@ -3951,7 +3823,7 @@ Bergen,2027-01-10,0.9
 Bergen,2027-01-11,0.9
 Bergen,2027-01-12,1.0
 Bergen,2027-01-13,1.0
-Copenhagen,2026-12-29,0.95
+Copenhagen,2026-12-29,1.0
 Copenhagen,2026-12-30,0.95
 Copenhagen,2026-12-31,1.0
 Copenhagen,2027-01-01,1.0
@@ -4032,8 +3904,8 @@ Thun,2027-01-11,1.0
 Thun,2027-01-12,0.97
 Thun,2027-01-13,1.0
 Farum,2026-12-29,1.0
-Farum,2026-12-30,1.0
-Farum,2026-12-31,0.95
+Farum,2026-12-30,0.95
+Farum,2026-12-31,1.0
 Farum,2027-01-01,0.95
 Farum,2027-01-02,0.97
 Farum,2027-01-03,0.97
@@ -4047,22 +3919,6 @@ Farum,2027-01-10,1.0
 Farum,2027-01-11,1.0
 Farum,2027-01-12,1.0
 Farum,2027-01-13,1.0
-Ghent,2026-12-29,1.0
-Ghent,2026-12-30,0.95
-Ghent,2026-12-31,0.95
-Ghent,2027-01-01,0.9
-Ghent,2027-01-02,1.0
-Ghent,2027-01-03,0.95
-Ghent,2027-01-04,1.0
-Ghent,2027-01-05,1.0
-Ghent,2027-01-06,0.95
-Ghent,2027-01-07,1.0
-Ghent,2027-01-08,1.0
-Ghent,2027-01-09,1.0
-Ghent,2027-01-10,1.0
-Ghent,2027-01-11,1.0
-Ghent,2027-01-12,1.0
-Ghent,2027-01-13,1.0
 Lugano,2026-12-29,1.0
 Lugano,2026-12-30,0.95
 Lugano,2026-12-31,0.9
@@ -4080,7 +3936,7 @@ Lugano,2027-01-11,1.0
 Lugano,2027-01-12,1.0
 Lugano,2027-01-13,1.0
 Risskov,2026-12-29,0.95
-Risskov,2026-12-30,0.95
+Risskov,2026-12-30,1.0
 Risskov,2026-12-31,1.0
 Risskov,2027-01-01,1.0
 Risskov,2027-01-02,1.0
@@ -4191,9 +4047,9 @@ Kauno Zalgiris,2027-01-10,1.0
 Kauno Zalgiris,2027-01-11,1.0
 Kauno Zalgiris,2027-01-12,1.0
 Kauno Zalgiris,2027-01-13,1.0
-Sölvesborg,2026-12-29,0.95
+Sölvesborg,2026-12-29,1.0
 Sölvesborg,2026-12-30,1.0
-Sölvesborg,2026-12-31,0.95
+Sölvesborg,2026-12-31,1.0
 Sölvesborg,2027-01-01,1.0
 Sölvesborg,2027-01-02,1.0
 Sölvesborg,2027-01-03,1.0
