@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-30T13:30:09",
- "pronostici_totali": 222,
- "partite_distinte": 222,
+ "aggiornato": "2026-12-30T20:24:01",
+ "pronostici_totali": 217,
+ "partite_distinte": 217,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
  "verificati": 212,
  "colti": 111,
@@ -279,7 +279,7 @@
   }
  ],
  "avvertenze": [],
- "non_verificabili": 10,
+ "non_verificabili": 5,
  "dal": "2026-11-16",
  "al": "2026-12-29",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
