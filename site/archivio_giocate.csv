@@ -1,15 +1,12 @@
 sezione,data,tipo,lega,partita,mercato,esito,p_modello%,quota_best,EV%,stake%,risultato,vinto
-giocata,2026-01-01,SINGOLA,Championship,Millwall - Wolves,O2.5,Over 2.5,58.0,2.0,16.0,0.81,,
-giocata,2026-01-01,RADDOPPIO,Championship + Premier League,Leeds - Everton [GG GG] + Millwall - Wolves [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,26.2,3.9,2.1,0.0,,
-giocata,2026-01-02,SINGOLA,Serie A,Fiorentina - Lazio,NG,NG,50.8,2.45,24.46,1.23,,
-giocata,2026-01-02,RADDOPPIO,Ligue 1 + Serie A,Cagliari - Genoa [GG GG] + Troyes - Rennes [GG GG],GG/GG,GG/GG,31.6,3.3,4.25,0.0,,
-giocata,2026-01-03,SINGOLA,Serie A,Udinese - Atalanta,NG,NG,50.0,2.5,25.0,1.22,,
+giocata,2026-01-01,SINGOLA,Premier League,Leeds - Everton,GG,GG,56.2,1.95,9.59,0.0,,
+giocata,2026-01-02,SINGOLA,Serie A,Cagliari - Genoa,GG,GG,56.1,2.13,19.49,1.01,,
+giocata,2026-01-02,RADDOPPIO,Ligue 1 + Premier League,Sunderland - Hull [GG GG] + Troyes - Rennes [GG GG],GG/GG,GG/GG,32.4,3.1,0.53,0.0,,
+giocata,2026-01-03,SINGOLA,Serie A,Bologna - Juventus,U2.5,Under 2.5,54.8,2.22,21.66,1.24,,
 giocata,2026-01-03,RADDOPPIO,Ligue 1 + Serie A,Inter - Sassuolo [GG GG] + Le Mans - Lyon [GG GG],GG/GG,GG/GG,32.2,3.15,1.37,0.0,,
 giocata,2026-01-05,SINGOLA,Serie A,Venezia - Roma,GG,GG,66.1,1.7,12.37,0.35,,
 giocata,2026-01-06,SINGOLA,Serie A,Lazio - Inter,NG,NG,45.4,2.68,21.67,0.42,,
 giocata,2026-01-06,RADDOPPIO,Serie A,Lecce - Parma [GG GG] + Lazio - Inter [NG NG],GG/NG,GG/NG,21.0,5.12,7.31,0.0,,
-giocata,2026-12-30,SINGOLA,Premier League,Coventry - Brentford,O2.5,Over 2.5,49.6,2.42,20.03,0.51,,
-giocata,2026-12-30,RADDOPPIO,Premier League,Crystal Palace - Bournemouth [GG GG] + Ipswich - Chelsea [NG NG],GG/NG,GG/NG,31.2,3.38,5.42,0.0,,
 verifica,2026-11-03,SINGOLA,Champions League,Villarreal - Paris SG,O2.5,Over 2.5,88.7,1.43,,,0-6 (6 gol),✅
 verifica,2026-11-03,RADDOPPIO,Champions League,Barcelona - Aston Villa [GG GG] + Bodø/Glimt - Lille [O2.5 Over 2.5],GG/O2.5,GG/Over 2.5,63.9,2.0,,,Barcelona - Aston Villa 3-0 (GG no) | Bodø/Glimt - Lille 0-0 (Under 2.5),❌
 verifica,2026-11-04,SINGOLA,Champions League,Viking - Sabah FK,O2.5,Over 2.5,81.6,1.38,,,4-1 (5 gol),✅
