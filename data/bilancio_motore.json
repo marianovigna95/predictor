@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T23:09:19",
+ "aggiornato": "2026-12-31T01:59:23",
  "pronostici_totali": 217,
  "partite_distinte": 217,
  "regola": "si conteggia l'ultimo pronostico pubblicato prima del calcio d'inizio",
@@ -291,7 +291,7 @@
  "al": "2026-12-30",
  "regola_campione": "cumulativo: l'esito di una partita, una volta accertato, resta nel bilancio anche quando esce dalla finestra di verifica",
  "finestra_giorni": 7,
- "esiti_riportati": 212,
+ "esiti_riportati": 214,
  "curva": {
   "disponibile": true,
   "voci": 1477,
