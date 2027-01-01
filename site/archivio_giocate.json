@@ -1,38 +1,6 @@
 {
  "giocate": [
   {
-   "data": "2026-01-01",
-   "tipo": "SINGOLA",
-   "lega": "Championship",
-   "partita": "Millwall - Wolves",
-   "mercato": "GG",
-   "esito": "GG",
-   "p_modello%": "62.6",
-   "quota_best": "1.73",
-   "EV%": "8.3",
-   "motivo": "Il modello punta su «vittoria in trasferta» (Millwall - Wolves). Perché: secondo l'Elo Wolves è più forte di circa 77 punti (1563 contro 1486); nelle ultime 5 partite Millwall ha fatto 1.6 gol a partita subendone 1.2, Wolves 1.6 fatti e 1.0 subiti; il modello si aspetta più gol per Millwall (1.9 contro 1.3 di Wolves); in classifica Wolves è sopra (4° contro 12°), e questo pesa a sfavore di Millwall. Quota 2.11 (mercato 47.4%) e modello (46.0%) sono in linea (edge -1.4 pp). Resta una stima con incertezza, non una certezza.",
-   "perche": "💬 💬 Perché GG: gol attesi per entrambe (1.9 e 1.3): è plausibile che segnino tutte e due. La quota 1.73 paga come se valesse 58%, il modello invece dà 63%: c'è margine.",
-   "gap_pp": "4.8",
-   "stake%": "0.0",
-   "verdetto": "👍 VAI — edge buono (EV +5%…+15%): valore atteso positivo, stake ¼ Kelly. Stima, non garanzia."
-  },
-  {
-   "data": "2026-01-01",
-   "tipo": "RADDOPPIO",
-   "lega": "Championship + Premier League",
-   "partita": "Leeds - Everton [GG GG] + Millwall - Wolves [GG GG]",
-   "mercato": "GG/GG",
-   "esito": "GG/GG",
-   "p_modello%": "29.7",
-   "quota_best": "3.37",
-   "EV%": "0.06",
-   "motivo": "Leeds - Everton [GG GG] p=56.2% @ 1.95 — Il modello punta su «vittoria della casa» (Leeds - Everton). Perché: nelle ultime 5 partite Leeds ha fatto 0.4 gol a partita subendone 1.0, Everton 0.6 fatti e 1.2 subiti; il modello si aspetta più gol per Leeds (1.6 contro 1.2 di Everton);… | Millwall - Wolves [GG GG] p=62.6% @ 1.73 — Il modello punta su «vittoria in trasferta» (Millwall - Wolves). Perché: secondo l'Elo Wolves è più forte di circa 77 punti (1563 contro 1486); nelle ultime 5 partite Millwall ha fatto 1.6 gol a partita subendone 1.2, Wolves 1.6 fatti e 1.0…",
-   "perche": "💬 Perché GG: gol attesi per entrambe (1.6 e 1.2): è plausibile che segnino tutte e due. La quota 1.95 paga come se valesse 51%, il modello invece dà 56%: c'è margine. · Perché GG: gol attesi per entrambe (1.9 e 1.3): è plausibile che segnino tutte e due. La quota 1.73 paga come se valesse 58%, il modello invece dà 63%: c'è margine.",
-   "gap_pp": "",
-   "stake%": "0.0",
-   "verdetto": "⚠️ BORDERLINE — edge minimo (EV < +5%): si Gioca solo se l'EV resta >0 dopo il margine di sicurezza ~2%. Stima, non garanzia."
-  },
-  {
    "data": "2026-01-02",
    "tipo": "SINGOLA",
    "lega": "Ligue 2",
@@ -148,17 +116,17 @@
    "data": "2026-01-06",
    "tipo": "RADDOPPIO",
    "lega": "Premier League + Serie A",
-   "partita": "Lecce - Parma [GG GG] + Fulham - Tottenham [O2.5 Over 2.5]",
+   "partita": "Lecce - Parma [GG GG] + Ipswich - Coventry [O2.5 Over 2.5]",
    "mercato": "GG/O2.5",
    "esito": "GG/Over 2.5",
-   "p_modello%": "24.7",
-   "quota_best": "4.07",
-   "EV%": "0.39",
-   "motivo": "Lecce - Parma [GG GG] p=58.6% @ 1.91 — Il modello punta su «vittoria della casa» (Lecce - Parma). Perché: nelle ultime 5 partite Lecce ha fatto 1.2 gol a partita subendone 2.2, Parma 0.6 fatti e 1.8 subiti; gol attesi quasi pari (1.5 - 1.3); in classifica Lecce è sopra (14° cont… | Fulham - Tottenham [O2.5 Over 2.5] p=53.1% @ 2.13 — Il modello punta su «vittoria della casa» (Fulham - Tottenham). Perché: secondo l'Elo Fulham è più forte di circa 48 punti (1479 contro 1431); nelle ultime 5 partite Fulham ha fatto 1.0 gol a partita subendone 0.8, Tottenham 2.0 fatti e 1.0…",
-   "perche": "💬 Perché GG: gol attesi per entrambe (1.5 e 1.3): è plausibile che segnino tutte e due. La quota 1.91 paga come se valesse 52%, il modello invece dà 59%: c'è margine. · Perché Over 2.5: si aspettano 2.8 gol in totale, sopra la media delle leghe (~2.6). La quota 2.13 paga come se valesse 47%, il modello invece dà 53%: c'è margine.",
+   "p_modello%": "25.5",
+   "quota_best": "4.14",
+   "EV%": "5.49",
+   "motivo": "Lecce - Parma [GG GG] p=58.6% @ 1.91 — Il modello punta su «vittoria della casa» (Lecce - Parma). Perché: nelle ultime 5 partite Lecce ha fatto 1.2 gol a partita subendone 2.2, Parma 0.6 fatti e 1.8 subiti; gol attesi quasi pari (1.5 - 1.3); in classifica Lecce è sopra (14° cont… | Ipswich - Coventry [O2.5 Over 2.5] p=54.4% @ 2.17 — Il modello punta su «vittoria della casa» (Ipswich - Coventry). Perché: secondo l'Elo Ipswich è più forte di circa 35 punti (1480 contro 1445); nelle ultime 5 partite Ipswich ha fatto 1.4 gol a partita subendone 1.6, Coventry 1.8 fatti e 1.…",
+   "perche": "💬 Perché GG: gol attesi per entrambe (1.5 e 1.3): è plausibile che segnino tutte e due. La quota 1.91 paga come se valesse 52%, il modello invece dà 59%: c'è margine. · Perché Over 2.5: si aspettano 2.9 gol in totale, sopra la media delle leghe (~2.6). La quota 2.17 paga come se valesse 46%, il modello invece dà 54%: c'è margine.",
    "gap_pp": "",
    "stake%": "0.0",
-   "verdetto": "⚠️ BORDERLINE — edge minimo (EV < +5%): si Gioca solo se l'EV resta >0 dopo il margine di sicurezza ~2%. Stima, non garanzia."
+   "verdetto": "👍 VAI — edge buono (EV +5%…+15%): valore atteso positivo, stake ¼ Kelly. Stima, non garanzia."
   },
   {
    "data": "2026-01-07",
